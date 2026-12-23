@@ -1,4 +1,4 @@
-herename: Android Debug
+name: Android Debug
 on:
   workflow_dispatch:
   push:
