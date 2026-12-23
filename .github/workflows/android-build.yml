@@ -1,0 +1,96 @@
+herename: Android Debug
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'android/**'
+      - 'RefereeCareer3D.zip'
+      - '.github/workflows/android-build.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack single mobile upload when no source tree is checked in
+        if: hashFiles('android/app/build.gradle') == ''
+        run: |
+          set -euo pipefail
+          unzip -q RefereeCareer3D.zip -d "$RUNNER_TEMP/import"
+          cd "$RUNNER_TEMP/import/RefereeCareer3D"
+          cp -R android src web design assets "$GITHUB_WORKSPACE/"
+          cp README.md "$GITHUB_WORKSPACE/"
+      - name: Verify game and provision official Gradle wrapper
+        run: |
+          set -eo pipefail
+          python3 android/tools/verify_game.py 2>&1 | tee preflight.log
+          python3 android/tools/prepare_wrapper.py 2>&1 | tee -a preflight.log
+      - name: Archive sources including verified wrapper
+        uses: actions/upload-artifact@v7
+        with:
+          name: RefereeCareer3D-source-with-wrapper
+          include-hidden-files: true
+          path: |
+            .github/workflows/android-build.yml
+            android/
+            src/
+            web/
+            design/
+            assets/
+            README.md
+            !android/**/local.properties
+            !android/**/keystore.properties
+            !android/**/*.jks
+            !android/**/*.keystore
+            !android/**/*.p12
+            !android/**/.gradle/**
+            !android/**/build/**
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install Android components
+        run: |
+          set -eo pipefail
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;34.0.0" "build-tools;35.0.0" 2>&1 | tee sdk.log
+      - name: Assemble and verify Debug
+        run: |
+          set -eo pipefail
+          bash android/tools/build-debug.sh 2>&1 | tee debug.log
+      - name: Downloadable verified APK
+        id: apk
+        uses: actions/upload-artifact@v7
+        with:
+          name: RefereeCareer3D-debug.apk
+          path: android/build/verified/RefereeCareer3D-debug.apk
+          archive: false
+          if-no-files-found: error
+      - run: echo "[Download Debug APK](${{ steps.apk.outputs.artifact-url }})" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: android-build-evidence
+          path: |
+            preflight.log
+            sdk.log
+            debug.log
+            android/app/build/badging.txt
+            android/gradle/wrapper/gradle-wrapper.jar
+      - name: Install and launch on Android 35
+        if: success() && steps.apk.outcome == 'success'
+        timeout-minutes: 15
+        run: |
+          set -eo pipefail
+          bash android/tools/emulator-smoke.sh 2>&1 | tee emulator.log
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: emulator-evidence
+          if-no-files-found: ignore
+          path: |
+            emulator.log
+            startup.png
+            launcher.log
+            boot.log
