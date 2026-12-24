@@ -1,3 +1,4 @@
+
 name: Android Side-by-Side Test
 
 on:
@@ -22,40 +23,6 @@ jobs:
           cp -R android src web design assets "$GITHUB_WORKSPACE/"
           cp README.md "$GITHUB_WORKSPACE/"
 
-      - name: Set separate test application ID
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          from pathlib import Path
-
-          app = Path("android/app/build.gradle")
-          s = app.read_text()
-          old = "def pkg = 'com.ahmedsedawy.refereecareer3d'"
-          new = "def pkg = 'com.ahmedsedawy.refereecareer3d.test'"
-          assert s.count(old) == 1, "Original application ID not found exactly once"
-          app.write_text(s.replace(old, new))
-
-          verifier = Path("android/tools/verify_game.py")
-          s = verifier.read_text()
-          old = 'require("def pkg = \\'"+pkg+"\\'" in (root/\\'app/build.gradle\\').read_text(),\\'applicationId\\')'
-          new = 'require("def pkg = \\'com.ahmedsedawy.refereecareer3d.test\\'" in (root/\\'app/build.gradle\\').read_text(),\\'applicationId\\')'
-          assert old in s, "Verifier check not found"
-          verifier.write_text(s.replace(old, new))
-
-          build = Path("android/tools/build-debug.sh")
-          s = build.read_text()
-          old_id = "com.ahmedsedawy.refereecareer3d"
-          new_id = "com.ahmedsedawy.refereecareer3d.test"
-          assert s.count(old_id) == 1, "Build package check not found exactly once"
-          build.write_text(s.replace(old_id, new_id))
-          PY
-
-      - name: Verify and prepare Gradle
-        run: |
-          set -euo pipefail
-          python3 android/tools/verify_game.py
-          python3 android/tools/prepare_wrapper.py
-
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -66,11 +33,40 @@ jobs:
           set -euo pipefail
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;34.0.0" "build-tools;35.0.0"
 
-      - name: Build test APK
+      - name: Verify original game files
         run: |
           set -euo pipefail
-          bash android/tools/build-debug.sh
-          cp android/build/verified/RefereeCareer3D-debug.apk android/build/verified/RefereeCareer3D-test-debug.apk
+          python3 android/tools/verify_game.py
+          python3 android/tools/prepare_wrapper.py
+
+      - name: Set separate test application ID
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("android/app/build.gradle")
+          s = p.read_text()
+          old = "def pkg = 'com.ahmedsedawy.refereecareer3d'"
+          new = "def pkg = 'com.ahmedsedawy.refereecareer3d.test'"
+          assert s.count(old) == 1
+          p.write_text(s.replace(old, new))
+          PY
+
+      - name: Build separate test APK
+        run: |
+          set -euo pipefail
+          cd android
+          sh gradlew --no-daemon --stacktrace clean :app:assembleDebug
+          apk=app/build/outputs/apk/debug/app-debug.apk
+          test -s "$apk"
+          python3 tools/verify_game.py "$apk"
+          bt="${ANDROID_HOME}/build-tools/35.0.0"
+          "$bt/apksigner" verify --verbose --print-certs "$apk"
+          "$bt/aapt" dump badging "$apk" > app/build/badging.txt
+          grep -F "package: name='com.ahmedsedawy.refereecareer3d.test'" app/build/badging.txt
+          grep -F "application-debuggable" app/build/badging.txt
+          mkdir -p build/verified
+          cp "$apk" build/verified/RefereeCareer3D-test-debug.apk
 
       - name: Upload test APK
         uses: actions/upload-artifact@v7
