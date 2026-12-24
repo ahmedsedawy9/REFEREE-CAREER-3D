@@ -29,8 +29,9 @@ jobs:
           unzip -q RefereeCareer3D.zip -d "$RUNNER_TEMP/original"
           unzip -q REFEREE_CAREER_3D_v5_WITH_AUDIO.zip -d "$RUNNER_TEMP/v5"
 
-          ORIGINAL_ROOT="$(dirname "$(find "$RUNNER_TEMP/original" -type f -path '*/android/app/build.gradle' -print -quit)")"
-          ORIGINAL_ROOT="$(dirname "$(dirname "$ORIGINAL_ROOT")")"
+          ORIGINAL_BUILD="$(find "$RUNNER_TEMP/original" -type f -path '*/android/app/build.gradle' -print -quit)"
+          test -n "$ORIGINAL_BUILD"
+          ORIGINAL_ROOT="$(dirname "$(dirname "$(dirname "$ORIGINAL_BUILD")")")"
 
           V5_HTML="$(find "$RUNNER_TEMP/v5" -type f -path '*/src/game.html' -print -quit)"
           test -n "$V5_HTML"
@@ -69,6 +70,47 @@ jobs:
           echo "V5 files staged separately."
           echo "Original game directory was not modified."
 
+      - name: Create correct local V5 asset resolver
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          NEW_V5="$ORIGINAL_ROOT/android/app/src/main/assets/v5"
+
+          cat > "$NEW_V5/src/mable-assets.js" <<'EOF'
+          export function assetUrl(path) {
+            const normalized = String(path).replace(/^\.?\//, '');
+            return new URL(normalized, import.meta.url).href;
+          }
+          EOF
+
+          test -s "$NEW_V5/src/mable-assets.js"
+
+          for audio in radio protests theme crowd kick whistle cheer; do
+            test -s "$NEW_V5/src/assets/media/$audio.mp3"
+            echo "Verified local audio: $audio.mp3"
+          done
+
+          echo "V5 local asset resolver created successfully."
+
+      - name: Verify V5 imports and required files
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          V5_SRC="$ORIGINAL_ROOT/android/app/src/main/assets/v5/src"
+
+          test -s "$V5_SRC/game.js"
+          test -s "$V5_SRC/game.html"
+          test -s "$V5_SRC/mable-assets.js"
+          test -s "$V5_SRC/vendor/three.module.min.js"
+          test -s "$V5_SRC/vendor/three.core.min.js"
+
+          grep -q "mable-assets.js" "$V5_SRC/game.js"
+          grep -q "assetUrl" "$V5_SRC/mable-assets.js"
+
+          echo "V5 required files and local asset resolver verified."
+
       - name: Verify original game integrity
         shell: bash
         run: |
@@ -100,6 +142,10 @@ jobs:
             echo "android/app/src/main/assets/game/"
             echo "Preserved and verified using verify_game.py."
             echo
+            echo "=== V5 LOCAL ASSET RESOLVER ==="
+            echo "src/mable-assets.js created."
+            echo "Seven local MP3 files verified."
+            echo
             echo "=== V5 FILE LIST ==="
             find "$ORIGINAL_ROOT/android/app/src/main/assets/v5" -type f | sort
             echo
@@ -118,6 +164,7 @@ jobs:
           } > "$REPORT"
 
           cd "$(dirname "$ORIGINAL_ROOT")"
+
           zip -qr "$GITHUB_WORKSPACE/candidate-output/REFEREE-CAREER-3D-V5-CANDIDATE.zip" "$(basename "$ORIGINAL_ROOT")"
 
           test -s "$GITHUB_WORKSPACE/candidate-output/REFEREE-CAREER-3D-V5-CANDIDATE.zip"
