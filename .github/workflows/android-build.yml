@@ -1,5 +1,5 @@
 
-name: Android Debug - V5 Integrated
+name: Android Debug - V5 Integrated - Fixed Selection
 
 on:
   workflow_dispatch:
@@ -20,7 +20,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Download latest successful V5 candidate
         env:
@@ -100,7 +100,99 @@ jobs:
 
           cp "$MERGED_ROOT/README.md" README.md
 
-          echo "V5 candidate integrated into Android build workspace."
+          echo "V5 candidate integrated."
+
+      - name: Fix version selection screen
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          python3 - <<'PY'
+          from pathlib import Path
+
+          p = Path(
+              "android/app/src/main/java/com/ahmedsedawy/refereecareer3d/MainActivity.java"
+          )
+
+          s = p.read_text(encoding="utf-8")
+
+          start_marker = "    private void showGameSelection() {"
+          end_marker = "    private void loadGame(String url) {"
+
+          if start_marker not in s or end_marker not in s:
+              raise SystemExit("Could not locate version selection methods.")
+
+          start = s.index(start_marker)
+          end = s.index(end_marker, start)
+
+          replacement = """    private void showGameSelection() {
+                android.widget.LinearLayout layout =
+                        new android.widget.LinearLayout(this);
+
+                layout.setOrientation(android.widget.LinearLayout.VERTICAL);
+
+                int pad = (int) (24 * getResources()
+                        .getDisplayMetrics().density);
+
+                layout.setPadding(pad, pad, pad, pad);
+
+                android.widget.TextView message =
+                        new android.widget.TextView(this);
+
+                message.setText("اختر الإصدار الذي تريد تشغيله");
+                message.setTextSize(18);
+                message.setTextColor(android.graphics.Color.BLACK);
+                message.setGravity(android.view.Gravity.CENTER);
+                message.setPadding(0, 0, 0, pad);
+
+                layout.addView(message);
+
+                android.widget.Button original =
+                        new android.widget.Button(this);
+
+                original.setText("اللعبة الأصلية");
+                layout.addView(original);
+
+                android.widget.Button v5 =
+                        new android.widget.Button(this);
+
+                v5.setText("REFEREE CAREER 3D - إصدار V5");
+                layout.addView(v5);
+
+                AlertDialog dialog = new AlertDialog.Builder(this)
+                        .setTitle("REFEREE CAREER 3D")
+                        .setView(layout)
+                        .setCancelable(false)
+                        .create();
+
+                original.setOnClickListener(v -> {
+                    dialog.dismiss();
+                    loadGame(INDEX);
+                });
+
+                v5.setOnClickListener(v -> {
+                    dialog.dismiss();
+                    loadGame(V5_INDEX);
+                });
+
+                dialog.show();
+          }
+
+          """
+
+          p.write_text(
+              s[:start] + replacement + s[end:],
+              encoding="utf-8"
+          )
+
+          check = p.read_text(encoding="utf-8")
+
+          assert 'setText("اللعبة الأصلية")' in check
+          assert 'loadGame(V5_INDEX)' in check
+          assert 'setCancelable(false)' in check
+
+          print("Version selection screen fixed successfully.")
+          PY
 
       - name: Verify original game and V5 integration
         shell: bash
@@ -113,10 +205,13 @@ jobs:
           test -f android/app/src/main/assets/v5/src/game.js
           test -f android/app/src/main/assets/v5/src/bootstrap.js
 
-          grep -q 'V5_INDEX' \
-            android/app/src/main/java/com/ahmedsedawy/refereecareer3d/MainActivity.java
+          MAIN="android/app/src/main/java/com/ahmedsedawy/refereecareer3d/MainActivity.java"
 
-          echo "Original game and V5 integration verified."
+          grep -q 'V5_INDEX' "$MAIN"
+          grep -q 'loadGame(V5_INDEX)' "$MAIN"
+          grep -q 'اللعبة الأصلية' "$MAIN"
+
+          echo "Original game, V5 and selection screen verified."
 
       - name: Provision official Gradle wrapper
         shell: bash
@@ -125,7 +220,7 @@ jobs:
           python3 android/tools/prepare_wrapper.py
 
       - name: Archive integrated source
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: RefereeCareer3D-V5-integrated-source
           include-hidden-files: true
@@ -145,7 +240,7 @@ jobs:
             !android/**/build/**
 
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
@@ -154,6 +249,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
             "platforms;android-35" \
             "build-tools;34.0.0" \
@@ -166,17 +262,16 @@ jobs:
           bash android/tools/build-debug.sh
 
       - name: Upload integrated APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: RefereeCareer3D-V5-integrated-APK
           path: android/build/verified/RefereeCareer3D-debug.apk
           if-no-files-found: error
-          archive: false
           retention-days: 14
 
       - name: Upload build evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: V5-integrated-build-evidence
           if-no-files-found: ignore
@@ -184,4 +279,3 @@ jobs:
             android/app/build/badging.txt
             android/gradle/wrapper/gradle-wrapper.jar
             android/build/verified/
-
