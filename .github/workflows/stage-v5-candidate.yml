@@ -1,0 +1,136 @@
+
+name: REFEREE CAREER 3D - Stage V5 Candidate Safely
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract original and V5 archives
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          mkdir -p "$RUNNER_TEMP/original" "$RUNNER_TEMP/v5" candidate-output
+
+          test -f RefereeCareer3D.zip
+          test -f REFEREE_CAREER_3D_v5_WITH_AUDIO.zip
+
+          unzip -q RefereeCareer3D.zip -d "$RUNNER_TEMP/original"
+          unzip -q REFEREE_CAREER_3D_v5_WITH_AUDIO.zip -d "$RUNNER_TEMP/v5"
+
+          ORIGINAL_ROOT="$(dirname "$(find "$RUNNER_TEMP/original" -type f -path '*/android/app/build.gradle' -print -quit)")"
+          ORIGINAL_ROOT="$(dirname "$(dirname "$ORIGINAL_ROOT")")"
+
+          V5_HTML="$(find "$RUNNER_TEMP/v5" -type f -path '*/src/game.html' -print -quit)"
+          test -n "$V5_HTML"
+          V5_ROOT="$(dirname "$(dirname "$V5_HTML")")"
+
+          test -f "$ORIGINAL_ROOT/android/app/src/main/AndroidManifest.xml"
+          test -f "$ORIGINAL_ROOT/android/app/src/main/java/com/ahmedsedawy/refereecareer3d/MainActivity.java"
+          test -f "$V5_ROOT/manifest.json"
+
+          echo "ORIGINAL_ROOT=$ORIGINAL_ROOT" >> "$GITHUB_ENV"
+          echo "V5_ROOT=$V5_ROOT" >> "$GITHUB_ENV"
+
+          echo "Original project: $ORIGINAL_ROOT"
+          echo "V5 project: $V5_ROOT"
+
+      - name: Preserve original assets and stage V5 separately
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          ASSETS="$ORIGINAL_ROOT/android/app/src/main/assets"
+          OLD_GAME="$ASSETS/game"
+          NEW_V5="$ASSETS/v5"
+
+          test -d "$OLD_GAME"
+          test ! -e "$NEW_V5"
+
+          mkdir -p "$NEW_V5"
+          cp -a "$V5_ROOT/." "$NEW_V5/"
+
+          test -f "$NEW_V5/src/game.html"
+          test -f "$NEW_V5/src/game.js"
+          test -f "$NEW_V5/src/match.js"
+          test -f "$NEW_V5/manifest.json"
+
+          echo "V5 files staged separately."
+          echo "Original game directory was not modified."
+
+      - name: Verify original game integrity
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          cd "$ORIGINAL_ROOT/android"
+          python tools/verify_game.py
+
+          echo "Original game integrity verification passed."
+
+      - name: Create candidate archive and report
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          REPORT="candidate-output/V5-CANDIDATE-REPORT.txt"
+
+          {
+            echo "REFEREE CAREER 3D - V5 CANDIDATE REPORT"
+            echo "Generated: $(date -u)"
+            echo
+            echo "=== ORIGINAL APPLICATION ==="
+            grep -n "applicationId\|namespace" "$ORIGINAL_ROOT/android/app/build.gradle" || true
+            echo
+            echo "=== V5 STAGING LOCATION ==="
+            echo "android/app/src/main/assets/v5/"
+            echo
+            echo "=== ORIGINAL GAME DIRECTORY ==="
+            echo "android/app/src/main/assets/game/"
+            echo "Preserved and verified using verify_game.py."
+            echo
+            echo "=== V5 FILE LIST ==="
+            find "$ORIGINAL_ROOT/android/app/src/main/assets/v5" -type f | sort
+            echo
+            echo "=== AUDIO FILES ==="
+            find "$ORIGINAL_ROOT/android/app/src/main/assets/v5" -type f \( -iname '*.mp3' -o -iname '*.m2a' \) | sort
+            echo
+            echo "=== MAIN ACTIVITY STATUS ==="
+            echo "MainActivity.java was not modified."
+            echo
+            echo "=== SAVE DATA STATUS ==="
+            echo "No save data was migrated, deleted, or modified."
+            echo
+            echo "=== NEXT REQUIRED WORK ==="
+            echo "Review WebView routing and add a safe version-selection screen."
+            echo "Do not replace the original application until integration tests pass."
+          } > "$REPORT"
+
+          cd "$(dirname "$ORIGINAL_ROOT")"
+          zip -qr "$GITHUB_WORKSPACE/candidate-output/REFEREE-CAREER-3D-V5-CANDIDATE.zip" "$(basename "$ORIGINAL_ROOT")"
+
+          test -s "$GITHUB_WORKSPACE/candidate-output/REFEREE-CAREER-3D-V5-CANDIDATE.zip"
+          test -s "$GITHUB_WORKSPACE/$REPORT"
+
+          sha256sum "$GITHUB_WORKSPACE/candidate-output/REFEREE-CAREER-3D-V5-CANDIDATE.zip"
+
+      - name: Upload candidate package and report
+        uses: actions/upload-artifact@v4
+        with:
+          name: REFEREE-V5-STAGED-CANDIDATE
+          path: |
+            candidate-output/REFEREE-CAREER-3D-V5-CANDIDATE.zip
+            candidate-output/V5-CANDIDATE-REPORT.txt
+          if-no-files-found: error
+          retention-days: 7
