@@ -45,6 +45,7 @@ jobs:
             echo "REFEREE CAREER 3D - DEEP COMPATIBILITY REPORT"
             echo "============================================"
             echo
+
             echo "1. ARCHIVE INTEGRITY"
             unzip -t "$OLD_ZIP" | tail -n 2
             unzip -t "$V5_ZIP" | tail -n 2
@@ -107,8 +108,7 @@ jobs:
 
             echo
             echo "10. ANDROID WEBVIEW ENTRY POINT"
-            find "$OLD/android" -type f \( -name '*.kt' -o -name '*.java' \) \
-              -print
+            find "$OLD/android" -type f \( -name '*.kt' -o -name '*.java' \) -print
             grep -RInE 'WebView|loadUrl|game.html|assets/game' \
               "$OLD/android" --include='*.kt' --include='*.java' \
               | head -n 120 || true
@@ -159,22 +159,37 @@ jobs:
               -printf '%p (%s bytes)\n' | head -n 250
 
             echo
-          echo
-           echo
-echo "15. FULL OLD MAINACTIVITY.java"
-cat "$OLD/android/app/src/main/java/com/ahmedsedawy/refereecareer3d/MainActivity.java"
+            echo "15. FULL OLD MAINACTIVITY.java"
+            MAINACTIVITY="$OLD/android/app/src/main/java/com/ahmedsedawy/refereecareer3d/MainActivity.java"
+            if [ -f "$MAINACTIVITY" ]; then
+              cat "$MAINACTIVITY"
+            else
+              echo "MainActivity.java not found at expected path"
+              find "$OLD/android" -name 'MainActivity.java' -type f
+            fi
 
-echo
-echo "16. FULL OLD CAREER.JS"
-cat "$OLD/android/app/src/main/assets/game/career.js"
+            echo
+            echo "16. FULL OLD CAREER.JS"
+            OLD_CAREER="$OLD/android/app/src/main/assets/game/career.js"
+            if [ -f "$OLD_CAREER" ]; then
+              cat "$OLD_CAREER"
+            else
+              echo "Old career.js not found at expected path"
+            fi
 
-echo
-echo "17. FULL V5 CAREER.JS"
-cat "$V5/src/career.js"
+            echo
+            echo "17. FULL V5 CAREER.JS"
+            if [ -f "$V5/src/career.js" ]; then
+              cat "$V5/src/career.js"
+            else
+              echo "V5 career.js not found"
+            fi
 
-echo
-echo "18. FULL V5 GAME.HTML"
-cat "$V5/src/game.html"
+            echo
+            echo "18. FULL V5 GAME.HTML"
+            cat "$V5/src/game.html"
+
+            echo
             echo "END OF REPORT"
           } > "$REPORT"
 
