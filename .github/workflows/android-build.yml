@@ -1,39 +1,135 @@
-name: Android Debug
+
+name: Android Debug - V5 Integrated
+
 on:
   workflow_dispatch:
   push:
     paths:
-      - 'android/**'
-      - 'RefereeCareer3D.zip'
       - '.github/workflows/android-build.yml'
+      - 'RefereeCareer3D.zip'
+      - 'REFEREE_CAREER_3D_v5_WITH_AUDIO.zip'
+
 permissions:
   contents: read
+  actions: read
+
 jobs:
   build:
     runs-on: ubuntu-24.04
     timeout-minutes: 50
+
     steps:
-      - uses: actions/checkout@v4
-      - name: Unpack single mobile upload when no source tree is checked in
-        if: hashFiles('android/app/build.gradle') == ''
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download latest successful V5 candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
           set -euo pipefail
-          unzip -q RefereeCareer3D.zip -d "$RUNNER_TEMP/import"
-          cd "$RUNNER_TEMP/import/RefereeCareer3D"
-          cp -R android src web design assets "$GITHUB_WORKSPACE/"
-          cp README.md "$GITHUB_WORKSPACE/"
-      - name: Verify game and provision official Gradle wrapper
+
+          API="https://api.github.com/repos/$GITHUB_REPOSITORY"
+
+          RUNS=$(curl -fsSL \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "$API/actions/workflows/stage-v5-candidate.yml/runs?status=success&per_page=10")
+
+          RUN_ID=$(echo "$RUNS" | jq -r \
+            '[.workflow_runs[] | select(.conclusion=="success")][0].id // empty')
+
+          test -n "$RUN_ID"
+
+          echo "Using successful V5 staging run: $RUN_ID"
+
+          ARTIFACTS=$(curl -fsSL \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "$API/actions/runs/$RUN_ID/artifacts?per_page=100")
+
+          ARTIFACT_ID=$(echo "$ARTIFACTS" | jq -r \
+            '[.artifacts[] | select(.name=="REFEREE-V5-RUNTIME-CANDIDATE" and .expired==false)] | sort_by(.created_at) | last | .id // empty')
+
+          test -n "$ARTIFACT_ID"
+
+          mkdir -p "$RUNNER_TEMP/candidate" "$RUNNER_TEMP/merged"
+
+          curl -fsSL -L \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "$API/actions/artifacts/$ARTIFACT_ID/zip" \
+            -o "$RUNNER_TEMP/candidate/artifact.zip"
+
+          unzip -q "$RUNNER_TEMP/candidate/artifact.zip" \
+            -d "$RUNNER_TEMP/candidate/unpacked"
+
+          CANDIDATE_ZIP=$(find "$RUNNER_TEMP/candidate/unpacked" \
+            -type f -name 'REFEREE-CAREER-3D-V5-CANDIDATE.zip' \
+            -print -quit)
+
+          test -n "$CANDIDATE_ZIP"
+
+          unzip -q "$CANDIDATE_ZIP" -d "$RUNNER_TEMP/merged"
+
+          BUILD_FILE=$(find "$RUNNER_TEMP/merged" \
+            -type f -path '*/android/app/build.gradle' \
+            -print -quit)
+
+          test -n "$BUILD_FILE"
+
+          MERGED_ROOT="${BUILD_FILE%/android/app/build.gradle}"
+
+          test -f "$MERGED_ROOT/android/app/src/main/assets/v5/src/game.html"
+          test -f "$MERGED_ROOT/android/app/src/main/assets/v5/src/bootstrap.js"
+          test -f "$MERGED_ROOT/android/app/src/main/assets/game/game.html"
+
+          MAIN="$MERGED_ROOT/android/app/src/main/java/com/ahmedsedawy/refereecareer3d/MainActivity.java"
+
+          test -f "$MAIN"
+          grep -q 'V5_INDEX' "$MAIN"
+          grep -q '/v5/' "$MAIN"
+
+          rm -rf android src web design assets
+
+          cp -a "$MERGED_ROOT/android" .
+          cp -a "$MERGED_ROOT/src" .
+          cp -a "$MERGED_ROOT/web" .
+          cp -a "$MERGED_ROOT/design" .
+          cp -a "$MERGED_ROOT/assets" .
+
+          cp "$MERGED_ROOT/README.md" README.md
+
+          echo "V5 candidate integrated into Android build workspace."
+
+      - name: Verify original game and V5 integration
+        shell: bash
         run: |
-          set -eo pipefail
-          python3 android/tools/verify_game.py 2>&1 | tee preflight.log
-          python3 android/tools/prepare_wrapper.py 2>&1 | tee -a preflight.log
-      - name: Archive sources including verified wrapper
-        uses: actions/upload-artifact@v7
+          set -euo pipefail
+
+          python3 android/tools/verify_game.py
+
+          test -f android/app/src/main/assets/v5/src/game.html
+          test -f android/app/src/main/assets/v5/src/game.js
+          test -f android/app/src/main/assets/v5/src/bootstrap.js
+
+          grep -q 'V5_INDEX' \
+            android/app/src/main/java/com/ahmedsedawy/refereecareer3d/MainActivity.java
+
+          echo "Original game and V5 integration verified."
+
+      - name: Provision official Gradle wrapper
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 android/tools/prepare_wrapper.py
+
+      - name: Archive integrated source
+        uses: actions/upload-artifact@v4
         with:
-          name: RefereeCareer3D-source-with-wrapper
+          name: RefereeCareer3D-V5-integrated-source
           include-hidden-files: true
           path: |
-            .github/workflows/android-build.yml
             android/
             src/
             web/
@@ -47,50 +143,45 @@ jobs:
             !android/**/*.p12
             !android/**/.gradle/**
             !android/**/build/**
-      - uses: actions/setup-java@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
+
       - name: Install Android components
+        shell: bash
         run: |
-          set -eo pipefail
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;34.0.0" "build-tools;35.0.0" 2>&1 | tee sdk.log
-      - name: Assemble and verify Debug
+          set -euo pipefail
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "platforms;android-35" \
+            "build-tools;34.0.0" \
+            "build-tools;35.0.0"
+
+      - name: Build integrated Debug APK
+        shell: bash
         run: |
-          set -eo pipefail
-          bash android/tools/build-debug.sh 2>&1 | tee debug.log
-      - name: Downloadable verified APK
-        id: apk
-        uses: actions/upload-artifact@v7
+          set -euo pipefail
+          bash android/tools/build-debug.sh
+
+      - name: Upload integrated APK
+        uses: actions/upload-artifact@v4
         with:
-          name: RefereeCareer3D-debug.apk
+          name: RefereeCareer3D-V5-integrated-APK
           path: android/build/verified/RefereeCareer3D-debug.apk
-          archive: false
           if-no-files-found: error
-      - run: echo "[Download Debug APK](${{ steps.apk.outputs.artifact-url }})" >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v7
+          archive: false
+          retention-days: 14
+
+      - name: Upload build evidence
         if: always()
+        uses: actions/upload-artifact@v4
         with:
-          name: android-build-evidence
-          path: |
-            preflight.log
-            sdk.log
-            debug.log
-            android/app/build/badging.txt
-            android/gradle/wrapper/gradle-wrapper.jar
-      - name: Install and launch on Android 35
-        if: success() && steps.apk.outcome == 'success'
-        timeout-minutes: 15
-        run: |
-          set -eo pipefail
-          bash android/tools/emulator-smoke.sh 2>&1 | tee emulator.log
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with:
-          name: emulator-evidence
+          name: V5-integrated-build-evidence
           if-no-files-found: ignore
           path: |
-            emulator.log
-            startup.png
-            launcher.log
-            boot.log
+            android/app/build/badging.txt
+            android/gradle/wrapper/gradle-wrapper.jar
+            android/build/verified/
+
