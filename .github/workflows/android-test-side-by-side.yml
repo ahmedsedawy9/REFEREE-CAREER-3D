@@ -1,5 +1,5 @@
 
-name: REFEREE CAREER 3D - Merge Diagnosis
+name: REFEREE CAREER 3D - Deep Compatibility Diagnosis
 
 on:
   workflow_dispatch:
@@ -13,90 +13,162 @@ jobs:
     timeout-minutes: 20
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Inspect both source archives
+      - name: Extract and inspect both versions
+        shell: bash
         run: |
           set -euo pipefail
 
-          REPORT="$GITHUB_WORKSPACE/merge-diagnosis.txt"
           OLD_ZIP="RefereeCareer3D.zip"
           V5_ZIP="REFEREE_CAREER_3D_v5_WITH_AUDIO.zip"
 
-          echo "REFEREE CAREER 3D - MERGE DIAGNOSIS" > "$REPORT"
-          echo "===================================" >> "$REPORT"
-
-          for ZIP in "$OLD_ZIP" "$V5_ZIP"; do
-            echo "" >> "$REPORT"
-            echo "ARCHIVE: $ZIP" >> "$REPORT"
-
-            if [ ! -f "$ZIP" ]; then
-              echo "ERROR: Archive not found" >> "$REPORT"
-              continue
-            fi
-
-            ls -lh "$ZIP" >> "$REPORT"
-            unzip -t "$ZIP" >> "$REPORT" 2>&1
-
-            echo "TOP LEVEL CONTENTS:" >> "$REPORT"
-            unzip -Z1 "$ZIP" | cut -d/ -f1 | sort -u >> "$REPORT"
-          done
+          test -f "$OLD_ZIP" || { echo "Missing old ZIP"; exit 1; }
+          test -f "$V5_ZIP" || { echo "Missing V5 ZIP"; exit 1; }
 
           mkdir -p "$RUNNER_TEMP/old" "$RUNNER_TEMP/v5"
 
           unzip -q "$OLD_ZIP" -d "$RUNNER_TEMP/old"
           unzip -q "$V5_ZIP" -d "$RUNNER_TEMP/v5"
 
-          echo "" >> "$REPORT"
-          echo "OLD ANDROID PROJECT FILES" >> "$REPORT"
-          find "$RUNNER_TEMP/old" -type f \
-            \( -name "build.gradle" -o \
-               -name "build.gradle.kts" -o \
-               -name "AndroidManifest.xml" -o \
-               -name "settings.gradle" -o \
-               -name "settings.gradle.kts" \) \
-            >> "$REPORT"
+          OLD="$RUNNER_TEMP/old/RefereeCareer3D"
+          V5="$RUNNER_TEMP/v5/REFEREE_CAREER_3D"
 
-          echo "" >> "$REPORT"
-          echo "OLD GAME SYNC AND BUILD TOOLS" >> "$REPORT"
-          find "$RUNNER_TEMP/old" -type f \
-            \( -name "build-debug.sh" -o \
-               -name "verify_game.py" -o \
-               -name "prepare_wrapper.py" -o \
-               -name "README.md" \) \
-            >> "$REPORT"
+          test -d "$OLD/android"
+          test -f "$OLD/android/app/src/main/assets/game/game.html"
+          test -f "$V5/src/game.html"
 
-          echo "" >> "$REPORT"
-          echo "V5 SOURCE FILES" >> "$REPORT"
-          find "$RUNNER_TEMP/v5" -type f \
-            \( -name "*.js" -o \
-               -name "*.json" -o \
-               -name "*.css" -o \
-               -name "*.html" -o \
-               -name "*.mp3" -o \
-               -name "*.m2a" \) \
-            >> "$REPORT"
+          REPORT="$RUNNER_TEMP/deep-compatibility-report.txt"
 
-          echo "" >> "$REPORT"
-          echo "V5 AUDIO FILES" >> "$REPORT"
-          find "$RUNNER_TEMP/v5" -type f \
-            \( -iname "*.mp3" -o -iname "*.m2a" -o -iname "*.wav" \) \
-            >> "$REPORT"
+          {
+            echo "REFEREE CAREER 3D - DEEP COMPATIBILITY REPORT"
+            echo "============================================"
+            echo
+            echo "1. ARCHIVE INTEGRITY"
+            unzip -t "$OLD_ZIP" | tail -n 2
+            unzip -t "$V5_ZIP" | tail -n 2
 
-          echo "" >> "$REPORT"
-          echo "ANDROID PROJECT CHECK" >> "$REPORT"
-          find "$RUNNER_TEMP/old" "$RUNNER_TEMP/v5" \
-            -type f -path "*/android/app/build.gradle" \
-            >> "$REPORT" || true
+            echo
+            echo "2. FILE COUNTS BY TYPE"
+            for DIR in "$OLD/android/app/src/main/assets/game" "$V5/src"; do
+              echo
+              echo "DIRECTORY: $DIR"
+              find "$DIR" -type f | awk '
+                {
+                  n=$0
+                  if (n !~ /\./) ext="[no extension]"
+                  else { sub(/^.*\./,"",n); ext="." n }
+                  count[ext]++
+                }
+                END { for (e in count) print e, count[e] }
+              ' | sort
+            done
 
-          echo "" >> "$REPORT"
-          echo "DIAGNOSIS COMPLETE" >> "$REPORT"
+            echo
+            echo "3. OLD GAME HTML (first 220 lines)"
+            sed -n '1,220p' "$OLD/android/app/src/main/assets/game/game.html"
 
-          cat "$REPORT"
+            echo
+            echo "4. V5 GAME HTML (first 220 lines)"
+            sed -n '1,220p' "$V5/src/game.html"
+
+            echo
+            echo "5. OLD AND V5 MEDIA JSON"
+            echo "--- OLD media.json ---"
+            sed -n '1,180p' "$OLD/android/app/src/main/assets/game/media.json"
+            echo "--- V5 media.json ---"
+            sed -n '1,180p' "$V5/src/media.json"
+
+            echo
+            echo "6. V5 MANIFEST"
+            if [ -f "$V5/manifest.json" ]; then
+              cat "$V5/manifest.json"
+            else
+              echo "manifest.json not found"
+            fi
+
+            echo
+            echo "7. V5 JAVASCRIPT IMPORTS AND ASSET REFERENCES"
+            grep -RInE '(^|[[:space:]])(import|export)|from |assets/|\.mp3|\.m2a|\.glb|\.gltf|\.png|\.webp|\.svg' \
+              "$V5/src" --include='*.js' --include='*.html' --include='*.css' \
+              | head -n 250 || true
+
+            echo
+            echo "8. SAVE SYSTEM REFERENCES - OLD"
+            grep -RInE 'localStorage|sessionStorage|indexedDB|saveGame|loadGame|careerSave|saveCareer' \
+              "$OLD/android/app/src/main/assets/game" \
+              --include='*.js' --include='*.html' | head -n 180 || true
+
+            echo
+            echo "9. SAVE SYSTEM REFERENCES - V5"
+            grep -RInE 'localStorage|sessionStorage|indexedDB|saveGame|loadGame|careerSave|saveCareer' \
+              "$V5/src" --include='*.js' --include='*.html' | head -n 180 || true
+
+            echo
+            echo "10. ANDROID WEBVIEW ENTRY POINT"
+            find "$OLD/android" -type f \( -name '*.kt' -o -name '*.java' \) \
+              -print
+            grep -RInE 'WebView|loadUrl|game.html|assets/game' \
+              "$OLD/android" --include='*.kt' --include='*.java' \
+              | head -n 120 || true
+
+            echo
+            echo "11. ANDROID BUILD AND VALIDATION TOOLS"
+            for FILE in \
+              "$OLD/android/app/build.gradle" \
+              "$OLD/android/build.gradle" \
+              "$OLD/android/settings.gradle" \
+              "$OLD/android/tools/verify_game.py" \
+              "$OLD/android/tools/build-debug.sh"; do
+              if [ -f "$FILE" ]; then
+                echo
+                echo "--- $FILE ---"
+                sed -n '1,220p' "$FILE"
+              fi
+            done
+
+            echo
+            echo "12. V5 MAIN GAME FILES"
+            for FILE in \
+              "$V5/src/game.js" \
+              "$V5/src/match.js" \
+              "$V5/src/career.js" \
+              "$V5/src/people.js" \
+              "$V5/src/arena.js" \
+              "$V5/src/movement.js"; do
+              if [ -f "$FILE" ]; then
+                echo
+                echo "--- $FILE (first 180 lines) ---"
+                sed -n '1,180p' "$FILE"
+              fi
+            done
+
+            echo
+            echo "13. AUDIO FILES"
+            find "$OLD/android/app/src/main/assets/game" "$V5" \
+              -type f \( -iname '*.mp3' -o -iname '*.m2a' -o -iname '*.wav' -o -iname '*.ogg' \) \
+              -printf '%p (%s bytes)\n' | sort
+
+            echo
+            echo "14. VISUAL ASSET FILES"
+            find "$OLD/android/app/src/main/assets/game" "$V5" \
+              -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.webp' \
+              -o -iname '*.svg' -o -iname '*.glb' -o -iname '*.gltf' \
+              -o -iname '*.obj' -o -iname '*.fbx' \) \
+              -printf '%p (%s bytes)\n' | head -n 250
+
+            echo
+            echo "END OF REPORT"
+          } > "$REPORT"
+
+          echo "Report created successfully."
+          wc -l "$REPORT"
 
       - name: Upload diagnosis report
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v4
         with:
-          name: REFEREE-MERGE-DIAGNOSIS
-          path: merge-diagnosis.txt
+          name: REFEREE-DEEP-COMPATIBILITY-REPORT
+          path: ${{ runner.temp }}/deep-compatibility-report.txt
           if-no-files-found: error
+          retention-days: 7
