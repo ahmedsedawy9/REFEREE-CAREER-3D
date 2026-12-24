@@ -33,27 +33,7 @@ jobs:
           set -euo pipefail
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;34.0.0" "build-tools;35.0.0"
 
-      - name: Verify original game files
-        run: |
-          set -euo pipefail
-          python3 android/tools/verify_game.py
-          python3 android/tools/prepare_wrapper.py
-
-      - name: Set separate test application ID
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          from pathlib import Path
-          p = Path("android/app/build.gradle")
-          s = p.read_text()
-          old = "def pkg = 'com.ahmedsedawy.refereecareer3d'"
-          new = "def pkg = 'com.ahmedsedawy.refereecareer3d.test'"
-          assert s.count(old) == 1
-          p.write_text(s.replace(old, new))
-          PY
-
-      
-      - name: Set separate test application ID
+      - name: Configure separate test identity
         run: |
           set -euo pipefail
           python3 - <<'PY'
@@ -72,13 +52,30 @@ jobs:
           new = '''require("def pkg = 'com.ahmedsedawy.refereecareer3d.test'" in (root/'app/build.gradle').read_text(),'applicationId')'''
           assert s.count(old) == 1
           verifier.write_text(s.replace(old, new))
+
+          build = Path("android/tools/build-debug.sh")
+          s = build.read_text()
+          old = "grep -F \\"package: name='com.ahmedsedawy.refereecareer3d'\\""
+          new = "grep -F \\"package: name='com.ahmedsedawy.refereecareer3d.test'\\""
+          assert s.count(old) == 1
+          build.write_text(s.replace(old, new))
           PY
 
+      - name: Verify and prepare Gradle
+        run: |
+          set -euo pipefail
+          python3 android/tools/verify_game.py
+          python3 android/tools/prepare_wrapper.py
+
+      - name: Build separate test APK
+        run: |
+          set -euo pipefail
+          bash android/tools/build-debug.sh
 
       - name: Upload test APK
         uses: actions/upload-artifact@v7
         with:
           name: RefereeCareer3D-TEST-debug.apk
-          path: android/build/verified/RefereeCareer3D-test-debug.apk
+          path: android/build/verified/RefereeCareer3D-debug.apk
           archive: false
           if-no-files-found: error
