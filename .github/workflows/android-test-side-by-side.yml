@@ -1,5 +1,5 @@
 
-name: Android Side-by-Side Test
+name: REFEREE CAREER 3D - Merge Diagnosis
 
 on:
   workflow_dispatch:
@@ -8,104 +8,95 @@ permissions:
   contents: read
 
 jobs:
-  build-test:
+  diagnose:
     runs-on: ubuntu-24.04
-    timeout-minutes: 50
+    timeout-minutes: 20
 
     steps:
       - uses: actions/checkout@v4
 
-      - name: Diagnose and restore V5 source
-        run: |
-          set -uo pipefail
-          ZIP="REFEREE_CAREER_3D_v5_WITH_AUDIO.zip"
-
-          echo "=== CHECK ZIP ==="
-          ls -lh "$ZIP" || exit 1
-
-          echo "=== ARCHIVE CONTENTS ==="
-          unzip -l "$ZIP" | head -80
-
-          mkdir -p "$RUNNER_TEMP/import"
-          unzip -q "$ZIP" -d "$RUNNER_TEMP/import" || exit 1
-
-          echo "=== ANDROID BUILD FILES ==="
-          find "$RUNNER_TEMP/import" -type f \
-            \( -name "build.gradle" -o -name "build.gradle.kts" \)
-
-          echo "=== ANDROID DIRECTORIES ==="
-          find "$RUNNER_TEMP/import" -type d -name android
-
-          echo "=== SOURCE CHECK ==="
-          BUILD_FILE="$(find "$RUNNER_TEMP/import" -type f -path '*/android/app/build.gradle' -print -quit)"
-
-          if [ -z "$BUILD_FILE" ]; then
-            echo "ERROR: android/app/build.gradle was not found."
-            exit 1
-          fi
-
-          SOURCE_DIR="${BUILD_FILE%/android/app/build.gradle}"
-          cp -a "$SOURCE_DIR/." "$GITHUB_WORKSPACE/"
-
-          ls -la android
-          ls -la android/app
-
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-
-      - name: Install Android SDK
+      - name: Inspect both source archives
         run: |
           set -euo pipefail
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
-            "platforms;android-35" \
-            "build-tools;34.0.0" \
-            "build-tools;35.0.0"
 
-      - name: Configure separate test identity
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          from pathlib import Path
+          REPORT="$GITHUB_WORKSPACE/merge-diagnosis.txt"
+          OLD_ZIP="RefereeCareer3D.zip"
+          V5_ZIP="REFEREE_CAREER_3D_v5_WITH_AUDIO.zip"
 
-          app = Path("android/app/build.gradle")
-          s = app.read_text()
-          old = "def pkg = 'com.ahmedsedawy.refereecareer3d'"
-          new = "def pkg = 'com.ahmedsedawy.refereecareer3d.test'"
-          assert s.count(old) == 1
-          app.write_text(s.replace(old, new))
+          echo "REFEREE CAREER 3D - MERGE DIAGNOSIS" > "$REPORT"
+          echo "===================================" >> "$REPORT"
 
-          verifier = Path("android/tools/verify_game.py")
-          s = verifier.read_text()
-          old = '''require("def pkg = '"+pkg+"'" in (root/'app/build.gradle').read_text(),'applicationId')'''
-          new = '''require("def pkg = 'com.ahmedsedawy.refereecareer3d.test'" in (root/'app/build.gradle').read_text(),'applicationId')'''
-          assert s.count(old) == 1
-          verifier.write_text(s.replace(old, new))
+          for ZIP in "$OLD_ZIP" "$V5_ZIP"; do
+            echo "" >> "$REPORT"
+            echo "ARCHIVE: $ZIP" >> "$REPORT"
 
-          build = Path("android/tools/build-debug.sh")
-          s = build.read_text()
-          old_id = "com.ahmedsedawy.refereecareer3d"
-          new_id = "com.ahmedsedawy.refereecareer3d.test"
-          assert s.count(old_id) == 1
-          build.write_text(s.replace(old_id, new_id))
-          PY
+            if [ ! -f "$ZIP" ]; then
+              echo "ERROR: Archive not found" >> "$REPORT"
+              continue
+            fi
 
-      - name: Verify and prepare Gradle
-        run: |
-          set -euo pipefail
-          python3 android/tools/verify_game.py
-          python3 android/tools/prepare_wrapper.py
+            ls -lh "$ZIP" >> "$REPORT"
+            unzip -t "$ZIP" >> "$REPORT" 2>&1
 
-      - name: Build separate test APK
-        run: |
-          set -euo pipefail
-          bash android/tools/build-debug.sh
+            echo "TOP LEVEL CONTENTS:" >> "$REPORT"
+            unzip -Z1 "$ZIP" | cut -d/ -f1 | sort -u >> "$REPORT"
+          done
 
-      - name: Upload test APK
+          mkdir -p "$RUNNER_TEMP/old" "$RUNNER_TEMP/v5"
+
+          unzip -q "$OLD_ZIP" -d "$RUNNER_TEMP/old"
+          unzip -q "$V5_ZIP" -d "$RUNNER_TEMP/v5"
+
+          echo "" >> "$REPORT"
+          echo "OLD ANDROID PROJECT FILES" >> "$REPORT"
+          find "$RUNNER_TEMP/old" -type f \
+            \( -name "build.gradle" -o \
+               -name "build.gradle.kts" -o \
+               -name "AndroidManifest.xml" -o \
+               -name "settings.gradle" -o \
+               -name "settings.gradle.kts" \) \
+            >> "$REPORT"
+
+          echo "" >> "$REPORT"
+          echo "OLD GAME SYNC AND BUILD TOOLS" >> "$REPORT"
+          find "$RUNNER_TEMP/old" -type f \
+            \( -name "build-debug.sh" -o \
+               -name "verify_game.py" -o \
+               -name "prepare_wrapper.py" -o \
+               -name "README.md" \) \
+            >> "$REPORT"
+
+          echo "" >> "$REPORT"
+          echo "V5 SOURCE FILES" >> "$REPORT"
+          find "$RUNNER_TEMP/v5" -type f \
+            \( -name "*.js" -o \
+               -name "*.json" -o \
+               -name "*.css" -o \
+               -name "*.html" -o \
+               -name "*.mp3" -o \
+               -name "*.m2a" \) \
+            >> "$REPORT"
+
+          echo "" >> "$REPORT"
+          echo "V5 AUDIO FILES" >> "$REPORT"
+          find "$RUNNER_TEMP/v5" -type f \
+            \( -iname "*.mp3" -o -iname "*.m2a" -o -iname "*.wav" \) \
+            >> "$REPORT"
+
+          echo "" >> "$REPORT"
+          echo "ANDROID PROJECT CHECK" >> "$REPORT"
+          find "$RUNNER_TEMP/old" "$RUNNER_TEMP/v5" \
+            -type f -path "*/android/app/build.gradle" \
+            >> "$REPORT" || true
+
+          echo "" >> "$REPORT"
+          echo "DIAGNOSIS COMPLETE" >> "$REPORT"
+
+          cat "$REPORT"
+
+      - name: Upload diagnosis report
         uses: actions/upload-artifact@v7
         with:
-          name: RefereeCareer3D-TEST-debug.apk
-          path: android/build/verified/RefereeCareer3D-debug.apk
-          archive: false
+          name: REFEREE-MERGE-DIAGNOSIS
+          path: merge-diagnosis.txt
           if-no-files-found: error
