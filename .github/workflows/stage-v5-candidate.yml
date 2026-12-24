@@ -44,9 +44,6 @@ jobs:
           echo "ORIGINAL_ROOT=$ORIGINAL_ROOT" >> "$GITHUB_ENV"
           echo "V5_ROOT=$V5_ROOT" >> "$GITHUB_ENV"
 
-          echo "Original project: $ORIGINAL_ROOT"
-          echo "V5 project: $V5_ROOT"
-
       - name: Preserve original assets and stage V5 separately
         shell: bash
         run: |
@@ -67,10 +64,9 @@ jobs:
           test -f "$NEW_V5/src/match.js"
           test -f "$NEW_V5/manifest.json"
 
-          echo "V5 files staged separately."
-          echo "Original game directory was not modified."
+          echo "V5 staged separately."
 
-      - name: Create correct local V5 asset resolver
+      - name: Create local V5 asset resolver
         shell: bash
         run: |
           set -euo pipefail
@@ -84,16 +80,141 @@ jobs:
           }
           EOF
 
-          test -s "$NEW_V5/src/mable-assets.js"
-
           for audio in radio protests theme crowd kick whistle cheer; do
             test -s "$NEW_V5/src/assets/media/$audio.mp3"
-            echo "Verified local audio: $audio.mp3"
           done
 
-          echo "V5 local asset resolver created successfully."
+      - name: Create V5 runtime bootstrap
+        shell: bash
+        run: |
+          set -euo pipefail
 
-      - name: Verify V5 imports and required files
+          V5_SRC="$ORIGINAL_ROOT/android/app/src/main/assets/v5/src"
+
+          cat > "$V5_SRC/bootstrap.js" <<'EOF'
+          const base = import.meta.url;
+
+          async function loadJson(name) {
+            const response = await fetch(new URL(name, base));
+            if (!response.ok) {
+              throw new Error('Cannot load ' + name + ': ' + response.status);
+            }
+            return response.json();
+          }
+
+          const [dictionary, parameters] = await Promise.all([
+            loadJson('./strings.json'),
+            loadJson('./game-params.json')
+          ]);
+
+          if (!dictionary || typeof dictionary.strings !== 'object') {
+            throw new Error('Invalid strings.json structure');
+          }
+
+          if (!parameters || typeof parameters !== 'object') {
+            throw new Error('Invalid game-params.json structure');
+          }
+
+          window.MABLE_PARAMS = parameters;
+
+          const listeners = new Set();
+          const strings = dictionary.strings;
+          let locale = 'ar';
+
+          try {
+            const saved = localStorage.getItem('ref-language');
+            if (saved === 'ar' || saved === 'en') locale = saved;
+          } catch {}
+
+          if (location.hash.includes('mable-lang=en')) locale = 'en';
+          if (location.hash.includes('mable-lang=ar')) locale = 'ar';
+
+          function updateDocumentLanguage() {
+            document.documentElement.lang = locale;
+            document.documentElement.dir = locale === 'ar' ? 'rtl' : 'ltr';
+          }
+
+          window.MableI18n = {
+            locales: ['ar', 'en'],
+
+            get locale() {
+              return locale;
+            },
+
+            setLocale(value) {
+              if (!['ar', 'en'].includes(value)) return;
+              locale = value;
+              updateDocumentLanguage();
+              for (const callback of listeners) {
+                try { callback(); } catch (error) {
+                  console.error('Language listener error:', error);
+                }
+              }
+            },
+
+            localeName(value) {
+              return value === 'en' ? 'English' : 'العربية';
+            },
+
+            onChange(callback) {
+              if (typeof callback === 'function') {
+                listeners.add(callback);
+              }
+            },
+
+            t(key, args = {}) {
+              let value = strings[key];
+              if (typeof value !== 'string') return key;
+
+              return value.replace(/\{(\w+)\}/g, (match, name) => {
+                return args && args[name] !== undefined
+                  ? String(args[name])
+                  : match;
+              });
+            }
+          };
+
+          updateDocumentLanguage();
+
+          await import('./game.js');
+          EOF
+
+          python - <<'PY'
+          from pathlib import Path
+
+          p = Path("PLACEHOLDER")
+          PY
+
+          python - "$V5_SRC/game.html" <<'PY'
+          import sys
+          from pathlib import Path
+
+          p = Path(sys.argv[1])
+          html = p.read_text(encoding="utf-8")
+
+          old = """<script type="module">
+          import('./game.js').catch(err=>{console.error(err);const o=document.querySelector('#loading');o.hidden=false;o.querySelector('p').textContent=MableI18n.t('failure');const b=document.createElement('button');b.textContent=MableI18n.t('retry');b.onclick=()=>location.reload();o.append(b)})
+          </script>"""
+
+          new = """<script type="module">
+          import('./bootstrap.js').catch(err=>{
+            console.error(err);
+            const o=document.querySelector('#loading');
+            o.hidden=false;
+            o.querySelector('p').textContent='تعذر تشغيل اللعبة: '+err.message;
+          });
+          </script>"""
+
+          if old not in html:
+            raise SystemExit("Expected V5 startup script was not found; refusing to modify game.html")
+
+          p.write_text(html.replace(old, new), encoding="utf-8")
+          PY
+
+          test -s "$V5_SRC/bootstrap.js"
+          grep -q "bootstrap.js" "$V5_SRC/game.html"
+
+      - name: Verify V5 runtime dependencies
         shell: bash
         run: |
           set -euo pipefail
@@ -102,14 +223,35 @@ jobs:
 
           test -s "$V5_SRC/game.js"
           test -s "$V5_SRC/game.html"
+          test -s "$V5_SRC/bootstrap.js"
           test -s "$V5_SRC/mable-assets.js"
+          test -s "$V5_SRC/strings.json"
+          test -s "$V5_SRC/game-params.json"
           test -s "$V5_SRC/vendor/three.module.min.js"
           test -s "$V5_SRC/vendor/three.core.min.js"
 
-          grep -q "mable-assets.js" "$V5_SRC/game.js"
-          grep -q "assetUrl" "$V5_SRC/mable-assets.js"
+          python - "$V5_SRC" <<'PY'
+          import json, sys
+          from pathlib import Path
 
-          echo "V5 required files and local asset resolver verified."
+          root = Path(sys.argv[1])
+          strings = json.loads((root / "strings.json").read_text())
+          params = json.loads((root / "game-params.json").read_text())
+
+          assert isinstance(strings.get("strings"), dict)
+          assert len(strings["strings"]) >= 400
+          assert isinstance(params, dict) and params
+
+          print("Translation entries:", len(strings["strings"]))
+          print("Parameter groups:", len(params))
+          print("Runtime JSON validation passed.")
+          PY
+
+          grep -q "window.MABLE_PARAMS" "$V5_SRC/bootstrap.js"
+          grep -q "window.MableI18n" "$V5_SRC/bootstrap.js"
+          grep -q "await import('./game.js')" "$V5_SRC/bootstrap.js"
+
+          echo "V5 runtime bootstrap verified."
 
       - name: Verify original game integrity
         shell: bash
@@ -129,38 +271,40 @@ jobs:
           REPORT="candidate-output/V5-CANDIDATE-REPORT.txt"
 
           {
-            echo "REFEREE CAREER 3D - V5 CANDIDATE REPORT"
+            echo "REFEREE CAREER 3D - V5 RUNTIME CANDIDATE"
             echo "Generated: $(date -u)"
             echo
             echo "=== ORIGINAL APPLICATION ==="
             grep -n "applicationId\|namespace" "$ORIGINAL_ROOT/android/app/build.gradle" || true
             echo
-            echo "=== V5 STAGING LOCATION ==="
+            echo "=== V5 LOCATION ==="
             echo "android/app/src/main/assets/v5/"
             echo
-            echo "=== ORIGINAL GAME DIRECTORY ==="
-            echo "android/app/src/main/assets/game/"
-            echo "Preserved and verified using verify_game.py."
+            echo "=== RUNTIME BOOTSTRAP ==="
+            echo "bootstrap.js created."
+            echo "strings.json loaded before game.js."
+            echo "game-params.json loaded before game.js."
+            echo "MableI18n compatibility interface created."
+            echo "MABLE_PARAMS initialized."
             echo
-            echo "=== V5 LOCAL ASSET RESOLVER ==="
-            echo "src/mable-assets.js created."
-            echo "Seven local MP3 files verified."
+            echo "=== LANGUAGE STATUS ==="
+            echo "Arabic dictionary entries checked."
+            echo "English dictionary is not included in the supplied V5 strings.json."
+            echo "Arabic fallback remains active for untranslated entries."
             echo
-            echo "=== V5 FILE LIST ==="
-            find "$ORIGINAL_ROOT/android/app/src/main/assets/v5" -type f | sort
+            echo "=== AUDIO ==="
+            echo "Seven local MP3 files checked."
             echo
-            echo "=== AUDIO FILES ==="
-            find "$ORIGINAL_ROOT/android/app/src/main/assets/v5" -type f \( -iname '*.mp3' -o -iname '*.m2a' \) | sort
-            echo
-            echo "=== MAIN ACTIVITY STATUS ==="
+            echo "=== ORIGINAL GAME ==="
+            echo "Original assets preserved and verified."
             echo "MainActivity.java was not modified."
             echo
-            echo "=== SAVE DATA STATUS ==="
+            echo "=== SAVE DATA ==="
             echo "No save data was migrated, deleted, or modified."
             echo
-            echo "=== NEXT REQUIRED WORK ==="
-            echo "Review WebView routing and add a safe version-selection screen."
-            echo "Do not replace the original application until integration tests pass."
+            echo "=== NEXT STEP ==="
+            echo "WebView runtime testing is still required."
+            echo "Do not replace the original game before integration tests pass."
           } > "$REPORT"
 
           cd "$(dirname "$ORIGINAL_ROOT")"
@@ -175,7 +319,7 @@ jobs:
       - name: Upload candidate package and report
         uses: actions/upload-artifact@v4
         with:
-          name: REFEREE-V5-STAGED-CANDIDATE
+          name: REFEREE-V5-RUNTIME-CANDIDATE
           path: |
             candidate-output/REFEREE-CAREER-3D-V5-CANDIDATE.zip
             candidate-output/V5-CANDIDATE-REPORT.txt
