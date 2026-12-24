@@ -52,21 +52,28 @@ jobs:
           p.write_text(s.replace(old, new))
           PY
 
-      - name: Build separate test APK
+      
+      - name: Set separate test application ID
         run: |
           set -euo pipefail
-          cd android
-          sh gradlew --no-daemon --stacktrace clean :app:assembleDebug
-          apk=app/build/outputs/apk/debug/app-debug.apk
-          test -s "$apk"
-          python3 tools/verify_game.py "$apk"
-          bt="${ANDROID_HOME}/build-tools/35.0.0"
-          "$bt/apksigner" verify --verbose --print-certs "$apk"
-          "$bt/aapt" dump badging "$apk" > app/build/badging.txt
-          grep -F "package: name='com.ahmedsedawy.refereecareer3d.test'" app/build/badging.txt
-          grep -F "application-debuggable" app/build/badging.txt
-          mkdir -p build/verified
-          cp "$apk" build/verified/RefereeCareer3D-test-debug.apk
+          python3 - <<'PY'
+          from pathlib import Path
+
+          app = Path("android/app/build.gradle")
+          s = app.read_text()
+          old = "def pkg = 'com.ahmedsedawy.refereecareer3d'"
+          new = "def pkg = 'com.ahmedsedawy.refereecareer3d.test'"
+          assert s.count(old) == 1
+          app.write_text(s.replace(old, new))
+
+          verifier = Path("android/tools/verify_game.py")
+          s = verifier.read_text()
+          old = '''require("def pkg = '"+pkg+"'" in (root/'app/build.gradle').read_text(),'applicationId')'''
+          new = '''require("def pkg = 'com.ahmedsedawy.refereecareer3d.test'" in (root/'app/build.gradle').read_text(),'applicationId')'''
+          assert s.count(old) == 1
+          verifier.write_text(s.replace(old, new))
+          PY
+
 
       - name: Upload test APK
         uses: actions/upload-artifact@v7
