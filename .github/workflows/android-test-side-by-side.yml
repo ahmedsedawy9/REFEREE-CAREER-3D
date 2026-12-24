@@ -1,96 +1,36 @@
 
-name: Android Side-by-Side Test
-
-on:
-  workflow_dispatch:
-
-permissions:
-  contents: read
-
-jobs:
-  build-test:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 50
-
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Restore V5 game source with audio
+      - name: Diagnose and restore V5 source
         run: |
-          set -euo pipefail
+          set -uo pipefail
 
           ZIP="REFEREE_CAREER_3D_v5_WITH_AUDIO.zip"
-          test -f "$ZIP"
+
+          echo "=== CHECK ZIP ==="
+          ls -lh "$ZIP" || exit 1
+
+          echo "=== ARCHIVE CONTENTS ==="
+          unzip -l "$ZIP" | head -80
 
           mkdir -p "$RUNNER_TEMP/import"
-          unzip -q "$ZIP" -d "$RUNNER_TEMP/import"
+          unzip -q "$ZIP" -d "$RUNNER_TEMP/import" || exit 1
 
+          echo "=== ANDROID BUILD FILES ==="
+          find "$RUNNER_TEMP/import" -type f \
+            \( -name "build.gradle" -o -name "build.gradle.kts" \)
+
+          echo "=== ANDROID DIRECTORIES ==="
+          find "$RUNNER_TEMP/import" -type d -name android
+
+          echo "=== SOURCE CHECK ==="
           BUILD_FILE="$(find "$RUNNER_TEMP/import" -type f -path '*/android/app/build.gradle' -print -quit)"
-          test -n "$BUILD_FILE"
+
+          if [ -z "$BUILD_FILE" ]; then
+            echo "ERROR: android/app/build.gradle was not found."
+            exit 1
+          fi
 
           SOURCE_DIR="${BUILD_FILE%/android/app/build.gradle}"
           cp -a "$SOURCE_DIR/." "$GITHUB_WORKSPACE/"
 
-          test -f android/app/build.gradle
-          test -f android/tools/verify_game.py
-          test -f android/tools/build-debug.sh
-
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-
-      - name: Install Android SDK
-        run: |
-          set -euo pipefail
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
-            "platforms;android-35" \
-            "build-tools;34.0.0" \
-            "build-tools;35.0.0"
-
-      - name: Configure separate test identity
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          from pathlib import Path
-
-          app = Path("android/app/build.gradle")
-          s = app.read_text()
-          old = "def pkg = 'com.ahmedsedawy.refereecareer3d'"
-          new = "def pkg = 'com.ahmedsedawy.refereecareer3d.test'"
-          assert s.count(old) == 1, "Unexpected application ID configuration"
-          app.write_text(s.replace(old, new))
-
-          verifier = Path("android/tools/verify_game.py")
-          s = verifier.read_text()
-          old = '''require("def pkg = '"+pkg+"'" in (root/'app/build.gradle').read_text(),'applicationId')'''
-          new = '''require("def pkg = 'com.ahmedsedawy.refereecareer3d.test'" in (root/'app/build.gradle').read_text(),'applicationId')'''
-          assert s.count(old) == 1, "Unexpected verifier configuration"
-          verifier.write_text(s.replace(old, new))
-
-          build = Path("android/tools/build-debug.sh")
-          s = build.read_text()
-          old_id = "com.ahmedsedawy.refereecareer3d"
-          new_id = "com.ahmedsedawy.refereecareer3d.test"
-          assert s.count(old_id) == 1, "Unexpected build script package ID"
-          build.write_text(s.replace(old_id, new_id))
-          PY
-
-      - name: Verify and prepare Gradle
-        run: |
-          set -euo pipefail
-          python3 android/tools/verify_game.py
-          python3 android/tools/prepare_wrapper.py
-
-      - name: Build separate test APK
-        run: |
-          set -euo pipefail
-          bash android/tools/build-debug.sh
-
-      - name: Upload test APK
-        uses: actions/upload-artifact@v7
-        with:
-          name: RefereeCareer3D-TEST-debug.apk
-          path: android/build/verified/RefereeCareer3D-debug.apk
-          archive: false
-          if-no-files-found: error
+          ls -la android
+          ls -la android/app
