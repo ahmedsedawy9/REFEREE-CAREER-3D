@@ -159,6 +159,21 @@ jobs:
               -printf '%p (%s bytes)\n' | head -n 250
 
             echo
+          echo
+echo "15. FULL OLD MAINACTIVITY.java"
+cat "$OLD/android/app/src/main/java/com/ahmedsedawy/refereecareer3d/MainActivity.java"
+
+echo
+echo "16. FULL OLD CAREER.JS"
+cat "$OLD/android/app/src/main/assets/game/career.js"
+
+echo
+echo "17. FULL V5 CAREER.JS"
+cat "$V5/src/career.js"
+
+echo
+echo "18. FULL V5 GAME.HTML"
+cat "$V5/src/game.html"
             echo "END OF REPORT"
           } > "$REPORT"
 
