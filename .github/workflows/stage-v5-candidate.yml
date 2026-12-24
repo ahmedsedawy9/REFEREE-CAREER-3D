@@ -31,10 +31,12 @@ jobs:
 
           ORIGINAL_BUILD="$(find "$RUNNER_TEMP/original" -type f -path '*/android/app/build.gradle' -print -quit)"
           test -n "$ORIGINAL_BUILD"
+
           ORIGINAL_ROOT="$(dirname "$(dirname "$(dirname "$ORIGINAL_BUILD")")")"
 
           V5_HTML="$(find "$RUNNER_TEMP/v5" -type f -path '*/src/game.html' -print -quit)"
           test -n "$V5_HTML"
+
           V5_ROOT="$(dirname "$(dirname "$V5_HTML")")"
 
           test -f "$ORIGINAL_ROOT/android/app/src/main/AndroidManifest.xml"
@@ -84,6 +86,8 @@ jobs:
             test -s "$NEW_V5/src/assets/media/$audio.mp3"
           done
 
+          echo "Seven local audio files verified."
+
       - name: Create V5 runtime bootstrap
         shell: bash
         run: |
@@ -96,9 +100,11 @@ jobs:
 
           async function loadJson(name) {
             const response = await fetch(new URL(name, base));
+
             if (!response.ok) {
               throw new Error('Cannot load ' + name + ': ' + response.status);
             }
+
             return response.json();
           }
 
@@ -115,7 +121,19 @@ jobs:
             throw new Error('Invalid game-params.json structure');
           }
 
-          window.MABLE_PARAMS = parameters;
+          const numericParameters = {};
+
+          for (const [key, item] of Object.entries(parameters)) {
+            const value = item?.value ?? item;
+
+            if (typeof value !== 'number' || !Number.isFinite(value)) {
+              throw new Error('Invalid numeric parameter: ' + key);
+            }
+
+            numericParameters[key] = value;
+          }
+
+          window.MABLE_PARAMS = numericParameters;
 
           const listeners = new Set();
           const strings = dictionary.strings;
@@ -123,11 +141,19 @@ jobs:
 
           try {
             const saved = localStorage.getItem('ref-language');
-            if (saved === 'ar' || saved === 'en') locale = saved;
+
+            if (saved === 'ar' || saved === 'en') {
+              locale = saved;
+            }
           } catch {}
 
-          if (location.hash.includes('mable-lang=en')) locale = 'en';
-          if (location.hash.includes('mable-lang=ar')) locale = 'ar';
+          if (location.hash.includes('mable-lang=en')) {
+            locale = 'en';
+          }
+
+          if (location.hash.includes('mable-lang=ar')) {
+            locale = 'ar';
+          }
 
           function updateDocumentLanguage() {
             document.documentElement.lang = locale;
@@ -143,10 +169,18 @@ jobs:
 
             setLocale(value) {
               if (!['ar', 'en'].includes(value)) return;
+
               locale = value;
               updateDocumentLanguage();
+
+              try {
+                localStorage.setItem('ref-language', locale);
+              } catch {}
+
               for (const callback of listeners) {
-                try { callback(); } catch (error) {
+                try {
+                  callback();
+                } catch (error) {
                   console.error('Language listener error:', error);
                 }
               }
@@ -164,7 +198,10 @@ jobs:
 
             t(key, args = {}) {
               let value = strings[key];
-              if (typeof value !== 'string') return key;
+
+              if (typeof value !== 'string') {
+                return key;
+              }
 
               return value.replace(/\{(\w+)\}/g, (match, name) => {
                 return args && args[name] !== undefined
@@ -178,12 +215,6 @@ jobs:
 
           await import('./game.js');
           EOF
-
-          python - <<'PY'
-          from pathlib import Path
-
-          p = Path("PLACEHOLDER")
-          PY
 
           python - "$V5_SRC/game.html" <<'PY'
           import sys
@@ -200,19 +231,26 @@ jobs:
           import('./bootstrap.js').catch(err=>{
             console.error(err);
             const o=document.querySelector('#loading');
-            o.hidden=false;
-            o.querySelector('p').textContent='تعذر تشغيل اللعبة: '+err.message;
+            if(o){
+              o.hidden=false;
+              const message=o.querySelector('p');
+              if(message) message.textContent='تعذر تشغيل اللعبة: '+err.message;
+            }
           });
           </script>"""
 
           if old not in html:
-            raise SystemExit("Expected V5 startup script was not found; refusing to modify game.html")
+            raise SystemExit(
+              "Expected V5 startup script was not found; refusing to modify game.html"
+            )
 
           p.write_text(html.replace(old, new), encoding="utf-8")
           PY
 
           test -s "$V5_SRC/bootstrap.js"
           grep -q "bootstrap.js" "$V5_SRC/game.html"
+
+          echo "V5 runtime bootstrap created."
 
       - name: Verify V5 runtime dependencies
         shell: bash
@@ -235,23 +273,36 @@ jobs:
           from pathlib import Path
 
           root = Path(sys.argv[1])
-          strings = json.loads((root / "strings.json").read_text())
-          params = json.loads((root / "game-params.json").read_text())
+
+          strings = json.loads(
+            (root / "strings.json").read_text(encoding="utf-8")
+          )
+
+          params = json.loads(
+            (root / "game-params.json").read_text(encoding="utf-8")
+          )
 
           assert isinstance(strings.get("strings"), dict)
           assert len(strings["strings"]) >= 400
           assert isinstance(params, dict) and params
 
+          for key, item in params.items():
+            value = item.get("value") if isinstance(item, dict) else item
+
+            assert isinstance(value, (int, float)) and not isinstance(value, bool), (
+              f"Invalid parameter value: {key}"
+            )
+
           print("Translation entries:", len(strings["strings"]))
           print("Parameter groups:", len(params))
-          print("Runtime JSON validation passed.")
+          print("Numeric parameter validation passed.")
           PY
 
-          grep -q "window.MABLE_PARAMS" "$V5_SRC/bootstrap.js"
+          grep -q "window.MABLE_PARAMS = numericParameters" "$V5_SRC/bootstrap.js"
           grep -q "window.MableI18n" "$V5_SRC/bootstrap.js"
           grep -q "await import('./game.js')" "$V5_SRC/bootstrap.js"
 
-          echo "V5 runtime bootstrap verified."
+          echo "V5 runtime dependencies verified."
 
       - name: Verify original game integrity
         shell: bash
@@ -259,6 +310,7 @@ jobs:
           set -euo pipefail
 
           cd "$ORIGINAL_ROOT/android"
+
           python tools/verify_game.py
 
           echo "Original game integrity verification passed."
@@ -284,13 +336,13 @@ jobs:
             echo "bootstrap.js created."
             echo "strings.json loaded before game.js."
             echo "game-params.json loaded before game.js."
+            echo "Numeric parameter values extracted."
             echo "MableI18n compatibility interface created."
-            echo "MABLE_PARAMS initialized."
             echo
             echo "=== LANGUAGE STATUS ==="
             echo "Arabic dictionary entries checked."
             echo "English dictionary is not included in the supplied V5 strings.json."
-            echo "Arabic fallback remains active for untranslated entries."
+            echo "Arabic dictionary remains the available translation source."
             echo
             echo "=== AUDIO ==="
             echo "Seven local MP3 files checked."
@@ -309,7 +361,9 @@ jobs:
 
           cd "$(dirname "$ORIGINAL_ROOT")"
 
-          zip -qr "$GITHUB_WORKSPACE/candidate-output/REFEREE-CAREER-3D-V5-CANDIDATE.zip" "$(basename "$ORIGINAL_ROOT")"
+          zip -qr \
+            "$GITHUB_WORKSPACE/candidate-output/REFEREE-CAREER-3D-V5-CANDIDATE.zip" \
+            "$(basename "$ORIGINAL_ROOT")"
 
           test -s "$GITHUB_WORKSPACE/candidate-output/REFEREE-CAREER-3D-V5-CANDIDATE.zip"
           test -s "$GITHUB_WORKSPACE/$REPORT"
