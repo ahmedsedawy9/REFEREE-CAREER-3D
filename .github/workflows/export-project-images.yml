@@ -1,0 +1,113 @@
+
+name: REFEREE CAREER 3D - Export Project Images
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  export-images:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract images from project archives
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          OLD_ZIP="RefereeCareer3D.zip"
+          V5_ZIP="REFEREE_CAREER_3D_v5_WITH_AUDIO.zip"
+
+          test -f "$OLD_ZIP"
+          test -f "$V5_ZIP"
+
+          mkdir -p "$RUNNER_TEMP/old" "$RUNNER_TEMP/v5"
+          mkdir -p "$RUNNER_TEMP/export/old" "$RUNNER_TEMP/export/v5"
+
+          unzip -q "$OLD_ZIP" -d "$RUNNER_TEMP/old"
+          unzip -q "$V5_ZIP" -d "$RUNNER_TEMP/v5"
+
+          OLD_ROOT="$RUNNER_TEMP/old/RefereeCareer3D"
+          V5_ROOT="$RUNNER_TEMP/v5/REFEREE_CAREER_3D"
+
+          test -d "$OLD_ROOT"
+          test -d "$V5_ROOT"
+
+          OLD_GAME="$OLD_ROOT/android/app/src/main/assets/game"
+
+          test -d "$OLD_GAME"
+          test -d "$V5_ROOT"
+
+          OLD_LIST="$RUNNER_TEMP/old-images.txt"
+          V5_LIST="$RUNNER_TEMP/v5-images.txt"
+
+          find "$OLD_GAME" -type f \( \
+            -iname '*.png' -o \
+            -iname '*.jpg' -o \
+            -iname '*.jpeg' -o \
+            -iname '*.webp' -o \
+            -iname '*.svg' -o \
+            -iname '*.gif' -o \
+            -iname '*.avif' \
+          \) -print0 > "$OLD_LIST"
+
+          find "$V5_ROOT" -type f \( \
+            -iname '*.png' -o \
+            -iname '*.jpg' -o \
+            -iname '*.jpeg' -o \
+            -iname '*.webp' -o \
+            -iname '*.svg' -o \
+            -iname '*.gif' -o \
+            -iname '*.avif' \
+          \) -print0 > "$V5_LIST"
+
+          (
+            cd "$OLD_GAME"
+            find . -type f \( \
+              -iname '*.png' -o -iname '*.jpg' -o \
+              -iname '*.jpeg' -o -iname '*.webp' -o \
+              -iname '*.svg' -o -iname '*.gif' -o \
+              -iname '*.avif' \
+            \) -exec cp --parents -t "$RUNNER_TEMP/export/old" {} +
+          )
+
+          (
+            cd "$V5_ROOT"
+            find . -type f \( \
+              -iname '*.png' -o -iname '*.jpg' -o \
+              -iname '*.jpeg' -o -iname '*.webp' -o \
+              -iname '*.svg' -o -iname '*.gif' -o \
+              -iname '*.avif' \
+            \) -exec cp --parents -t "$RUNNER_TEMP/export/v5" {} +
+          )
+
+          {
+            echo "REFEREE CAREER 3D - IMAGE INVENTORY"
+            echo "==================================="
+            echo
+            echo "OLD VERSION IMAGE COUNT: $(grep -ac . "$OLD_LIST" || true)"
+            echo "V5 IMAGE COUNT: $(grep -ac . "$V5_LIST" || true)"
+            echo
+            echo "OLD VERSION FILES:"
+            tr '\0' '\n' < "$OLD_LIST"
+            echo
+            echo "V5 FILES:"
+            tr '\0' '\n' < "$V5_LIST"
+          } > "$RUNNER_TEMP/export/IMAGE-INDEX.txt"
+
+          echo "Image collection completed."
+          find "$RUNNER_TEMP/export" -type f
+
+      - name: Upload collected images
+        uses: actions/upload-artifact@v4
+        with:
+          name: REFEREE-PROJECT-IMAGES
+          path: ${{ runner.temp }}/export/
+          if-no-files-found: error
+          retention-days: 7
