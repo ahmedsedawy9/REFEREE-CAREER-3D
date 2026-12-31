@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs>
+ <linearGradient id="gold" x2=".55" y2="1"><stop stop-color="#ffffff"/><stop offset=".23" stop-color="#93eaff"/><stop offset=".45" stop-color="#e1f9ff"/><stop offset=".64" stop-color="#1980f4"/><stop offset=".85" stop-color="#6cdcff"/><stop offset="1" stop-color="#007bad"/></linearGradient>
+ <linearGradient id="blue" x2=".25" y2=".99"><stop stop-color="#135ab6"/><stop offset=".55" stop-color="#061327"/><stop offset="1" stop-color="#010610"/></linearGradient>
+ <linearGradient id="silver" x2=".5" y2="1"><stop stop-color="white"/><stop offset=".62" stop-color="#edf6ff"/><stop offset="1" stop-color="#7993b3"/></linearGradient>
+</defs>
+<path d="M128 4L238 35V115Q238 202 128 253Q18 202 18 115V35Z" fill="url(#gold)" stroke="#0b1322" stroke-width="4"/>
+<path d="M128 17L226 44V115Q226 194 128 240Q30 194 30 115V44Z" fill="url(#blue)"/>
+<path d="M128 26L218 51V115Q218 185 128 231Q38 185 38 115V51Z" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<g transform="translate(128 51)" fill="url(#gold)"><path id="star" d="M0 -15L4 -5L15 -4L7 3L9 14L0 8L-9 14L-7 3L-15 -4L-4 -5Z"/><path d="M-67 10L-24 -1L-24 5ZM67 10L24 -1L24 5Z"/></g>
+<g stroke="#040f23" stroke-width="4">
+<rect x="62" y="69" width="54" height="80" rx="7" transform="rotate(-18 97 111)" fill="#ff3745"/>
+<rect x="105" y="71" width="54" height="80" rx="7" transform="rotate(10 136 111)" fill="#ffcf19"/>
+<g transform="translate(0 12) rotate(-15 125 133)">
+<circle cx="55" cy="131" r="11" fill="none" stroke="#cbf5ff" stroke-width="6"/>
+<path d="M100 99H137V111H154V99H207V132L140 145A41 41 0 1 1 100 99Z" fill="url(#gold)" stroke-width="7"/>
+<circle cx="99" cy="140" r="27" fill="url(#blue)"/>
+<circle cx="99" cy="140" r="19" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<path d="M162 110H198" fill="none" stroke="#f7fcff" stroke-width="5"/>
+</g>
+<circle cx="136" cy="185" r="34" fill="url(#silver)" stroke-width="6"/>
+</g>
+<g transform="translate(136 185)" fill="#051228" stroke="#051228" stroke-width="2">
+<path d="M0 -13L12 -4L8 10H-8L-12 -4Z M0 -13V-28 M12 -4L28 -9 M8 10L18 24 M-8 10L-18 24 M-12 -4L-28 -9"/>
+<path id="edge" d="M-12 -29L0 -23L12 -29L0 -33Z"/>
+<path d="M24 -20L23 -7L31 2L32 -12Z M28 14L15 17L11 30L23 25Z M-28 14L-15 17L-11 30L-23 25Z M-24 -20L-23 -7L-31 2L-32 -12Z"/>
+</g></svg>

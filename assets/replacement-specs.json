@@ -1,0 +1,853 @@
+{
+  "applause": {
+    "type": "soundEffect",
+    "token": "game-audio://applause",
+    "request": {
+      "id": "applause",
+      "description": "thousands of spectators erupt in excited applause, cheers and clapping",
+      "durationMs": 3400,
+      "required": false
+    }
+  },
+  "arAdded": {
+    "type": "tts",
+    "token": "game-audio://arAdded",
+    "request": {
+      "id": "arAdded",
+      "text": "ندخل الآن في الوقت بدل الضائع.",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arAppeal": {
+    "type": "tts",
+    "token": "game-audio://arAppeal",
+    "request": {
+      "id": "arAppeal",
+      "text": "يا حكم! مخالفة!",
+      "voice": "Egyptian Arabic male football player shouting urgently across the pitch",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arCard": {
+    "type": "tts",
+    "token": "game-audio://arCard",
+    "request": {
+      "id": "arCard",
+      "text": "الحكم يُشهِر البطاقة.",
+      "voice": "Male Egyptian Arabic football commentator speaking clear modern standard Arabic, resonant energetic live match broadcast, natural inflection",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arChance": {
+    "type": "tts",
+    "token": "game-audio://arChance",
+    "request": {
+      "id": "arChance",
+      "text": "فرصة أمام المرمى!",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arCoach": {
+    "type": "tts",
+    "token": "game-audio://arCoach",
+    "request": {
+      "id": "arCoach",
+      "text": "ركّزوا في التغطية!",
+      "voice": "Egyptian Arabic male football player shouting urgently across the pitch",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arContact": {
+    "type": "tts",
+    "token": "game-audio://arContact",
+    "request": {
+      "id": "arContact",
+      "text": "تدخّل قوي، والحكم قريب من اللقطة.",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arCount": {
+    "type": "tts",
+    "token": "game-audio://arCount",
+    "request": {
+      "id": "arCount",
+      "text": "القرار النهائي، الهدف صحيح!",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arDanger": {
+    "type": "tts",
+    "token": "game-audio://arDanger",
+    "request": {
+      "id": "arDanger",
+      "text": "هجمة خطيرة، والمساحات مفتوحة!",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arEnd": {
+    "type": "tts",
+    "token": "game-audio://arEnd",
+    "request": {
+      "id": "arEnd",
+      "text": "صافرة النهاية، تنتهي المباراة هنا.",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arFoul": {
+    "type": "tts",
+    "token": "game-audio://arFoul",
+    "request": {
+      "id": "arFoul",
+      "text": "تدخّل قوي، والحكم قريب من اللقطة.",
+      "voice": "Male Egyptian Arabic football commentator speaking clear modern standard Arabic, resonant energetic live match broadcast, natural inflection",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arFourth": {
+    "type": "tts",
+    "token": "game-audio://arFourth",
+    "request": {
+      "id": "arFourth",
+      "text": "التبديل جاهز، يا حكم.",
+      "voice": "Arabic adult male referee giving clear concise radio instructions",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arGoal": {
+    "type": "tts",
+    "token": "game-audio://arGoal",
+    "request": {
+      "id": "arGoal",
+      "text": "هدف! الكرة تعانق الشباك!",
+      "voice": "Male Egyptian Arabic football commentator speaking clear modern standard Arabic, resonant energetic live match broadcast, natural inflection",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arHalf": {
+    "type": "tts",
+    "token": "game-audio://arHalf",
+    "request": {
+      "id": "arHalf",
+      "text": "نهاية الشوط الأول.",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arLine": {
+    "type": "tts",
+    "token": "game-audio://arLine",
+    "request": {
+      "id": "arLine",
+      "text": "الراية مرفوعة.",
+      "voice": "Arabic adult male referee giving clear concise radio instructions",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arNoGoal": {
+    "type": "tts",
+    "token": "game-audio://arNoGoal",
+    "request": {
+      "id": "arNoGoal",
+      "text": "الحكم يُلغي الهدف.",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arOff": {
+    "type": "tts",
+    "token": "game-audio://arOff",
+    "request": {
+      "id": "arOff",
+      "text": "راية المساعد ترتفع، هل هناك تسلل؟",
+      "voice": "Male Egyptian Arabic football commentator speaking clear modern standard Arabic, resonant energetic live match broadcast, natural inflection",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arPenalty": {
+    "type": "tts",
+    "token": "game-audio://arPenalty",
+    "request": {
+      "id": "arPenalty",
+      "text": "الحكم يشير إلى نقطة الجزاء!",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arRed": {
+    "type": "tts",
+    "token": "game-audio://arRed",
+    "request": {
+      "id": "arRed",
+      "text": "بطاقة حمراء مباشرة!",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arRefMonitor": {
+    "type": "tts",
+    "token": "game-audio://arRefMonitor",
+    "request": {
+      "id": "arRefMonitor",
+      "text": "يرجى مراجعة الحالة عبر شاشة الفار.",
+      "voice": "Professional male Egyptian Arabic video assistant referee speaking clearly and concisely into a headset, firm neutral sports official.",
+      "context": "calm",
+      "required": false
+    }
+  },
+  "arRestart": {
+    "type": "tts",
+    "token": "game-audio://arRestart",
+    "request": {
+      "id": "arRestart",
+      "text": "الكرة تعود إلى اللعب.",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arReviewOff": {
+    "type": "tts",
+    "token": "game-audio://arReviewOff",
+    "request": {
+      "id": "arReviewOff",
+      "text": "القرار النهائي، تسلّل.",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arSecond": {
+    "type": "tts",
+    "token": "game-audio://arSecond",
+    "request": {
+      "id": "arSecond",
+      "text": "انطلاق الشوط الثاني.",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arStart": {
+    "type": "tts",
+    "token": "game-audio://arStart",
+    "request": {
+      "id": "arStart",
+      "text": "صافرة البداية، وتنطلق المباراة!",
+      "voice": "Male Egyptian Arabic football commentator speaking clear modern standard Arabic, resonant energetic live match broadcast, natural inflection",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arTeams": {
+    "type": "tts",
+    "token": "game-audio://arTeams",
+    "request": {
+      "id": "arTeams",
+      "text": "الفريق الأزرق في مواجهة الفريق الأحمر.",
+      "voice": "Native Arabic male football broadcast commentator, energetic expressive modern standard Arabic, clear fast sports delivery",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arVar": {
+    "type": "tts",
+    "token": "game-audio://arVar",
+    "request": {
+      "id": "arVar",
+      "text": "الحكم يراجع اللقطة مع غرفة الفيديو.",
+      "voice": "Male Egyptian Arabic football commentator speaking clear modern standard Arabic, resonant energetic live match broadcast, natural inflection",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "arWall": {
+    "type": "tts",
+    "token": "game-audio://arWall",
+    "request": {
+      "id": "arWall",
+      "text": "ارجعوا للخلف!",
+      "voice": "Egyptian Arabic male football player shouting urgently across the pitch",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "boos": {
+    "type": "soundEffect",
+    "token": "game-audio://boos",
+    "request": {
+      "id": "boos",
+      "description": "a section of football supporters boo in unison and jeer loudly",
+      "durationMs": 2550,
+      "required": false
+    }
+  },
+  "chant": {
+    "type": "soundEffect",
+    "token": "game-audio://chant",
+    "request": {
+      "id": "chant",
+      "description": "large soccer stadium crowd chanting a rhythmic wordless chant with drums",
+      "durationMs": 5400,
+      "required": false
+    }
+  },
+  "crowd": {
+    "type": "soundEffect",
+    "token": "game-audio://crowd",
+    "request": {
+      "id": "crowd",
+      "description": "continuous distant packed football stadium fans cheering and clapping diffuse roaring, no music",
+      "durationMs": 10000,
+      "required": false
+    }
+  },
+  "finalwhistle": {
+    "type": "soundEffect",
+    "token": "game-audio://finalwhistle",
+    "request": {
+      "id": "finalwhistle",
+      "description": "three distinct blasts of referee whistle ending in long sustained whistle",
+      "durationMs": 2800,
+      "required": false
+    }
+  },
+  "foulWhistle": {
+    "type": "soundEffect",
+    "token": "game-audio://foulWhistle",
+    "request": {
+      "id": "foulWhistle",
+      "description": "Short sharp shrill soccer referee whistle hard attack and tiny natural stadium tail",
+      "durationMs": 700,
+      "required": false
+    }
+  },
+  "halfWhistle": {
+    "type": "soundEffect",
+    "token": "game-audio://halfWhistle",
+    "request": {
+      "id": "halfWhistle",
+      "description": "Professional football referee gives two quick distinct shrill whistle blasts then silence",
+      "durationMs": 1250,
+      "required": false
+    }
+  },
+  "kick": {
+    "type": "soundEffect",
+    "token": "game-audio://kick",
+    "request": {
+      "id": "kick",
+      "description": "short leather soccer ball impact from boot on grass",
+      "durationMs": 350,
+      "required": false
+    }
+  },
+  "lineCue": {
+    "type": "soundEffect",
+    "token": "game-audio://lineCue",
+    "request": {
+      "id": "lineCue",
+      "description": "Two precise electronic confirmation pips in a football video review booth",
+      "durationMs": 390,
+      "required": false
+    }
+  },
+  "match": {
+    "type": "music",
+    "token": "game-audio://match",
+    "request": {
+      "id": "match",
+      "description": "Contemporary football broadcast instrumental, restrained driving bass ostinato, atmospheric strings, light stadium percussion, calm concentration",
+      "tags": "sports electronic orchestral, 110 bpm, instrumental",
+      "durationMs": 30000,
+      "required": false
+    }
+  },
+  "penWhistle": {
+    "type": "soundEffect",
+    "token": "game-audio://penWhistle",
+    "request": {
+      "id": "penWhistle",
+      "description": "Piercing forceful pea-less soccer referee whistle, one assertive sustained blast trailing in stadium air",
+      "durationMs": 1400,
+      "required": false
+    }
+  },
+  "post": {
+    "type": "soundEffect",
+    "token": "game-audio://post",
+    "request": {
+      "id": "post",
+      "description": "leather football slamming into hollow metal goalpost with a ringing clang",
+      "durationMs": 800,
+      "required": false
+    }
+  },
+  "protest": {
+    "type": "soundEffect",
+    "token": "game-audio://protest",
+    "request": {
+      "id": "protest",
+      "description": "several frustrated adult male athletes raising their voices in objection, no clear words, field recording",
+      "durationMs": 1700,
+      "required": false
+    }
+  },
+  "pttAngle": {
+    "type": "tts",
+    "token": "game-audio://pttAngle",
+    "request": {
+      "id": "pttAngle",
+      "text": "هل تأكّدتم من زوايا التصوير؟",
+      "voice": "firm baritone male Egyptian main football referee age 40, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttAngles": {
+    "type": "tts",
+    "token": "game-audio://pttAngles",
+    "request": {
+      "id": "pttAngles",
+      "text": "زوايا التصوير متاحة، الإعادة جاهزة.",
+      "voice": "bright articulate male Egyptian analyst age 29, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttArea": {
+    "type": "tts",
+    "token": "game-audio://pttArea",
+    "request": {
+      "id": "pttArea",
+      "text": "هل كان التدخل داخل منطقة الجزاء؟",
+      "voice": "firm baritone male Egyptian main football referee age 40, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttBehind": {
+    "type": "tts",
+    "token": "game-audio://pttBehind",
+    "request": {
+      "id": "pttBehind",
+      "text": "نعم، حدث احتكاك واضح من الخلف.",
+      "voice": "young male clear higher Egyptian assistant referee, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttBench": {
+    "type": "tts",
+    "token": "game-audio://pttBench",
+    "request": {
+      "id": "pttBench",
+      "text": "ما الوضع عندك يا حكم رابع؟",
+      "voice": "firm baritone male Egyptian main football referee age 40, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttBlind": {
+    "type": "tts",
+    "token": "game-audio://pttBlind",
+    "request": {
+      "id": "pttBlind",
+      "text": "زاوية التصوير غير متاحة.",
+      "voice": "bright articulate male Egyptian analyst age 29, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttCheck": {
+    "type": "tts",
+    "token": "game-audio://pttCheck",
+    "request": {
+      "id": "pttCheck",
+      "text": "هل تسمعني بوضوح؟",
+      "voice": "firm baritone male Egyptian main football referee age 40, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttClick": {
+    "type": "soundEffect",
+    "token": "game-audio://pttClick",
+    "request": {
+      "id": "pttClick",
+      "description": "very short gentle sports official headset radio squelch, single subtle high electronic radio chirp followed by soft clipped static tail, dry, no voice",
+      "durationMs": 370,
+      "required": false
+    }
+  },
+  "pttCopy": {
+    "type": "tts",
+    "token": "game-audio://pttCopy",
+    "request": {
+      "id": "pttCopy",
+      "text": "وصلتني الرسالة، سأتوجه للمراجعة.",
+      "voice": "firm baritone male Egyptian main football referee age 40, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttFair": {
+    "type": "tts",
+    "token": "game-audio://pttFair",
+    "request": {
+      "id": "pttFair",
+      "text": "التحام قانوني، استمر في اللعب.",
+      "voice": "young male clear higher Egyptian assistant referee, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttFight": {
+    "type": "tts",
+    "token": "game-audio://pttFight",
+    "request": {
+      "id": "pttFight",
+      "text": "هناك اشتباك، سأساعدك في فصل اللاعبين.",
+      "voice": "older male Egyptian fourth official low gravelly assertive voice, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttFlag": {
+    "type": "tts",
+    "token": "game-audio://pttFlag",
+    "request": {
+      "id": "pttFlag",
+      "text": "راجع خط التسلل عند لحظة التمرير.",
+      "voice": "bright articulate male Egyptian analyst age 29, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttFoul": {
+    "type": "tts",
+    "token": "game-audio://pttFoul",
+    "request": {
+      "id": "pttFoul",
+      "text": "هل شاهدت المخالفة؟",
+      "voice": "firm baritone male Egyptian main football referee age 40, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttGoal": {
+    "type": "tts",
+    "token": "game-audio://pttGoal",
+    "request": {
+      "id": "pttGoal",
+      "text": "تحقّق من عبور الكرة بكاملها.",
+      "voice": "calm Egyptian male video referee age 46 measured precise voice, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttHand": {
+    "type": "tts",
+    "token": "game-audio://pttHand",
+    "request": {
+      "id": "pttHand",
+      "text": "شاهدت لمسة يد.",
+      "voice": "Egyptian male assistant referee age 38 husky warm mid tone, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttInside": {
+    "type": "tts",
+    "token": "game-audio://pttInside",
+    "request": {
+      "id": "pttInside",
+      "text": "نعم، داخل المنطقة.",
+      "voice": "young male clear higher Egyptian assistant referee, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttLine": {
+    "type": "tts",
+    "token": "game-audio://pttLine",
+    "request": {
+      "id": "pttLine",
+      "text": "أين كان المهاجم لحظة التمرير؟",
+      "voice": "firm baritone male Egyptian main football referee age 40, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttMedical": {
+    "type": "tts",
+    "token": "game-audio://pttMedical",
+    "request": {
+      "id": "pttMedical",
+      "text": "هناك إصابة، الطاقم الطبي جاهز.",
+      "voice": "older male Egyptian fourth official low gravelly assertive voice, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttOff": {
+    "type": "tts",
+    "token": "game-audio://pttOff",
+    "request": {
+      "id": "pttOff",
+      "text": "المهاجم متقدم لحظة التمرير، تسلل.",
+      "voice": "young male clear higher Egyptian assistant referee, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttOn": {
+    "type": "tts",
+    "token": "game-audio://pttOn",
+    "request": {
+      "id": "pttOn",
+      "text": "المهاجم في موقف سليم، لا تسلل.",
+      "voice": "Egyptian male assistant referee age 38 husky warm mid tone, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttOut": {
+    "type": "tts",
+    "token": "game-audio://pttOut",
+    "request": {
+      "id": "pttOut",
+      "text": "الكرة خرجت بكاملها من خط التماس.",
+      "voice": "young male clear higher Egyptian assistant referee, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttOutside": {
+    "type": "tts",
+    "token": "game-audio://pttOutside",
+    "request": {
+      "id": "pttOutside",
+      "text": "خارج منطقة الجزاء.",
+      "voice": "Egyptian male assistant referee age 38 husky warm mid tone, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttProtest": {
+    "type": "tts",
+    "token": "game-audio://pttProtest",
+    "request": {
+      "id": "pttProtest",
+      "text": "هناك اعتراض من المنطقة الفنية.",
+      "voice": "older male Egyptian fourth official low gravelly assertive voice, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttQuiet": {
+    "type": "tts",
+    "token": "game-audio://pttQuiet",
+    "request": {
+      "id": "pttQuiet",
+      "text": "المنطقة الفنية هادئة، وأنا معك.",
+      "voice": "older male Egyptian fourth official low gravelly assertive voice, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttReadyA": {
+    "type": "tts",
+    "token": "game-audio://pttReadyA",
+    "request": {
+      "id": "pttReadyA",
+      "text": "أسمعك بوضوح، أتابع خط التسلل.",
+      "voice": "young male clear higher Egyptian assistant referee, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttReadyB": {
+    "type": "tts",
+    "token": "game-audio://pttReadyB",
+    "request": {
+      "id": "pttReadyB",
+      "text": "الصوت واضح، أراقب خط التماس.",
+      "voice": "Egyptian male assistant referee age 38 husky warm mid tone, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttReview": {
+    "type": "tts",
+    "token": "game-audio://pttReview",
+    "request": {
+      "id": "pttReview",
+      "text": "نوصي بمراجعة الحالة على الشاشة.",
+      "voice": "calm Egyptian male video referee age 46 measured precise voice, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttScreen": {
+    "type": "tts",
+    "token": "game-audio://pttScreen",
+    "request": {
+      "id": "pttScreen",
+      "text": "أعد اللقطة ببطء وتحقق من نقطة التلامس.",
+      "voice": "calm Egyptian male video referee age 46 measured precise voice, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttStandby": {
+    "type": "tts",
+    "token": "game-audio://pttStandby",
+    "request": {
+      "id": "pttStandby",
+      "text": "قناة الفيديو جاهزة، في انتظار الحالة.",
+      "voice": "bright articulate male Egyptian analyst age 29, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttTrip": {
+    "type": "tts",
+    "token": "game-audio://pttTrip",
+    "request": {
+      "id": "pttTrip",
+      "text": "نعم، هناك عرقلة واضحة.",
+      "voice": "Egyptian male assistant referee age 38 husky warm mid tone, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttVideo": {
+    "type": "tts",
+    "token": "game-audio://pttVideo",
+    "request": {
+      "id": "pttVideo",
+      "text": "غرفة الفيديو، هل نحتاج إلى مراجعة؟",
+      "voice": "firm baritone male Egyptian main football referee age 40, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "pttWatching": {
+    "type": "tts",
+    "token": "game-audio://pttWatching",
+    "request": {
+      "id": "pttWatching",
+      "text": "نراقب اللعب، لا توجد حالة للمراجعة الآن.",
+      "voice": "calm Egyptian male video referee age 46 measured precise voice, Arabic short headset radio transmission, succinct and professional, clear close microphone, no music",
+      "context": "quick",
+      "required": false
+    }
+  },
+  "rainfield": {
+    "type": "soundEffect",
+    "token": "game-audio://rainfield",
+    "request": {
+      "id": "rainfield",
+      "description": "Continuous realistic rain pattering on grass and stadium awning, consistent heavy rainfall, no voices, seamless",
+      "durationMs": 9000,
+      "required": false
+    }
+  },
+  "refereeNightEntrance": {
+    "type": "image",
+    "id": "refereeNightEntrance",
+    "token": "game-asset://refereeNightEntrance",
+    "style": "High-end realistic 3D football video game promotional key art, richly detailed cloth, skin and light, sharp contrast, blue black gold white, subtle anamorphic bloom.",
+    "description": "Full bleed cinematic key art backdrop for an original realistic soccer referee simulator. A single athletic Egyptian male football referee with olive skin, cropped dark hair, clean sharp short beard and black communications headset, stern eyes, in vivid rich golden yellow pro textured jersey with black collar and details and blank dark navy shield pocket and black sports watch, at NIGHT on a packed stadium pitch. He is blowing a dark whistle in his fingers at his mouth looking right in 3/4 side profile, other arm relaxed. Waist-up hero takes the entire LEFT HALF with eye at 28% across 28% down and waist near bottom, his face and shirt very well lit, dark navy shadows, dramatic warm golden edge light, atmosphere of fine lit mist and few gold sparks. Sweeping bright cool white stadium lights arch behind him and blurred crowd with small flags, narrow green of pitch at very bottom. RIGHT HALF entirely negative space dark navy dim stadium background fading almost black. Strong asymmetric composition. No writing at all, no typography, no logos, no UI or borders, no other foreground people.",
+    "purpose": {
+      "type": "general"
+    },
+    "aspect_ratio": "16:9",
+    "remove_background": false,
+    "required": false
+  },
+  "reviewCue": {
+    "type": "soundEffect",
+    "token": "game-audio://reviewCue",
+    "request": {
+      "id": "reviewCue",
+      "description": "Subtle sports broadcast replay transition, soft sweep and a tight electronic click",
+      "durationMs": 550,
+      "required": false
+    }
+  },
+  "stopwhistle": {
+    "type": "soundEffect",
+    "token": "game-audio://stopwhistle",
+    "request": {
+      "id": "stopwhistle",
+      "description": "two urgent sharp short football referee whistle blasts stadium reverb",
+      "durationMs": 1150,
+      "required": false
+    }
+  },
+  "strike": {
+    "type": "soundEffect",
+    "token": "game-audio://strike",
+    "request": {
+      "id": "strike",
+      "description": "powerful crisp football boot striking hard inflated leather soccer ball",
+      "durationMs": 500,
+      "required": false
+    }
+  },
+  "tackle": {
+    "type": "soundEffect",
+    "token": "game-audio://tackle",
+    "request": {
+      "id": "tackle",
+      "description": "boots sliding on grass, heavy athletic body tumble and man grunting",
+      "durationMs": 980,
+      "required": false
+    }
+  },
+  "whistle": {
+    "type": "soundEffect",
+    "token": "game-audio://whistle",
+    "request": {
+      "id": "whistle",
+      "description": "one unmistakable shrill professional football referee pea whistle blast with stadium echo",
+      "durationMs": 950,
+      "required": false
+    }
+  },
+  "windfield": {
+    "type": "soundEffect",
+    "token": "game-audio://windfield",
+    "request": {
+      "id": "windfield",
+      "description": "Steady natural gusty wind through a large outdoor sports arena, seamless soft broad airy gusts, no voices",
+      "durationMs": 9000,
+      "required": false
+    }
+  }
+}

@@ -1,0 +1,62 @@
+plugins { id 'com.android.application' }
+
+def setting = { name -> providers.gradleProperty(name).orElse(providers.environmentVariable(name)).orNull }
+def pkg = 'com.ahmedsedawy.refereecareer3d'
+def cert = setting('RC_KEYSTORE')
+def aliasName = setting('RC_KEY_ALIAS')
+def storePass = setting('RC_STORE_PASSWORD')
+def keyPass = setting('RC_KEY_PASSWORD')
+def versionNo = setting('RC_VERSION_CODE')
+def versionLabel = setting('RC_VERSION_NAME')
+def sign = cert && rootProject.file(cert).isFile() && aliasName && storePass && keyPass
+if (cert && !sign) throw new GradleException("Existing keystore or signing parameters incomplete")
+android {
+    namespace 'com.ahmedsedawy.refereecareer3d'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId = pkg
+        minSdk 26
+        targetSdk 35
+        versionCode = (versionNo ?: '1').toInteger()
+        versionName = versionLabel ?: '1.0-preview'
+    }
+    signingConfigs {
+        if (sign) {
+            existing {
+                storeFile rootProject.file(cert)
+                storePassword storePass
+                keyAlias aliasName
+                keyPassword keyPass
+            }
+        }
+    }
+    buildTypes {
+        debug {
+            signingConfig = signingConfigs.debug
+        }
+        release {
+            signingConfig = sign ? signingConfigs.existing : null
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    androidResources { noCompress += ['mp3','m2a','webp'] }
+}
+tasks.register('checkGameFiles') {
+    doLast {
+        ['game.html','main.js','screenBoot.js','mable-assets.js','viewport.css','assets/brand/icon.png','vendor/three.module.min.js'].each { path ->
+            if (!file('src/main/assets/game/' + path).isFile()) throw new GradleException("Missing game file: " + path)
+        }
+    }
+}
+tasks.named('preBuild').configure { dependsOn 'checkGameFiles' }
+tasks.matching { it.name == 'preReleaseBuild' }.configureEach {
+    doFirst {
+        if (!versionNo || !versionLabel || !sign)
+            throw new GradleException('Release requires version and existing signing credentials')
+    }
+}

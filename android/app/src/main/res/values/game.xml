@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name" translatable="false">REFEREE CAREER 3D</string>
+    <style name="MatchTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">#123863</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:colorAccent">#ffce65</item>
+    </style>
+</resources>

@@ -1,0 +1,3673 @@
+{
+  "applause": {
+    "id": "applause",
+    "jobId": "58c615ac-afbb-4ae7-b217-455f63b9da40",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://applause",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/applause.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arAdded": {
+    "id": "arAdded",
+    "jobId": "9edc54df-e94d-49a4-9a46-94d9659a4946",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arAdded",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arAdded.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arAppeal": {
+    "id": "arAppeal",
+    "jobId": "2247f285-a3a6-4e2b-85e0-d2614ddd2fff",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arAppeal",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arAppeal.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arCard": {
+    "id": "arCard",
+    "jobId": "5e7e4de3-497a-4dc6-845a-03cf91b63b7d",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://arCard",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arCard.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arChance": {
+    "id": "arChance",
+    "jobId": "6976a806-d9c4-4c77-9fd3-66a79ce819b2",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arChance",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arChance.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arCoach": {
+    "id": "arCoach",
+    "jobId": "8b07873f-188a-4b46-a11a-eaaf5a1fce44",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arCoach",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arCoach.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arContact": {
+    "id": "arContact",
+    "jobId": "c58ac83c-1f7f-4f75-9cb2-30aa02944d11",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arContact",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arContact.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arCount": {
+    "id": "arCount",
+    "jobId": "733addcd-b65d-4039-8fc9-f9326067c1b2",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arCount",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arCount.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arDanger": {
+    "id": "arDanger",
+    "jobId": "b8e7abe1-2fbb-47e9-b6ee-0a98438a8ef9",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arDanger",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arDanger.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arEnd": {
+    "id": "arEnd",
+    "jobId": "a8a68c18-2529-45d4-8fb4-2cc6fce0e957",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arEnd",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arEnd.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arFoul": {
+    "id": "arFoul",
+    "jobId": "fc331428-f2a4-4fb1-9522-9a4610417df7",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://arFoul",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arFoul.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arFourth": {
+    "id": "arFourth",
+    "jobId": "844494aa-5b40-4495-8ed4-d1c7bf6218c6",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arFourth",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arFourth.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arGoal": {
+    "id": "arGoal",
+    "jobId": "d229dd0d-ec88-46f7-b085-c3cdebfacdca",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://arGoal",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arGoal.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arHalf": {
+    "id": "arHalf",
+    "jobId": "26f0bf81-1222-4e56-b800-56fd84c8b853",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arHalf",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arHalf.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arLine": {
+    "id": "arLine",
+    "jobId": "f52d4192-be55-45d8-bd91-7bedad97c3bf",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arLine",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arLine.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arNoGoal": {
+    "id": "arNoGoal",
+    "jobId": "84607c89-d9f9-4de9-8f07-cad50ee0079d",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arNoGoal",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arNoGoal.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arOff": {
+    "id": "arOff",
+    "jobId": "d868044a-b39a-46ce-8906-eb57ad26b157",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://arOff",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arOff.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arPenalty": {
+    "id": "arPenalty",
+    "jobId": "af7cbeae-e1d9-4500-978e-43521c1b15e3",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arPenalty",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arPenalty.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arRed": {
+    "id": "arRed",
+    "jobId": "f9053473-b89e-4015-a623-7b8da7e583ac",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arRed",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arRed.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arRefMonitor": {
+    "id": "arRefMonitor",
+    "jobId": "58112cc7-0d9b-4515-925b-2a1c6a09dd44",
+    "turnId": "01a2a3c5-8f7f-7e43-9d1a-eb8372a57a3e",
+    "token": "game-audio://arRefMonitor",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arRefMonitor.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arRestart": {
+    "id": "arRestart",
+    "jobId": "2135081f-7eac-4f7b-8791-ba28bc757b82",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arRestart",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arRestart.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arReviewOff": {
+    "id": "arReviewOff",
+    "jobId": "acaa50fb-ae85-4a4b-84ab-5522db0b32ed",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arReviewOff",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arReviewOff.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arSecond": {
+    "id": "arSecond",
+    "jobId": "0e490a60-91ab-4c17-ab62-c3bd934ba117",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arSecond",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arSecond.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arStart": {
+    "id": "arStart",
+    "jobId": "9c8a60db-e264-4a19-aad5-144c6df47c55",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://arStart",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arStart.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arTeams": {
+    "id": "arTeams",
+    "jobId": "7ab496fd-b35e-4a1e-ae2e-cedcf30893fa",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arTeams",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arTeams.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arVar": {
+    "id": "arVar",
+    "jobId": "3f6fcfe4-e7cc-4472-be2a-a949a6483eae",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://arVar",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arVar.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "arWall": {
+    "id": "arWall",
+    "jobId": "3f61e0dd-540f-4f4b-b03e-baa618eddc5b",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://arWall",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/arWall.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "boos": {
+    "id": "boos",
+    "jobId": "33465e8c-3def-407c-823c-38c30b580540",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://boos",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/boos.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "chant": {
+    "id": "chant",
+    "jobId": "d0d15977-a643-4cd6-b71e-80e7e9e6a38f",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://chant",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/chant.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "crowd": {
+    "id": "crowd",
+    "jobId": "027e08db-0bb6-4ff1-ba91-2af2ad045bc2",
+    "turnId": "01a2a134-f2be-7f01-87fb-e573df00e647",
+    "token": "game-audio://crowd",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/crowd.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "finalwhistle": {
+    "id": "finalwhistle",
+    "jobId": "b66e608c-867e-4863-864b-41c075483668",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://finalwhistle",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/finalwhistle.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "foulWhistle": {
+    "id": "foulWhistle",
+    "jobId": "5186d673-bf38-439e-96f0-c74b34432ee0",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://foulWhistle",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/foulWhistle.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "halfWhistle": {
+    "id": "halfWhistle",
+    "jobId": "58e76a69-19f5-4f2d-9f11-792a7e15ba72",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://halfWhistle",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/halfWhistle.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "imported_0576b3ff048023f79e6c9c65500f89d86187fc744115601908f0322": {
+    "id": "imported_0576b3ff048023f79e6c9c65500f89d86187fc744115601908f0322",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_0576b3ff048023f79e6c9c65500f89d86187fc744115601908f0322",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/penWhistle.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "penWhistle.mp3",
+      "revision": "32d590dc4aa31556473cf1eb3c5d16a319ad7a32b0670f40f88e1316107f5913",
+      "size": 23449,
+      "workspacePath": "src/assets/field/penWhistle.mp3"
+    }
+  },
+  "imported_06c86e59db3eb0c56fe713ed8047b4ef6a8b538d48c7d496076a44f": {
+    "id": "imported_06c86e59db3eb0c56fe713ed8047b4ef6a8b538d48c7d496076a44f",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_06c86e59db3eb0c56fe713ed8047b4ef6a8b538d48c7d496076a44f",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/list.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "list.svg",
+      "revision": "b9a90b55c143ace5861768db082ebfd0fd8e95c7da1283fbadeb5bdbf66a148e",
+      "size": 217,
+      "workspacePath": "src/assets/brand/list.svg"
+    }
+  },
+  "imported_0f1fd36e704cf760189d65dab68ab92ae49b045189fcb87c34a47ba": {
+    "id": "imported_0f1fd36e704cf760189d65dab68ab92ae49b045189fcb87c34a47ba",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_0f1fd36e704cf760189d65dab68ab92ae49b045189fcb87c34a47ba",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arChance.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arChance.mp3",
+      "revision": "7d90e94fabb9af911c1b89e594afab84209f151eced73b7aa7e6ebfb2503b56d",
+      "size": 6144,
+      "workspacePath": "src/assets/field/arChance.mp3"
+    }
+  },
+  "imported_114c6b3da30a23bdf0718348d264a651b199dae2d86535844283b80": {
+    "id": "imported_114c6b3da30a23bdf0718348d264a651b199dae2d86535844283b80",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_114c6b3da30a23bdf0718348d264a651b199dae2d86535844283b80",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/globe.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "globe.svg",
+      "revision": "6ee56e31bb62745c756077b3dabf517ed6b748d1f1beb497299c3e917e55291b",
+      "size": 258,
+      "workspacePath": "src/assets/brand/globe.svg"
+    }
+  },
+  "imported_11911f6fccf788c3043a53cb44bf5a383a522645dffe39b1ce13971": {
+    "id": "imported_11911f6fccf788c3043a53cb44bf5a383a522645dffe39b1ce13971",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_11911f6fccf788c3043a53cb44bf5a383a522645dffe39b1ce13971",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arPenalty.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arPenalty.mp3",
+      "revision": "aeb02908a81ec6e81767a3d556445f5392d69797cb26af6e7a520672299dffb6",
+      "size": 7488,
+      "workspacePath": "src/assets/field/arPenalty.mp3"
+    }
+  },
+  "imported_14328c55cf06aaf415006192e2d425f83402876efb2dffa28262ccc": {
+    "id": "imported_14328c55cf06aaf415006192e2d425f83402876efb2dffa28262ccc",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_14328c55cf06aaf415006192e2d425f83402876efb2dffa28262ccc",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttArea.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttArea.mp3",
+      "revision": "b2f5df465bb9f61fd3de0adbc6ee7dd390660e5f13bef3b024ba8ee783750630",
+      "size": 10368,
+      "workspacePath": "src/assets/radio/pttArea.mp3"
+    }
+  },
+  "imported_16f361e24bc296c388fe9606d40780256e003345fa55b216ab4c742": {
+    "id": "imported_16f361e24bc296c388fe9606d40780256e003345fa55b216ab4c742",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_16f361e24bc296c388fe9606d40780256e003345fa55b216ab4c742",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/academy.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "academy.svg",
+      "revision": "f8bcc5c96c20db56ec2c420273ce1e97436aa88ee507ef5caa69525fd9c6eee7",
+      "size": 223,
+      "workspacePath": "src/assets/brand/academy.svg"
+    }
+  },
+  "imported_187d1e80d5f42110b61a84ea33e413a49dfa3f442e82b8a4f843626": {
+    "id": "imported_187d1e80d5f42110b61a84ea33e413a49dfa3f442e82b8a4f843626",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_187d1e80d5f42110b61a84ea33e413a49dfa3f442e82b8a4f843626",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttProtest.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttProtest.mp3",
+      "revision": "26334ca13ca2d453713f31c2e073265d0377ca584f0648956c0309f9e2a86020",
+      "size": 11328,
+      "workspacePath": "src/assets/radio/pttProtest.mp3"
+    }
+  },
+  "imported_1a5eda934fb92a5bd9f7dc4142c139e32b04999038df5872e3b62b7": {
+    "id": "imported_1a5eda934fb92a5bd9f7dc4142c139e32b04999038df5872e3b62b7",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_1a5eda934fb92a5bd9f7dc4142c139e32b04999038df5872e3b62b7",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arRefMonitor.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arRefMonitor.mp3",
+      "revision": "6935e99d8ef6435de6ab4271e1694b4e1426c1317180d5dde3af902721b3670e",
+      "size": 11616,
+      "workspacePath": "src/assets/field/arRefMonitor.mp3"
+    }
+  },
+  "imported_203a3678f9860612f2a621a4d9e311e43f2c8fbd691c7ae6bec41d1": {
+    "id": "imported_203a3678f9860612f2a621a4d9e311e43f2c8fbd691c7ae6bec41d1",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_203a3678f9860612f2a621a4d9e311e43f2c8fbd691c7ae6bec41d1",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/profile.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "profile.svg",
+      "revision": "422d892d5a3b22dbe22b6901d41a707488f13a5da810fc2a2bb34baeb9e57dbc",
+      "size": 225,
+      "workspacePath": "src/assets/brand/profile.svg"
+    }
+  },
+  "imported_20a5e368a1da3fe919e2efa6c64a8e65edc0142f9d2c20b194c1b8a": {
+    "id": "imported_20a5e368a1da3fe919e2efa6c64a8e65edc0142f9d2c20b194c1b8a",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_20a5e368a1da3fe919e2efa6c64a8e65edc0142f9d2c20b194c1b8a",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttBlind.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttBlind.mp3",
+      "revision": "90fdf20b07b588a275c571599d23ca59564343d9920005461e0f6da162703930",
+      "size": 8448,
+      "workspacePath": "src/assets/radio/pttBlind.mp3"
+    }
+  },
+  "imported_21160e3e9e43924a76228f0824ea9d76adb03c5d894c99c45af19ae": {
+    "id": "imported_21160e3e9e43924a76228f0824ea9d76adb03c5d894c99c45af19ae",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_21160e3e9e43924a76228f0824ea9d76adb03c5d894c99c45af19ae",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/rainfield.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "rainfield.mp3",
+      "revision": "08c747129caae0e9cf5ee14b95379fa65106744f71a98a50f4e8bce442a784ce",
+      "size": 145075,
+      "workspacePath": "src/assets/field/rainfield.mp3"
+    }
+  },
+  "imported_221721e6019bc5f17e824522a61d4b0595fa807237918e5c3e23360": {
+    "id": "imported_221721e6019bc5f17e824522a61d4b0595fa807237918e5c3e23360",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_221721e6019bc5f17e824522a61d4b0595fa807237918e5c3e23360",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arRestart.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arRestart.mp3",
+      "revision": "1a93a87cfb08759943f880cb07e6db1cdc547723ade83e15045a3a649278bb9a",
+      "size": 7104,
+      "workspacePath": "src/assets/field/arRestart.mp3"
+    }
+  },
+  "imported_227445684b1f5d858210bc40700e7665e5ef54aa35d8176e8b8dc25": {
+    "id": "imported_227445684b1f5d858210bc40700e7665e5ef54aa35d8176e8b8dc25",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_227445684b1f5d858210bc40700e7665e5ef54aa35d8176e8b8dc25",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arGoal.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arGoal.mp3",
+      "revision": "fbd110790b75441e04b40f47f80551b18623ed764bbd741e6ffc10fc3e3c2901",
+      "size": 9984,
+      "workspacePath": "src/assets/field/arGoal.mp3"
+    }
+  },
+  "imported_2a11f9808b2a00d216c4d07744630d02c453cde72329d6e4d672474": {
+    "id": "imported_2a11f9808b2a00d216c4d07744630d02c453cde72329d6e4d672474",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_2a11f9808b2a00d216c4d07744630d02c453cde72329d6e4d672474",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/halfWhistle.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "halfWhistle.mp3",
+      "revision": "1ad3555a4562905ce98c55ea4aee06565a04381c57d0dd5063b36b0062b0d450",
+      "size": 20942,
+      "workspacePath": "src/assets/field/halfWhistle.mp3"
+    }
+  },
+  "imported_2a20bf2c7d48b1ae66f75356b4e9790c2ff7eec83e05509326dbc3b": {
+    "id": "imported_2a20bf2c7d48b1ae66f75356b4e9790c2ff7eec83e05509326dbc3b",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_2a20bf2c7d48b1ae66f75356b4e9790c2ff7eec83e05509326dbc3b",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/chant.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "chant.mp3",
+      "revision": "2e245ba8273df8d3071566f12df8067db8195a0e4ce4f7dfb9cf31a0fc4d38e2",
+      "size": 87397,
+      "workspacePath": "src/assets/field/chant.mp3"
+    }
+  },
+  "imported_2bb6ab2172bb2f81660674f0a5ac7f440474b074865618d2352a154": {
+    "id": "imported_2bb6ab2172bb2f81660674f0a5ac7f440474b074865618d2352a154",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_2bb6ab2172bb2f81660674f0a5ac7f440474b074865618d2352a154",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/stopwhistle.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "stopwhistle.mp3",
+      "revision": "10b6b9ccf744294def319c399efd6ea086dd600024acf8f7e360891a87147408",
+      "size": 19688,
+      "workspacePath": "src/assets/field/stopwhistle.mp3"
+    }
+  },
+  "imported_2c0af904ceeb833e260efa01ffcb3d1660f197d2d371b177cb6bb1e": {
+    "id": "imported_2c0af904ceeb833e260efa01ffcb3d1660f197d2d371b177cb6bb1e",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_2c0af904ceeb833e260efa01ffcb3d1660f197d2d371b177cb6bb1e",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/icon.png",
+    "mimeType": "image/png",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "icon.png",
+      "revision": "01b1378b23620da56361281f7c2a4d42780e4a1305f61ee0851223761fc1e6ad",
+      "size": 51172,
+      "workspacePath": "src/assets/brand/icon.png"
+    }
+  },
+  "imported_2d520788d3ef4ae4f23568eb674d054863abc003b15c54c5e02bffb": {
+    "id": "imported_2d520788d3ef4ae4f23568eb674d054863abc003b15c54c5e02bffb",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_2d520788d3ef4ae4f23568eb674d054863abc003b15c54c5e02bffb",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttWatching.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttWatching.mp3",
+      "revision": "51adf75fa3133a2fef67154a92c2b0ce0a890ba439f256468378ac14fd29eab5",
+      "size": 16704,
+      "workspacePath": "src/assets/radio/pttWatching.mp3"
+    }
+  },
+  "imported_30674601801077896f20073527c9cf3eb6d51834d461036449edc32": {
+    "id": "imported_30674601801077896f20073527c9cf3eb6d51834d461036449edc32",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_30674601801077896f20073527c9cf3eb6d51834d461036449edc32",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttVideo.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttVideo.mp3",
+      "revision": "54793142f5b4cde458116bd30e05f6ded7e4ab2fd2fb185914cb6d1dd9ff85de",
+      "size": 13248,
+      "workspacePath": "src/assets/radio/pttVideo.mp3"
+    }
+  },
+  "imported_313a07742fd7e670d10c2420a93b68297b7e73cd767024def39c53f": {
+    "id": "imported_313a07742fd7e670d10c2420a93b68297b7e73cd767024def39c53f",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_313a07742fd7e670d10c2420a93b68297b7e73cd767024def39c53f",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttReadyA.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttReadyA.mp3",
+      "revision": "b3e9f6157c3b92a44cd9efb7c375703766730087e7d4a42f3e8b2864f6a96bfb",
+      "size": 11904,
+      "workspacePath": "src/assets/radio/pttReadyA.mp3"
+    }
+  },
+  "imported_3177f8b11061849852d3333cbabf5761f4b4aa4683abf6fab9fcf23": {
+    "id": "imported_3177f8b11061849852d3333cbabf5761f4b4aa4683abf6fab9fcf23",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_3177f8b11061849852d3333cbabf5761f4b4aa4683abf6fab9fcf23",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttOn.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttOn.mp3",
+      "revision": "0c79471b5203f14807f18a7c8c7dc466b4238655a3d96dbd2c41d294e2791c26",
+      "size": 12576,
+      "workspacePath": "src/assets/radio/pttOn.mp3"
+    }
+  },
+  "imported_3aa35d3c263dc6e04b162297cf3ae3b00a0e62f31963b7499fe3b50": {
+    "id": "imported_3aa35d3c263dc6e04b162297cf3ae3b00a0e62f31963b7499fe3b50",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_3aa35d3c263dc6e04b162297cf3ae3b00a0e62f31963b7499fe3b50",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/camera.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "camera.svg",
+      "revision": "76f32a03e73c73f27783e6bd70b8138499f9e2c6902d6070bf65dfa898071d40",
+      "size": 204,
+      "workspacePath": "src/assets/brand/camera.svg"
+    }
+  },
+  "imported_3d17a3259913d5563bee03b658aae732f237d347bcfb6893d7d2271": {
+    "id": "imported_3d17a3259913d5563bee03b658aae732f237d347bcfb6893d7d2271",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_3d17a3259913d5563bee03b658aae732f237d347bcfb6893d7d2271",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttLine.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttLine.mp3",
+      "revision": "4677baa1a6e56ce92f8e6a48d2f9bf2bf3b9a2f554a4ba936285e73c7e614994",
+      "size": 9696,
+      "workspacePath": "src/assets/radio/pttLine.mp3"
+    }
+  },
+  "imported_3f6b2f7ba880c22f040c3f5b962884f7394ded67d46eabe7f0832aa": {
+    "id": "imported_3f6b2f7ba880c22f040c3f5b962884f7394ded67d46eabe7f0832aa",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_3f6b2f7ba880c22f040c3f5b962884f7394ded67d46eabe7f0832aa",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arAppeal.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arAppeal.mp3",
+      "revision": "a0e22b23065e63f48bbe99d3c5a606c30e623824ac8ebe694cdad592e0f945f9",
+      "size": 6144,
+      "workspacePath": "src/assets/field/arAppeal.mp3"
+    }
+  },
+  "imported_42b7764795e75c6b9c0ba9d2adbe1a42362be4ab774c6cb42a11afe": {
+    "id": "imported_42b7764795e75c6b9c0ba9d2adbe1a42362be4ab774c6cb42a11afe",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_42b7764795e75c6b9c0ba9d2adbe1a42362be4ab774c6cb42a11afe",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/person.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "person.svg",
+      "revision": "5839aec3de90c62d298678df8c61e23fd413ea3effaa7376d5fe3c78ce2e31aa",
+      "size": 241,
+      "workspacePath": "src/assets/brand/person.svg"
+    }
+  },
+  "imported_445d4a62cfe0170e9442cc8b8cdd0f78de25e32c600a2acda61c093": {
+    "id": "imported_445d4a62cfe0170e9442cc8b8cdd0f78de25e32c600a2acda61c093",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_445d4a62cfe0170e9442cc8b8cdd0f78de25e32c600a2acda61c093",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttClick.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttClick.mp3",
+      "revision": "ecfe5bdb467b39b79631840c81f4d1109c6663fc36a4bdab51247a6ee89b77ad",
+      "size": 7149,
+      "workspacePath": "src/assets/radio/pttClick.mp3"
+    }
+  },
+  "imported_4a4ab56b3398c81c8da6b843b2ee304b6bae8a89b84b0e6437f2663": {
+    "id": "imported_4a4ab56b3398c81c8da6b843b2ee304b6bae8a89b84b0e6437f2663",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_4a4ab56b3398c81c8da6b843b2ee304b6bae8a89b84b0e6437f2663",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/reviewCue.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "reviewCue.mp3",
+      "revision": "8dea9220e81530728470e566680a876ec7c0d758432192c6f5b6f44d9b4e1ee8",
+      "size": 10075,
+      "workspacePath": "src/assets/field/reviewCue.mp3"
+    }
+  },
+  "imported_4c8518d74c2b06516bd1f7c42fcb3e41647bd7aa40c702aa2381e08": {
+    "id": "imported_4c8518d74c2b06516bd1f7c42fcb3e41647bd7aa40c702aa2381e08",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_4c8518d74c2b06516bd1f7c42fcb3e41647bd7aa40c702aa2381e08",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arEnd.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arEnd.mp3",
+      "revision": "e3edf6737e9d169b83dd9ad369fa6c2ece87d164697285552d3c8cc2782eac79",
+      "size": 11904,
+      "workspacePath": "src/assets/field/arEnd.mp3"
+    }
+  },
+  "imported_4f39319677bb3fedb08a00564cf31285f3e4db80146de2264a1975c": {
+    "id": "imported_4f39319677bb3fedb08a00564cf31285f3e4db80146de2264a1975c",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_4f39319677bb3fedb08a00564cf31285f3e4db80146de2264a1975c",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/medal.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "medal.svg",
+      "revision": "1a6c964964a580ef354fc352f0a545d518126f4a420f8dc2bf5c1bf666d566f1",
+      "size": 240,
+      "workspacePath": "src/assets/brand/medal.svg"
+    }
+  },
+  "imported_54807da4051fccf9b81c11c5d372f69e86b630036e3fb02a8419dbb": {
+    "id": "imported_54807da4051fccf9b81c11c5d372f69e86b630036e3fb02a8419dbb",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_54807da4051fccf9b81c11c5d372f69e86b630036e3fb02a8419dbb",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/applause.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "applause.mp3",
+      "revision": "8049a532b39bdfa16b5066f0ff4e8e0fadb3259e9f00099fdca5cb52c57f5f6b",
+      "size": 55632,
+      "workspacePath": "src/assets/field/applause.mp3"
+    }
+  },
+  "imported_56fdc9e2192650c70b62a2298176c81a92c65a74291b7832e6efb0e": {
+    "id": "imported_56fdc9e2192650c70b62a2298176c81a92c65a74291b7832e6efb0e",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_56fdc9e2192650c70b62a2298176c81a92c65a74291b7832e6efb0e",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/video.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "video.svg",
+      "revision": "17035d3e18bcbe1fc47ec52a9ef1b79570ca80e21d0a94479f57b6a54f252d54",
+      "size": 210,
+      "workspacePath": "src/assets/brand/video.svg"
+    }
+  },
+  "imported_587c7b63fc1e2ef41964a44aac3defc0042b85dbabae1ed60caa07d": {
+    "id": "imported_587c7b63fc1e2ef41964a44aac3defc0042b85dbabae1ed60caa07d",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_587c7b63fc1e2ef41964a44aac3defc0042b85dbabae1ed60caa07d",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/kick.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "kick.mp3",
+      "revision": "3dbe570d23951373ed2764a469b97653a01e8bdb03eb3a69f00603a6da823f35",
+      "size": 6731,
+      "workspacePath": "src/assets/kick.mp3"
+    }
+  },
+  "imported_5befe732dc57bcee2c003453d910f17d5b3d31f710c5437a0c459ef": {
+    "id": "imported_5befe732dc57bcee2c003453d910f17d5b3d31f710c5437a0c459ef",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_5befe732dc57bcee2c003453d910f17d5b3d31f710c5437a0c459ef",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttFight.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttFight.mp3",
+      "revision": "071d99092345c70a2907608c4135bfe00ec3619fce2ec0d442de2d26ede09202",
+      "size": 15456,
+      "workspacePath": "src/assets/radio/pttFight.mp3"
+    }
+  },
+  "imported_612c1d65a4838d8cdf36274e8660e7bec50947fc3441f8d1085e081": {
+    "id": "imported_612c1d65a4838d8cdf36274e8660e7bec50947fc3441f8d1085e081",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_612c1d65a4838d8cdf36274e8660e7bec50947fc3441f8d1085e081",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/history.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "history.svg",
+      "revision": "99f7a78493d0452db44f350526cf1ae352e0efc27d1e282e157e25163cda9c22",
+      "size": 214,
+      "workspacePath": "src/assets/brand/history.svg"
+    }
+  },
+  "imported_62be34a482ac49a3ad51b718530948b2c5d0edee32aa5bfc1a64b58": {
+    "id": "imported_62be34a482ac49a3ad51b718530948b2c5d0edee32aa5bfc1a64b58",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_62be34a482ac49a3ad51b718530948b2c5d0edee32aa5bfc1a64b58",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/post.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "post.mp3",
+      "revision": "25be4089f7bdeef0aa643a5c5033fa8ff08d1ed2273ca6753a5c974a3b6d19b9",
+      "size": 13836,
+      "workspacePath": "src/assets/field/post.mp3"
+    }
+  },
+  "imported_654f6932f43733a0a9492ebad75dabc564dded399753a9ea49d2024": {
+    "id": "imported_654f6932f43733a0a9492ebad75dabc564dded399753a9ea49d2024",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_654f6932f43733a0a9492ebad75dabc564dded399753a9ea49d2024",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/crest.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "crest.svg",
+      "revision": "f82ae262564ab04c3415e0c69da36f38556bf48d0ce8e7519d8ff3b58a529b6a",
+      "size": 2345,
+      "workspacePath": "src/assets/brand/crest.svg"
+    }
+  },
+  "imported_6882e89fe8079703be9be6e9e9099f6c13f656c2714a57f33d30763": {
+    "id": "imported_6882e89fe8079703be9be6e9e9099f6c13f656c2714a57f33d30763",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_6882e89fe8079703be9be6e9e9099f6c13f656c2714a57f33d30763",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/cup.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "cup.svg",
+      "revision": "bb8431e19a5e69f695503838c0ad77d4f6c881882b70ca5b54b166b3dc71086f",
+      "size": 255,
+      "workspacePath": "src/assets/brand/cup.svg"
+    }
+  },
+  "imported_6b974694ae98b6545b1853967980fecc8ea47a1bdd4e46889979029": {
+    "id": "imported_6b974694ae98b6545b1853967980fecc8ea47a1bdd4e46889979029",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_6b974694ae98b6545b1853967980fecc8ea47a1bdd4e46889979029",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/pitch.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pitch.svg",
+      "revision": "39f5c21c2368623999a449bf31223af1a4c1cd5a7e13282006f00f7e311d150a",
+      "size": 255,
+      "workspacePath": "src/assets/brand/pitch.svg"
+    }
+  },
+  "imported_6bc06304e8f32606c75e53d48e52c17ba1904df286d1530267b7b05": {
+    "id": "imported_6bc06304e8f32606c75e53d48e52c17ba1904df286d1530267b7b05",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_6bc06304e8f32606c75e53d48e52c17ba1904df286d1530267b7b05",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arHalf.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arHalf.mp3",
+      "revision": "8b30c8aab2f44f110beb165d4479eceac073bdd42fd545a9d48cce67b2f1429b",
+      "size": 6816,
+      "workspacePath": "src/assets/field/arHalf.mp3"
+    }
+  },
+  "imported_6bd35d4bb2b85b1d4712328245bc7d5eacb5b9466e1274552a6dd75": {
+    "id": "imported_6bd35d4bb2b85b1d4712328245bc7d5eacb5b9466e1274552a6dd75",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_6bd35d4bb2b85b1d4712328245bc7d5eacb5b9466e1274552a6dd75",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/lineCue.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "lineCue.mp3",
+      "revision": "b927c3f90a299c993427daf0c4c0169ae212fbb1ded4f327d95a385286cda18a",
+      "size": 7149,
+      "workspacePath": "src/assets/field/lineCue.mp3"
+    }
+  },
+  "imported_708cb9710229fb1794425909c3840aff0222687f128dbef163ae213": {
+    "id": "imported_708cb9710229fb1794425909c3840aff0222687f128dbef163ae213",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_708cb9710229fb1794425909c3840aff0222687f128dbef163ae213",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/finalwhistle.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "finalwhistle.mp3",
+      "revision": "0123d986eabaf02350145fdf095ce3f61ec6544297f86afb3ae05367029e4510",
+      "size": 46019,
+      "workspacePath": "src/assets/field/finalwhistle.mp3"
+    }
+  },
+  "imported_70e3b57ab3a95eaf0414558334eab7a85f4e9d398d97665cab356f6": {
+    "id": "imported_70e3b57ab3a95eaf0414558334eab7a85f4e9d398d97665cab356f6",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_70e3b57ab3a95eaf0414558334eab7a85f4e9d398d97665cab356f6",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/windfield.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "windfield.mp3",
+      "revision": "d109b0f1b815eedc76ad71d25584a7397f891a6bc2cff6485e399d014d4ea90b",
+      "size": 145075,
+      "workspacePath": "src/assets/field/windfield.mp3"
+    }
+  },
+  "imported_7316e016c457e003556d2dfa52603b70f6386804867c47eac77d890": {
+    "id": "imported_7316e016c457e003556d2dfa52603b70f6386804867c47eac77d890",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_7316e016c457e003556d2dfa52603b70f6386804867c47eac77d890",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arCount.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arCount.mp3",
+      "revision": "8f806b37dac356afccfb1c3b676d10ca1c6225a0a4595818fb8a8dbc258cab59",
+      "size": 8736,
+      "workspacePath": "src/assets/field/arCount.mp3"
+    }
+  },
+  "imported_743ed44d14a1593ed060b01b46eac86c284d3016dd9c7c9977322ef": {
+    "id": "imported_743ed44d14a1593ed060b01b46eac86c284d3016dd9c7c9977322ef",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_743ed44d14a1593ed060b01b46eac86c284d3016dd9c7c9977322ef",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arRed.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arRed.mp3",
+      "revision": "22fa685951e6851436c9c60237f2a6b46d4fb52da0e83ce382c0bf2e9882da66",
+      "size": 7776,
+      "workspacePath": "src/assets/field/arRed.mp3"
+    }
+  },
+  "imported_747ec5bfe324d07b71f73fc531affde0df62cfa0529f5c8426d8859": {
+    "id": "imported_747ec5bfe324d07b71f73fc531affde0df62cfa0529f5c8426d8859",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_747ec5bfe324d07b71f73fc531affde0df62cfa0529f5c8426d8859",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttScreen.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttScreen.mp3",
+      "revision": "d0154e7492c6ae2bb72c7d411ac138e2f3d66cb8decc946dc7252a2a5b773d7c",
+      "size": 15744,
+      "workspacePath": "src/assets/radio/pttScreen.mp3"
+    }
+  },
+  "imported_79fa2ed83201725fedbf99eaa01b00faeb797625bf5a6c4a03a5068": {
+    "id": "imported_79fa2ed83201725fedbf99eaa01b00faeb797625bf5a6c4a03a5068",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_79fa2ed83201725fedbf99eaa01b00faeb797625bf5a6c4a03a5068",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttReadyB.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttReadyB.mp3",
+      "revision": "c57b4c2f260f484fb7bf870fefff46f6572227465e22734d5224cb16a44781ab",
+      "size": 11616,
+      "workspacePath": "src/assets/radio/pttReadyB.mp3"
+    }
+  },
+  "imported_7b17b548863b987fbc263b64c664ed97850a83506a54b85c863b7a0": {
+    "id": "imported_7b17b548863b987fbc263b64c664ed97850a83506a54b85c863b7a0",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_7b17b548863b987fbc263b64c664ed97850a83506a54b85c863b7a0",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttBench.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttBench.mp3",
+      "revision": "4bbf618165e189275b20a27e8220dbb465af42c3dc3a15eed741e710609dc73b",
+      "size": 7104,
+      "workspacePath": "src/assets/radio/pttBench.mp3"
+    }
+  },
+  "imported_7b7fb47cb1a062854dcad8a75e27fe05ccee3774f70e4231a8fed89": {
+    "id": "imported_7b7fb47cb1a062854dcad8a75e27fe05ccee3774f70e4231a8fed89",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_7b7fb47cb1a062854dcad8a75e27fe05ccee3774f70e4231a8fed89",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttAngles.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttAngles.mp3",
+      "revision": "0df5127d876419f79ce306fca9e459eb295afab320bc8a71dcfdb4279aef18ba",
+      "size": 14496,
+      "workspacePath": "src/assets/radio/pttAngles.mp3"
+    }
+  },
+  "imported_7dbd22102c72c08bb2b6926f5ddea562dea229149a2d7fd5e86faa5": {
+    "id": "imported_7dbd22102c72c08bb2b6926f5ddea562dea229149a2d7fd5e86faa5",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_7dbd22102c72c08bb2b6926f5ddea562dea229149a2d7fd5e86faa5",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arWall.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arWall.mp3",
+      "revision": "46dae01f1750c7d231212db219884e569bbf48f4bc1d054d2d698e1b465115a2",
+      "size": 5184,
+      "workspacePath": "src/assets/field/arWall.mp3"
+    }
+  },
+  "imported_8516f5d002579ff4eae55688f2bc06b8bd86b8b00b160f5cde06e8a": {
+    "id": "imported_8516f5d002579ff4eae55688f2bc06b8bd86b8b00b160f5cde06e8a",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_8516f5d002579ff4eae55688f2bc06b8bd86b8b00b160f5cde06e8a",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttOut.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttOut.mp3",
+      "revision": "22ddd245dfb109cbbe92ea3e24b3f3c130202e13ef30854e4ecc8f6a59584d84",
+      "size": 12576,
+      "workspacePath": "src/assets/radio/pttOut.mp3"
+    }
+  },
+  "imported_852bf7951d36a08de870b7b8bf748967b88858c73b6dda8a7719d72": {
+    "id": "imported_852bf7951d36a08de870b7b8bf748967b88858c73b6dda8a7719d72",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_852bf7951d36a08de870b7b8bf748967b88858c73b6dda8a7719d72",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arDanger.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arDanger.mp3",
+      "revision": "03649620000c3e9be39542472b2428c1d91b420961b7c4fb1e8f9115cecddf5b",
+      "size": 10368,
+      "workspacePath": "src/assets/field/arDanger.mp3"
+    }
+  },
+  "imported_85c6d9f5e135bf1d07e137be00f834117639c935e14c3847f85fced": {
+    "id": "imported_85c6d9f5e135bf1d07e137be00f834117639c935e14c3847f85fced",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_85c6d9f5e135bf1d07e137be00f834117639c935e14c3847f85fced",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/tackle.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "tackle.mp3",
+      "revision": "c882939bd8441191fd997378a5d9cc84e105e618543ff2de38e010fbd8ff9050",
+      "size": 16762,
+      "workspacePath": "src/assets/field/tackle.mp3"
+    }
+  },
+  "imported_8b38a476dc838085877f66db8ab1fb0a300763a1257451c73584ea4": {
+    "id": "imported_8b38a476dc838085877f66db8ab1fb0a300763a1257451c73584ea4",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_8b38a476dc838085877f66db8ab1fb0a300763a1257451c73584ea4",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttOutside.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttOutside.mp3",
+      "revision": "65baf4d350135391b83c2906385541eed26354a43fec309535e196f94cf88801",
+      "size": 7488,
+      "workspacePath": "src/assets/radio/pttOutside.mp3"
+    }
+  },
+  "imported_8cd7a17e5e9a05f8f7c862555869034adca03874c282ce66c40764a": {
+    "id": "imported_8cd7a17e5e9a05f8f7c862555869034adca03874c282ce66c40764a",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_8cd7a17e5e9a05f8f7c862555869034adca03874c282ce66c40764a",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arReviewOff.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arReviewOff.mp3",
+      "revision": "fd2155a9944d5a763a6335dd8c64b9d12016dd6186f7a12f8f27fe0f23887676",
+      "size": 9024,
+      "workspacePath": "src/assets/field/arReviewOff.mp3"
+    }
+  },
+  "imported_8d6c570b95e0ab8e904b27f9153f9246f70d8d35c8438c652ef147c": {
+    "id": "imported_8d6c570b95e0ab8e904b27f9153f9246f70d8d35c8438c652ef147c",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_8d6c570b95e0ab8e904b27f9153f9246f70d8d35c8438c652ef147c",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttBehind.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttBehind.mp3",
+      "revision": "cb2939f0e5763754dabd163fa3b6fb580ad76b381771f64351fb9d1a11d210cd",
+      "size": 12576,
+      "workspacePath": "src/assets/radio/pttBehind.mp3"
+    }
+  },
+  "imported_8fe560d4b7d570e0f6d94e98f92db343893f33a0d5cdf0fed23d316": {
+    "id": "imported_8fe560d4b7d570e0f6d94e98f92db343893f33a0d5cdf0fed23d316",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_8fe560d4b7d570e0f6d94e98f92db343893f33a0d5cdf0fed23d316",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arCoach.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arCoach.mp3",
+      "revision": "0d9a675ad58b0fdd5ba3c9a387b4f67d69f74752d12fe986f5f8d2ba952da404",
+      "size": 7488,
+      "workspacePath": "src/assets/field/arCoach.mp3"
+    }
+  },
+  "imported_906f6af3d80d4ff0c7f848d26ef4abdf4dfdc1c0d78635381f0d8e9": {
+    "id": "imported_906f6af3d80d4ff0c7f848d26ef4abdf4dfdc1c0d78635381f0d8e9",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_906f6af3d80d4ff0c7f848d26ef4abdf4dfdc1c0d78635381f0d8e9",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttGoal.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttGoal.mp3",
+      "revision": "c374d10ad6547778f43f5e211dddca394c34aa7d61ff721d3566c76fe5c0e172",
+      "size": 11328,
+      "workspacePath": "src/assets/radio/pttGoal.mp3"
+    }
+  },
+  "imported_9441e9814fb88d2ced988c8dc1d801b985a49f9ecd9be5cf3c0a509": {
+    "id": "imported_9441e9814fb88d2ced988c8dc1d801b985a49f9ecd9be5cf3c0a509",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_9441e9814fb88d2ced988c8dc1d801b985a49f9ecd9be5cf3c0a509",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/protest.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "protest.mp3",
+      "revision": "01aac6a6487cd84884cf25c0bc609d2d2f9cf56a65680bc275b73fb237226972",
+      "size": 28465,
+      "workspacePath": "src/assets/field/protest.mp3"
+    }
+  },
+  "imported_965609bb66faa1afd53bf0619a6e18a410297fc74dc482703c48ab7": {
+    "id": "imported_965609bb66faa1afd53bf0619a6e18a410297fc74dc482703c48ab7",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_965609bb66faa1afd53bf0619a6e18a410297fc74dc482703c48ab7",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttHand.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttHand.mp3",
+      "revision": "914e5bafebe4896e632aee1d6b8243acd404c09df946b0a30a08d6025b380e91",
+      "size": 5856,
+      "workspacePath": "src/assets/radio/pttHand.mp3"
+    }
+  },
+  "imported_96c96fe4b44a81014fb5cdfd8efe96063c7abd4760988f0a84d2b53": {
+    "id": "imported_96c96fe4b44a81014fb5cdfd8efe96063c7abd4760988f0a84d2b53",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_96c96fe4b44a81014fb5cdfd8efe96063c7abd4760988f0a84d2b53",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttFoul.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttFoul.mp3",
+      "revision": "8511d0278cb24d344c6643f017ca543443fa334d8e6c8385b27089ec07cb1ab6",
+      "size": 6816,
+      "workspacePath": "src/assets/radio/pttFoul.mp3"
+    }
+  },
+  "imported_97b8774c276cd92af6181ab2b11877894272977316b63de0e1342e0": {
+    "id": "imported_97b8774c276cd92af6181ab2b11877894272977316b63de0e1342e0",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_97b8774c276cd92af6181ab2b11877894272977316b63de0e1342e0",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arFourth.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arFourth.mp3",
+      "revision": "3eb7e09fef88622069851f4ddc7f83d12c058a8b87992decd9211140037fd38e",
+      "size": 8736,
+      "workspacePath": "src/assets/field/arFourth.mp3"
+    }
+  },
+  "imported_9a33000d948a7399e1eea58b03327dec61726d886dcbd276507d03d": {
+    "id": "imported_9a33000d948a7399e1eea58b03327dec61726d886dcbd276507d03d",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_9a33000d948a7399e1eea58b03327dec61726d886dcbd276507d03d",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/wallet.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "wallet.svg",
+      "revision": "b37221d365f26223ee4b48b84c92a9a0111d8edbdcba30b718c1239400b1e105",
+      "size": 242,
+      "workspacePath": "src/assets/brand/wallet.svg"
+    }
+  },
+  "imported_9dccb91e281728a83d7962397f4c590d97dec3d2ca04a36bff60e5e": {
+    "id": "imported_9dccb91e281728a83d7962397f4c590d97dec3d2ca04a36bff60e5e",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_9dccb91e281728a83d7962397f4c590d97dec3d2ca04a36bff60e5e",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttAngle.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttAngle.mp3",
+      "revision": "41c5e3aabdd41efe75d7e7db9b404d0328c9fa19fb961493b217d217c7b32413",
+      "size": 11328,
+      "workspacePath": "src/assets/radio/pttAngle.mp3"
+    }
+  },
+  "imported_9f398e06ca3a764a8f6ebd832903387fe1f8db0c7a6275fbba2f8e6": {
+    "id": "imported_9f398e06ca3a764a8f6ebd832903387fe1f8db0c7a6275fbba2f8e6",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_9f398e06ca3a764a8f6ebd832903387fe1f8db0c7a6275fbba2f8e6",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arTeams.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arTeams.mp3",
+      "revision": "8ecfb4a11b7f8dad2cc465cd3651b03219092106fbb820473c26cc918305eec9",
+      "size": 10368,
+      "workspacePath": "src/assets/field/arTeams.mp3"
+    }
+  },
+  "imported_a492f2fae5a83d7ea17e51b0b657f773bda7f33e78864fc8b5d499a": {
+    "id": "imported_a492f2fae5a83d7ea17e51b0b657f773bda7f33e78864fc8b5d499a",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_a492f2fae5a83d7ea17e51b0b657f773bda7f33e78864fc8b5d499a",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/entrance.webp",
+    "mimeType": "image/webp",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "entrance.webp",
+      "revision": "e65f6717ad1f63595d90375156ec7a8dc1288b89a848aa6c8c477bc75096879d",
+      "size": 91496,
+      "workspacePath": "src/assets/brand/entrance.webp"
+    }
+  },
+  "imported_aa1d5a29fd394a17025731dffea9b600035756699fa826a9afb3c1e": {
+    "id": "imported_aa1d5a29fd394a17025731dffea9b600035756699fa826a9afb3c1e",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_aa1d5a29fd394a17025731dffea9b600035756699fa826a9afb3c1e",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arLine.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arLine.mp3",
+      "revision": "272128390bf6ce8e2ea0c08a98e7bc689d4aee2529b48ccf762ec2f47cad1ea0",
+      "size": 5856,
+      "workspacePath": "src/assets/field/arLine.mp3"
+    }
+  },
+  "imported_b16708c5e36d177a5b025dc3d09e2c1fcd0ce3dd8f94c34ee039cb1": {
+    "id": "imported_b16708c5e36d177a5b025dc3d09e2c1fcd0ce3dd8f94c34ee039cb1",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_b16708c5e36d177a5b025dc3d09e2c1fcd0ce3dd8f94c34ee039cb1",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arAdded.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arAdded.mp3",
+      "revision": "b5c08534e905f295d2ec2b689e695c51c2e42cd246f136fb12cb08b65c32ea98",
+      "size": 9024,
+      "workspacePath": "src/assets/field/arAdded.mp3"
+    }
+  },
+  "imported_b289511db707ecde6bd81b3fb889d27273fd102cfef176b30e78c4f": {
+    "id": "imported_b289511db707ecde6bd81b3fb889d27273fd102cfef176b30e78c4f",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_b289511db707ecde6bd81b3fb889d27273fd102cfef176b30e78c4f",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttMedical.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttMedical.mp3",
+      "revision": "db7ca9946a2e70ac327f0e6880ad3d02bb24049df32596246a6085a1ad71b1aa",
+      "size": 12576,
+      "workspacePath": "src/assets/radio/pttMedical.mp3"
+    }
+  },
+  "imported_b34949f4d28d979773357086bb4404c390a6cc7167d0b3bd0b01518": {
+    "id": "imported_b34949f4d28d979773357086bb4404c390a6cc7167d0b3bd0b01518",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_b34949f4d28d979773357086bb4404c390a6cc7167d0b3bd0b01518",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arOff.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arOff.mp3",
+      "revision": "ff59bff3b35f428394d6955f3e07fd01f19947f49d1e13f3cc62efe8bad931d8",
+      "size": 13536,
+      "workspacePath": "src/assets/field/arOff.mp3"
+    }
+  },
+  "imported_b640579a1d7640bc1a4b4dc088d8a9f1742f81cb69f4341427ee54c": {
+    "id": "imported_b640579a1d7640bc1a4b4dc088d8a9f1742f81cb69f4341427ee54c",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_b640579a1d7640bc1a4b4dc088d8a9f1742f81cb69f4341427ee54c",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttReview.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttReview.mp3",
+      "revision": "d4764a1f2a0d897d77877bda0258c314c7283036ee0d0abb2ae574efdc839b3f",
+      "size": 9984,
+      "workspacePath": "src/assets/radio/pttReview.mp3"
+    }
+  },
+  "imported_b88ddaa93b27cae5271592a3fb2fb619a3d21333e408f2ec98dcbd2": {
+    "id": "imported_b88ddaa93b27cae5271592a3fb2fb619a3d21333e408f2ec98dcbd2",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_b88ddaa93b27cae5271592a3fb2fb619a3d21333e408f2ec98dcbd2",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttStandby.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttStandby.mp3",
+      "revision": "0e3d334c7bf4e7fe633867c84b46762a04d0661d258c6cbd01d59b24092fdc13",
+      "size": 11904,
+      "workspacePath": "src/assets/radio/pttStandby.mp3"
+    }
+  },
+  "imported_bd549e1541d77af89a3cc25763bd7a7941400ab33bc758cd7c897d4": {
+    "id": "imported_bd549e1541d77af89a3cc25763bd7a7941400ab33bc758cd7c897d4",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_bd549e1541d77af89a3cc25763bd7a7941400ab33bc758cd7c897d4",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/whistle.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "whistle.mp3",
+      "revision": "cff830b97892d66ef6b596bd0c3236e90da8fb6be07dc9502813ba25b5a61b6f",
+      "size": 16344,
+      "workspacePath": "src/assets/whistle.mp3"
+    }
+  },
+  "imported_c1b147e27853762aa39f0fb5db60e726d3d6a61dca1e9083a939ace": {
+    "id": "imported_c1b147e27853762aa39f0fb5db60e726d3d6a61dca1e9083a939ace",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_c1b147e27853762aa39f0fb5db60e726d3d6a61dca1e9083a939ace",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arNoGoal.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arNoGoal.mp3",
+      "revision": "23f6589b848940b678d67062ce817a1392482196588b6459b1019e28d435775e",
+      "size": 7488,
+      "workspacePath": "src/assets/field/arNoGoal.mp3"
+    }
+  },
+  "imported_c1df7516aea074483d98b7b867fd2bee07a330914cf6bfa76b58b12": {
+    "id": "imported_c1df7516aea074483d98b7b867fd2bee07a330914cf6bfa76b58b12",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_c1df7516aea074483d98b7b867fd2bee07a330914cf6bfa76b58b12",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arVar.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arVar.mp3",
+      "revision": "ca0716d8232b3fda9d6a2efae047f807d379831e1fef4e1b41a101be3f843518",
+      "size": 11616,
+      "workspacePath": "src/assets/field/arVar.mp3"
+    }
+  },
+  "imported_c5bc7f55e91e572c1779c64d453c1159b715f7142e94c58c7f654b3": {
+    "id": "imported_c5bc7f55e91e572c1779c64d453c1159b715f7142e94c58c7f654b3",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_c5bc7f55e91e572c1779c64d453c1159b715f7142e94c58c7f654b3",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttFair.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttFair.mp3",
+      "revision": "d27f81ee6e63638b9a72a5cd4e29a234dc04f6a7b74207841fccbf16ace367d6",
+      "size": 12576,
+      "workspacePath": "src/assets/radio/pttFair.mp3"
+    }
+  },
+  "imported_c6d3a2e55d9447ad9813d7eff29fc66982db1110ff61f23b352d97f": {
+    "id": "imported_c6d3a2e55d9447ad9813d7eff29fc66982db1110ff61f23b352d97f",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_c6d3a2e55d9447ad9813d7eff29fc66982db1110ff61f23b352d97f",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arStart.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arStart.mp3",
+      "revision": "77a29a5d99379ae4eed3ef08764897e9663624cc29b1412d679d299ca27d6634",
+      "size": 11904,
+      "workspacePath": "src/assets/field/arStart.mp3"
+    }
+  },
+  "imported_cb3401f490140245636f23a67539f28114dad1f85887184c7efcec5": {
+    "id": "imported_cb3401f490140245636f23a67539f28114dad1f85887184c7efcec5",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_cb3401f490140245636f23a67539f28114dad1f85887184c7efcec5",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/back.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "back.svg",
+      "revision": "7816d2ffd4a630a0df6631391cd14e4ce7bed71bee9198f47758c651dcb1bc87",
+      "size": 195,
+      "workspacePath": "src/assets/brand/back.svg"
+    }
+  },
+  "imported_cb554e3dddf4a89ec857a081fa1b4609a41027a4c3c8943ace39dad": {
+    "id": "imported_cb554e3dddf4a89ec857a081fa1b4609a41027a4c3c8943ace39dad",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_cb554e3dddf4a89ec857a081fa1b4609a41027a4c3c8943ace39dad",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/strike.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "strike.mp3",
+      "revision": "56da52a85c62ca8f60b5c02b1c526b5754a44f281e0ca98c5565d00cebb0bd1f",
+      "size": 9239,
+      "workspacePath": "src/assets/field/strike.mp3"
+    }
+  },
+  "imported_d292f4b8bf871acf2b5a8baecda1a6f2aff1d60c89e0aef56f8e383": {
+    "id": "imported_d292f4b8bf871acf2b5a8baecda1a6f2aff1d60c89e0aef56f8e383",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_d292f4b8bf871acf2b5a8baecda1a6f2aff1d60c89e0aef56f8e383",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttQuiet.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttQuiet.mp3",
+      "revision": "339cf6968ec762fdd96ca989a44ad016a7ad64a1d8a9f4a6604e7521b3cc71da",
+      "size": 12864,
+      "workspacePath": "src/assets/radio/pttQuiet.mp3"
+    }
+  },
+  "imported_d2f5f504155234e7e65ced629899f21deaaf6d1dff9466147fba413": {
+    "id": "imported_d2f5f504155234e7e65ced629899f21deaaf6d1dff9466147fba413",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_d2f5f504155234e7e65ced629899f21deaaf6d1dff9466147fba413",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arFoul.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arFoul.mp3",
+      "revision": "e153f73a35b5a3f6feada0ac47ee88e30957d16d3ecf2575fdcf7e21af4ff16b",
+      "size": 13536,
+      "workspacePath": "src/assets/field/arFoul.mp3"
+    }
+  },
+  "imported_d92f3c56b1d41e7a2b20d6b6646abdbf2eeb5b12fb489e638b2c334": {
+    "id": "imported_d92f3c56b1d41e7a2b20d6b6646abdbf2eeb5b12fb489e638b2c334",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_d92f3c56b1d41e7a2b20d6b6646abdbf2eeb5b12fb489e638b2c334",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/plane.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "plane.svg",
+      "revision": "14201a01fa6cad6938a0529bde9220e46ee860d99d6405d45ff9936b5da79087",
+      "size": 275,
+      "workspacePath": "src/assets/brand/plane.svg"
+    }
+  },
+  "imported_df9608ca7daeb8512ad212cca0afc8355ab4c0e2e19050c1e0de521": {
+    "id": "imported_df9608ca7daeb8512ad212cca0afc8355ab4c0e2e19050c1e0de521",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_df9608ca7daeb8512ad212cca0afc8355ab4c0e2e19050c1e0de521",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arContact.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arContact.mp3",
+      "revision": "fd24b42428a02b6881d5b554ed99d09fcbd911173b6f5a21a8fbae6a801952a7",
+      "size": 12288,
+      "workspacePath": "src/assets/field/arContact.mp3"
+    }
+  },
+  "imported_e103c5a597a838ad6b5917f56ea8150b33061510fb9529de8eef680": {
+    "id": "imported_e103c5a597a838ad6b5917f56ea8150b33061510fb9529de8eef680",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_e103c5a597a838ad6b5917f56ea8150b33061510fb9529de8eef680",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttCheck.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttCheck.mp3",
+      "revision": "bdc57374161b1e13033e2403471cdb14c28a27bb08e984044d1cc73d83cc6bb5",
+      "size": 6528,
+      "workspacePath": "src/assets/radio/pttCheck.mp3"
+    }
+  },
+  "imported_e88556612dca755cd08062ed119c76355b6b94d53ccaa8a2547a9f5": {
+    "id": "imported_e88556612dca755cd08062ed119c76355b6b94d53ccaa8a2547a9f5",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_e88556612dca755cd08062ed119c76355b6b94d53ccaa8a2547a9f5",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/foulWhistle.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "foulWhistle.mp3",
+      "revision": "8caa83c96da2caef75909a9b125da7ace65d6ec00fca9ecc1129806dd61955d0",
+      "size": 12164,
+      "workspacePath": "src/assets/field/foulWhistle.mp3"
+    }
+  },
+  "imported_ec83af88da2fc6b5f127ce34ef0abeb92322f266223168833d7dddf": {
+    "id": "imported_ec83af88da2fc6b5f127ce34ef0abeb92322f266223168833d7dddf",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_ec83af88da2fc6b5f127ce34ef0abeb92322f266223168833d7dddf",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttCopy.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttCopy.mp3",
+      "revision": "5836498e5c372180fd924281b03ae5b79a9e1f30dc10cd2fab580bd401c4aede",
+      "size": 13248,
+      "workspacePath": "src/assets/radio/pttCopy.mp3"
+    }
+  },
+  "imported_ed9856363131f6390547c23545f44098bd0672cc38088465b8e1d8e": {
+    "id": "imported_ed9856363131f6390547c23545f44098bd0672cc38088465b8e1d8e",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_ed9856363131f6390547c23545f44098bd0672cc38088465b8e1d8e",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arSecond.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arSecond.mp3",
+      "revision": "7b036c3d1168de2f128f79f090cf0ee2a34cbf18ca486dcfce6608d9abe471a3",
+      "size": 6528,
+      "workspacePath": "src/assets/field/arSecond.mp3"
+    }
+  },
+  "imported_ef4e09e2c3a5ac3fb49cc5c3acc6ae62a800ee95a4c3f32a077abce": {
+    "id": "imported_ef4e09e2c3a5ac3fb49cc5c3acc6ae62a800ee95a4c3f32a077abce",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_ef4e09e2c3a5ac3fb49cc5c3acc6ae62a800ee95a4c3f32a077abce",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttFlag.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttFlag.mp3",
+      "revision": "c373608d82db325f2d59485c89a7b3053f2b7596536b2c8f02a634fb7bf5accf",
+      "size": 13248,
+      "workspacePath": "src/assets/radio/pttFlag.mp3"
+    }
+  },
+  "imported_efa33219c314653f587eead8120f76195a8d3cfba0fc1349e5c1242": {
+    "id": "imported_efa33219c314653f587eead8120f76195a8d3cfba0fc1349e5c1242",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_efa33219c314653f587eead8120f76195a8d3cfba0fc1349e5c1242",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttInside.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttInside.mp3",
+      "revision": "6d965de0464f2ed26fa02b79818282496f8f1a4810ee63437190e9ac9eeef822",
+      "size": 7488,
+      "workspacePath": "src/assets/radio/pttInside.mp3"
+    }
+  },
+  "imported_f364c4d1b110f8d415992180fb51a35f6bda2a331318706e436d4ca": {
+    "id": "imported_f364c4d1b110f8d415992180fb51a35f6bda2a331318706e436d4ca",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_f364c4d1b110f8d415992180fb51a35f6bda2a331318706e436d4ca",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/flag.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "flag.svg",
+      "revision": "cf58be00419ac3550952928f7342106991e96eaf0bccf10bde5ca1d28c271965",
+      "size": 188,
+      "workspacePath": "src/assets/brand/flag.svg"
+    }
+  },
+  "imported_f395d63e97c8c0dbacc78a99098d0d5b616a7ae7dade8d9b33a755c": {
+    "id": "imported_f395d63e97c8c0dbacc78a99098d0d5b616a7ae7dade8d9b33a755c",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_f395d63e97c8c0dbacc78a99098d0d5b616a7ae7dade8d9b33a755c",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/boos.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "boos.mp3",
+      "revision": "6e6365290fd7219af59b87f17ccb0c10eebdc2255501f609797e043200e8c74f",
+      "size": 41839,
+      "workspacePath": "src/assets/field/boos.mp3"
+    }
+  },
+  "imported_f6269174486685afe332d76c85378c9e37f4a1a18705c88fc3904ca": {
+    "id": "imported_f6269174486685afe332d76c85378c9e37f4a1a18705c88fc3904ca",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-asset://imported_f6269174486685afe332d76c85378c9e37f4a1a18705c88fc3904ca",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/brand/whistle.svg",
+    "mimeType": "image/svg+xml",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "whistle.svg",
+      "revision": "503e35e6b4d5391f4c83401ff54e6a5d5768ab9a92496b869cba7b458e0f7845",
+      "size": 251,
+      "workspacePath": "src/assets/brand/whistle.svg"
+    }
+  },
+  "imported_f724182c07298e5328bb58553b85e9924257007505b2ae176b9ddcb": {
+    "id": "imported_f724182c07298e5328bb58553b85e9924257007505b2ae176b9ddcb",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_f724182c07298e5328bb58553b85e9924257007505b2ae176b9ddcb",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttTrip.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttTrip.mp3",
+      "revision": "51bb7e619bb0eaf485e61c2907b00b8f17ea2a649e8ddcbc18aacbeceaf84621",
+      "size": 9024,
+      "workspacePath": "src/assets/radio/pttTrip.mp3"
+    }
+  },
+  "imported_f85198cc1923b4471109fd14c1007450ec3bcd2dde971549aa4cf4b": {
+    "id": "imported_f85198cc1923b4471109fd14c1007450ec3bcd2dde971549aa4cf4b",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_f85198cc1923b4471109fd14c1007450ec3bcd2dde971549aa4cf4b",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/radio/pttOff.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttOff.mp3",
+      "revision": "6a8ec9cd6c51ef0562d6990f9558c539ae50537d2e28118d0db9dfbde41dac6c",
+      "size": 10944,
+      "workspacePath": "src/assets/radio/pttOff.mp3"
+    }
+  },
+  "imported_f889ff4850ec876551fe11475bae6de7b4daeb92121024165a013fc": {
+    "id": "imported_f889ff4850ec876551fe11475bae6de7b4daeb92121024165a013fc",
+    "jobId": null,
+    "turnId": null,
+    "token": "game-audio://imported_f889ff4850ec876551fe11475bae6de7b4daeb92121024165a013fc",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/src/assets/field/arCard.mp3",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arCard.mp3",
+      "revision": "bb1940cd3df3d36868cb07a331d9c2c15615f8b82de76e5244a8d8d7fbf5d732",
+      "size": 8736,
+      "workspacePath": "src/assets/field/arCard.mp3"
+    }
+  },
+  "kick": {
+    "id": "kick",
+    "jobId": "41818136-31db-4c37-a652-1983c4fdd487",
+    "turnId": "01a2a134-f2be-7f01-87fb-e573df00e647",
+    "token": "game-audio://kick",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/kick.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "kickoff68": {
+    "id": "kickoff68",
+    "jobId": "f60f1664-4ebd-42fe-a56e-07d8e57dc675",
+    "turnId": "01a2a3fc-0093-75b1-a36c-4c28e9a7bcec",
+    "token": "game-asset://kickoff68",
+    "kind": "image",
+    "required": true,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/image-jobs/f60f1664-4ebd-42fe-a56e-07d8e57dc675/kickoff68/asset.webp",
+    "mimeType": "image/webp",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      },
+      "display": "source",
+      "file": "work/cover68.webp",
+      "height": 900,
+      "registeredBy": "register_image",
+      "sha256": "94c329e4609f765b75c04e1200cd49ba587990173446e426e7d2f8cb54f09cc0",
+      "source": "registeredImage",
+      "width": 1600
+    }
+  },
+  "lineCue": {
+    "id": "lineCue",
+    "jobId": "07b7667c-2c4a-4a0e-b345-8dacfda97524",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://lineCue",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/lineCue.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "match": {
+    "id": "match",
+    "jobId": "c473efda-c8c3-43f6-ae51-2746f2d4b99e",
+    "turnId": "01a2a134-f2be-7f01-87fb-e573df00e647",
+    "token": "game-audio://match",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/match.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "penWhistle": {
+    "id": "penWhistle",
+    "jobId": "a7518a71-5299-4f03-ab2f-1955ec50a054",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://penWhistle",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/penWhistle.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "post": {
+    "id": "post",
+    "jobId": "22aae771-63a2-4c5a-9caa-1048b43f1b72",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://post",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/post.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "protest": {
+    "id": "protest",
+    "jobId": "4181d6fe-233d-4f4c-a9af-48cdada0f5e4",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://protest",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/protest.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttAngle": {
+    "id": "pttAngle",
+    "jobId": "22e44cfd-de89-4e9a-b5b1-a626ffa96de2",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttAngle",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttAngle.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttAngles": {
+    "id": "pttAngles",
+    "jobId": "91c1a491-f01a-4585-9042-90a64e05e8eb",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttAngles",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttAngles.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttArea": {
+    "id": "pttArea",
+    "jobId": "2b8a3689-c764-499d-908e-89e746dbd811",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttArea",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttArea.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttBehind": {
+    "id": "pttBehind",
+    "jobId": "d88a3aa7-18c1-40b5-95c6-5cdbeaed91d3",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttBehind",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttBehind.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttBench": {
+    "id": "pttBench",
+    "jobId": "81624cbe-c35c-4db6-89e7-5a811cd0b102",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttBench",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttBench.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttBlind": {
+    "id": "pttBlind",
+    "jobId": "ad7a076b-e3e6-4df6-9d67-89575d4387ee",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttBlind",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttBlind.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttCheck": {
+    "id": "pttCheck",
+    "jobId": "d76b0900-17d6-4286-a5ea-873b7f6f5e31",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttCheck",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttCheck.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttClick": {
+    "id": "pttClick",
+    "jobId": "fe0cbd99-7273-44d9-b670-07b34c686d5c",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttClick",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttClick.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttCopy": {
+    "id": "pttCopy",
+    "jobId": "3629f087-5736-44ac-bd1d-6cadedb81298",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttCopy",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttCopy.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttFair": {
+    "id": "pttFair",
+    "jobId": "b0ab869f-b51c-44f8-b565-35ea51cad435",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttFair",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttFair.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttFight": {
+    "id": "pttFight",
+    "jobId": "d009e9aa-5412-4f26-8a42-a293ac2dd930",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttFight",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttFight.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttFlag": {
+    "id": "pttFlag",
+    "jobId": "a3ee449a-55d1-4afb-b3c6-dd515922f358",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttFlag",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttFlag.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttFoul": {
+    "id": "pttFoul",
+    "jobId": "c4324e99-0558-41db-88d5-e64e9de16643",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttFoul",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttFoul.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttGoal": {
+    "id": "pttGoal",
+    "jobId": "e6f7f4a5-7333-493d-a8f3-c1cde9df7b29",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttGoal",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttGoal.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttHand": {
+    "id": "pttHand",
+    "jobId": "e856141e-617e-4792-86dc-f594f43c86cb",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttHand",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttHand.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttInside": {
+    "id": "pttInside",
+    "jobId": "1b400d10-958e-4879-b818-70ebf1313aaa",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttInside",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttInside.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttLine": {
+    "id": "pttLine",
+    "jobId": "ffc53193-db06-40e2-b256-84c7b05f02bb",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttLine",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttLine.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttMedical": {
+    "id": "pttMedical",
+    "jobId": "8d14f86d-97e9-4811-ba0d-8933cb27ce9d",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttMedical",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttMedical.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttOff": {
+    "id": "pttOff",
+    "jobId": "b396706c-ef69-4f3e-8bdf-f13a462aa59e",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttOff",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttOff.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttOn": {
+    "id": "pttOn",
+    "jobId": "a579432f-70cd-4445-adc9-5a97bb2cc25e",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttOn",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttOn.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttOut": {
+    "id": "pttOut",
+    "jobId": "c00ce604-6c07-46a6-a1b2-8efce95188d4",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttOut",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttOut.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttOutside": {
+    "id": "pttOutside",
+    "jobId": "5e61a9ea-0c99-412b-9cde-b2eabf05bf3b",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttOutside",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttOutside.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttProtest": {
+    "id": "pttProtest",
+    "jobId": "2e8ed973-620c-4a61-b37d-398c4f3905c9",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttProtest",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttProtest.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttQuiet": {
+    "id": "pttQuiet",
+    "jobId": "4fd9af65-c176-44a4-8c28-b27a677d68f8",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttQuiet",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttQuiet.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttReadyA": {
+    "id": "pttReadyA",
+    "jobId": "ac85b7d4-2339-49b0-97a1-7078c0f0dc6e",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttReadyA",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttReadyA.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttReadyB": {
+    "id": "pttReadyB",
+    "jobId": "ea65213f-8356-4f72-a59b-52b18d531df0",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttReadyB",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttReadyB.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttReview": {
+    "id": "pttReview",
+    "jobId": "cbe266d9-7ac5-4ff5-8d34-ba8524fe280c",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttReview",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttReview.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttScreen": {
+    "id": "pttScreen",
+    "jobId": "0f1c68f7-43c8-4357-867e-faa55961db83",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttScreen",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttScreen.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttStandby": {
+    "id": "pttStandby",
+    "jobId": "423ed7e6-49b1-4710-875d-43aa1c4f3745",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttStandby",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttStandby.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttTrip": {
+    "id": "pttTrip",
+    "jobId": "635ca364-44bc-4c2f-b76b-f8e8c1dd9fc1",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttTrip",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttTrip.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttVideo": {
+    "id": "pttVideo",
+    "jobId": "b55935f8-e622-4ccc-a641-10a8bcc8cda8",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttVideo",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttVideo.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "pttWatching": {
+    "id": "pttWatching",
+    "jobId": "5c60be8c-601d-44fc-8945-572389851637",
+    "turnId": "01a2a3d0-d8bf-7660-940f-615bfca63bf2",
+    "token": "game-audio://pttWatching",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/pttWatching.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "rainfield": {
+    "id": "rainfield",
+    "jobId": "7e9f2646-53ef-4753-8c0d-9dcd88b66fe2",
+    "turnId": "01a2a153-57af-79c2-9836-4fe93d906dc8",
+    "token": "game-audio://rainfield",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/rainfield.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "refereeNightEntrance": {
+    "id": "refereeNightEntrance",
+    "jobId": "dad991f0-b618-4bd9-b69c-591c95a5a25c",
+    "turnId": "01a2a3b7-736b-7ed1-8ea9-17fb24ff7bb1",
+    "token": "game-asset://refereeNightEntrance",
+    "kind": "image",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/image-jobs/dad991f0-b618-4bd9-b69c-591c95a5a25c/refereeNightEntrance/asset.webp",
+    "mimeType": "image/webp",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      },
+      "inspection": {
+        "jobId": "dad991f0-b618-4bd9-b69c-591c95a5a25c",
+        "sha256": "e65f6717ad1f63595d90375156ec7a8dc1288b89a848aa6c8c477bc75096879d"
+      }
+    }
+  },
+  "reviewCue": {
+    "id": "reviewCue",
+    "jobId": "dda70992-d2b9-4fd3-b6da-26c3c25ffc69",
+    "turnId": "01a2a3ab-fd37-7c52-8f56-e22a474ea006",
+    "token": "game-audio://reviewCue",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/reviewCue.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "stopwhistle": {
+    "id": "stopwhistle",
+    "jobId": "d276d16c-46b2-4c3e-b8b7-98a18b2a2771",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://stopwhistle",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/stopwhistle.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "strike": {
+    "id": "strike",
+    "jobId": "be9ea426-e1bd-42df-9f40-f47498535141",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://strike",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/strike.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "tackle": {
+    "id": "tackle",
+    "jobId": "35696013-1e7d-4517-92d8-04b08bbf8ad5",
+    "turnId": "01a2a147-b52d-7053-9b57-60ba7caabd59",
+    "token": "game-audio://tackle",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/tackle.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "whistle": {
+    "id": "whistle",
+    "jobId": "a366d650-4a62-41f3-8221-f5b61fede071",
+    "turnId": "01a2a134-f2be-7f01-87fb-e573df00e647",
+    "token": "game-audio://whistle",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/whistle.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": true,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": true,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  },
+  "windfield": {
+    "id": "windfield",
+    "jobId": "5afdee56-627c-4626-83fc-a60e1612fb1c",
+    "turnId": "01a2a153-57af-79c2-9836-4fe93d906dc8",
+    "token": "game-audio://windfield",
+    "kind": "audio",
+    "required": false,
+    "status": "ready",
+    "path": "/var/lib/mable-azure-prod-games/runs/10eae827-5c2d-4d61-9fcd-40eb93adff90/assets/windfield.m2a",
+    "mimeType": "audio/mpeg",
+    "error": null,
+    "failures": [],
+    "metadata": {
+      "currentUse": {
+        "active": false,
+        "build": "da9e66274fb5bbcfcf9ffdd815bcf26382eef1c7f55f78688434628c9a3fb2aa",
+        "choice": null,
+        "referenced": false,
+        "sourceHash": "d7c16fef6e0327c0907451203c44458118cb7c4dfbdc5269bddae5dc6aee117c"
+      }
+    }
+  }
+}

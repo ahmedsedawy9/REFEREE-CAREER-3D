@@ -1,0 +1,57 @@
+#loading{background:linear-gradient(90deg,#02092396,#020822ab),url(assets/brand/entrance.webp) center 30%/cover}
+#opening{background:linear-gradient(0deg,#010816e8,transparent 23%),linear-gradient(90deg,#020b20e6,transparent 45%,transparent 57%,#010921de);padding:0}
+#opening #titlePanel{position:absolute;inset:0;display:block;width:100%;container-type:normal}
+#opening #brand59{position:absolute;width:36%;left:1%;top:47%;transform:translateY(-50%);filter:drop-shadow(0px 4px 4px #01081c)}
+#opening #brand59 .crest{display:block;margin:auto;width:min(22vw,38dvh);height:auto;filter:drop-shadow(0 4px #030819)}
+#opening #brand59 .wordmark{display:block;font-size:min(4vw,7dvh);white-space:nowrap;line-height:1.2}
+#opening #tagline{font-size:min(3vw,6dvh);color:#ffdb69}
+#motto59{color:white;font-size:min(2vw,3.9dvh);font-weight:800;margin-top:2dvh}
+#opening #titleActions{position:absolute;right:3%;width:30%;top:12%;height:76%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.25fr repeat(6,1fr);gap:1.1dvh 6px}
+#opening #titleActions button:is(#begin,:not(#begin)){height:auto;min-height:0;grid-row:auto;grid-column:auto;flex-direction:row;gap:6px;border-radius:8px;border:1px solid #e8bd5a;background:linear-gradient(#0d3672,#041430 57%,#071e40);box-shadow:inset 0 0 0 2px #4873b247,0 3px 5px #0006;font-size:clamp(11px,min(1.43vw,3.2dvh),22px);font-weight:800}
+#opening #titleActions button:not(#begin):before{content:'';mask:var(--symbol,url(assets/brand/academy.svg)) center/contain no-repeat;background:#ffd34c;width:1.3em;height:1.3em}
+#opening #titleActions button:is(#begin,#academyOpen,#careerOpen,#cups59){grid-column:1/-1}
+#opening #titleActions #begin{color:#120e04;background:linear-gradient(#fff6af,#ffce30 44%,#dc9310);border:2px solid #ffdf75;font-size:min(2.5vw,5dvh)}
+#opening #titleActions button:hover{filter:brightness(1.27)}
+#opening #fixture48{position:absolute;right:3%;width:30%;bottom:4%;margin:0;font-size:clamp(11px,1.55vw,19px)}
+#opening #credit{left:2%;width:34%;bottom:4%;background:#040b1fdb;border:1px solid #efbf58;padding:5px;border-radius:7px}
+#credit .signature{color:#ffd66f;letter-spacing:0;font-weight:bold;font-size:min(1.5vw,3.2dvh)}
+#opening #career,#opening #notices{position:absolute;left:36%;width:31%;bottom:4%;margin:0;font-size:min(1.25vw,3dvh);text-shadow:0 1px 3px black}
+#opening #notices{bottom:12%}
+#opening #locale{z-index:2;height:min(8.5dvh,40px);top:1.4dvh}
+#detail59,#transcript58{white-space:pre-line;font-weight:700;line-height:2}
+#panel59{z-index:22}
+@media(orientation:portrait){
+ #opening{background:linear-gradient(#010d25aa,transparent 32%,#01091efc 64%)}
+ #opening #brand59{top:3%;left:3%;transform:none;width:45%}
+ #opening #brand59 .crest{width:24vw}
+ #opening #brand59 .wordmark{font-size:5vw}
+ #opening #tagline{font-size:4vw}
+ #motto59{font-size:3vw;margin:0}
+ #opening #titleActions{width:92%;right:4%;top:43%;height:48%;gap:.6dvh}
+ #opening #titleActions button:is(#begin,:not(#begin)){font-size:min(4vw,2.8dvh)}
+ #opening #titleActions #begin{font-size:5vw}
+ #opening #fixture48{bottom:6%;width:94%;font-size:14px}
+ #opening #career,#opening #notices{bottom:58%;left:3%;width:94%;font-size:12px}
+ #opening #notices{bottom:63%}
+ #opening #credit{bottom:1%;width:90%;left:5%;padding:2px}
+ #credit .signature{font-size:12px}
+}
+#tools #linkButton{color:#72ff8c;border:1px solid #65be8d}
+#linkPanel,#restart58{position:fixed;z-index:5;background:linear-gradient(140deg,#102f5bf7,#030919fa);border:1px solid #e9b850;border-radius:12px;box-shadow:0 6px 26px #0006;padding:9px}
+#linkPanel{right:var(--right);top:calc(var(--top) + 54px);width:min(262px,70vw);max-height:calc(100dvh - 145px);overflow:auto}
+#linkPanel button{width:100%;min-height:36px;font-size:14px;margin:2px 0}
+#state58{color:#87ffb9}#speech58{margin:5px;font-size:14px}
+#ptt{touch-action:none}#transcript58{font-size:13px}
+#restart58{bottom:var(--bottom);left:50%;transform:translateX(-50%);width:max-content;max-width:95%;text-align:center}
+#restart58 button{margin:3px}
+.dead58 :is(#actions,#stick,#situations,#hint,#radar,#radio),.compact59 #tools :is(#journal,#audio,#director){display:none!important}
+#actions,#stick,#situations,#tools{opacity:var(--fade59)}
+#tools:hover,#actions:active{opacity:1}
+#actions button,#tools #camera{border-radius:100%;border:1px solid #ffffffab}
+body.map59.touch[data-mode=live]:not(.dead58) #radar{display:block;left:50%;transform:translateX(-50%);bottom:var(--bottom);width:min(16vw,25dvh);background:#03190b77}
+body[data-visit]:not([data-visit=""]) #tools:has(#linkButton:not([hidden])){display:flex!important;top:42%;right:var(--right)}
+body[data-visit]:not([data-visit=""]) #tools button:not(#linkButton){display:none}
+body[data-visit]:not([data-visit=""]) #linkPanel{right:60px}
+@media(max-width:650px){#tools{gap:1px}#tools button{width:30px;height:32px;padding:5px}#tools #audio{display:none}}
+#opening #titleActions button#begin.primary{background:linear-gradient(#fff6af,#ffce30 44%,#dc9310)!important;color:#120e04!important;font-size:min(2.5vw,5dvh);border:2px solid #ffdf75}
+@media(orientation:portrait){#opening #titleActions button#begin.primary{font-size:5vw}}

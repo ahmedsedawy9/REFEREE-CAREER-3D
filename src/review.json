@@ -1,0 +1,84 @@
+[
+ {
+  "type": "waitFor",
+  "selector": "canvas[data-game-ready]",
+  "timeoutMs": 30000
+ },
+ {
+  "type": "key",
+  "key": " ",
+  "code": "Space",
+  "durationMs": 100,
+  "expect": "canvas[data-stage=arrival]"
+ },
+ {
+  "type": "key",
+  "key": " ",
+  "code": "Space",
+  "durationMs": 100,
+  "expect": "canvas[data-stage=room]"
+ },
+ {
+  "type": "key",
+  "key": "e",
+  "code": "KeyE",
+  "durationMs": 100,
+  "expect": "#nextPrep:enabled"
+ },
+ {
+  "type": "key",
+  "key": " ",
+  "code": "Space",
+  "durationMs": 100,
+  "expect": "canvas[data-stage=meeting]"
+ },
+ {
+  "type": "key",
+  "key": " ",
+  "code": "Space",
+  "durationMs": 100,
+  "expect": "#nextPrep:enabled"
+ },
+ {
+  "type": "key",
+  "key": " ",
+  "code": "Space",
+  "durationMs": 100,
+  "expect": "canvas[data-stage=inspection]"
+ },
+ {
+  "type": "key",
+  "key": " ",
+  "code": "Space",
+  "durationMs": 100,
+  "expect": "canvas[data-check='1']"
+ },
+ {
+  "type": "key",
+  "key": " ",
+  "code": "Space",
+  "durationMs": 100,
+  "expect": "canvas[data-check='2']"
+ },
+ {
+  "type": "key",
+  "key": " ",
+  "code": "Space",
+  "durationMs": 100,
+  "expect": "canvas[data-check='3']"
+ },
+ {
+  "type": "key",
+  "key": " ",
+  "code": "Space",
+  "durationMs": 100,
+  "expect": "canvas[data-check='4']"
+ },
+ {
+  "type": "key",
+  "key": " ",
+  "code": "Space",
+  "durationMs": 100,
+  "expect": "canvas[data-check='5']"
+ }
+]

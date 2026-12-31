@@ -1,0 +1,1635 @@
+[
+  {
+    "id": "applause",
+    "metadata": null,
+    "path": "src/assets/media/8049a532b39bdfa16b5066f0ff4e8e0fadb3259e9f00099fdca5cb52c57f5f6b/applause.m2a",
+    "url": "assets/media/8049a532b39bdfa16b5066f0ff4e8e0fadb3259e9f00099fdca5cb52c57f5f6b/applause.m2a"
+  },
+  {
+    "id": "arAdded",
+    "metadata": null,
+    "path": "src/assets/media/b5c08534e905f295d2ec2b689e695c51c2e42cd246f136fb12cb08b65c32ea98/arAdded.m2a",
+    "url": "assets/media/b5c08534e905f295d2ec2b689e695c51c2e42cd246f136fb12cb08b65c32ea98/arAdded.m2a"
+  },
+  {
+    "id": "arAppeal",
+    "metadata": null,
+    "path": "src/assets/media/a0e22b23065e63f48bbe99d3c5a606c30e623824ac8ebe694cdad592e0f945f9/arAppeal.m2a",
+    "url": "assets/media/a0e22b23065e63f48bbe99d3c5a606c30e623824ac8ebe694cdad592e0f945f9/arAppeal.m2a"
+  },
+  {
+    "id": "arCard",
+    "metadata": null,
+    "path": "src/assets/media/bb1940cd3df3d36868cb07a331d9c2c15615f8b82de76e5244a8d8d7fbf5d732/arCard.m2a",
+    "url": "assets/media/bb1940cd3df3d36868cb07a331d9c2c15615f8b82de76e5244a8d8d7fbf5d732/arCard.m2a"
+  },
+  {
+    "id": "arChance",
+    "metadata": null,
+    "path": "src/assets/media/7d90e94fabb9af911c1b89e594afab84209f151eced73b7aa7e6ebfb2503b56d/arChance.m2a",
+    "url": "assets/media/7d90e94fabb9af911c1b89e594afab84209f151eced73b7aa7e6ebfb2503b56d/arChance.m2a"
+  },
+  {
+    "id": "arCoach",
+    "metadata": null,
+    "path": "src/assets/media/0d9a675ad58b0fdd5ba3c9a387b4f67d69f74752d12fe986f5f8d2ba952da404/arCoach.m2a",
+    "url": "assets/media/0d9a675ad58b0fdd5ba3c9a387b4f67d69f74752d12fe986f5f8d2ba952da404/arCoach.m2a"
+  },
+  {
+    "id": "arContact",
+    "metadata": null,
+    "path": "src/assets/media/fd24b42428a02b6881d5b554ed99d09fcbd911173b6f5a21a8fbae6a801952a7/arContact.m2a",
+    "url": "assets/media/fd24b42428a02b6881d5b554ed99d09fcbd911173b6f5a21a8fbae6a801952a7/arContact.m2a"
+  },
+  {
+    "id": "arCount",
+    "metadata": null,
+    "path": "src/assets/media/8f806b37dac356afccfb1c3b676d10ca1c6225a0a4595818fb8a8dbc258cab59/arCount.m2a",
+    "url": "assets/media/8f806b37dac356afccfb1c3b676d10ca1c6225a0a4595818fb8a8dbc258cab59/arCount.m2a"
+  },
+  {
+    "id": "arDanger",
+    "metadata": null,
+    "path": "src/assets/media/03649620000c3e9be39542472b2428c1d91b420961b7c4fb1e8f9115cecddf5b/arDanger.m2a",
+    "url": "assets/media/03649620000c3e9be39542472b2428c1d91b420961b7c4fb1e8f9115cecddf5b/arDanger.m2a"
+  },
+  {
+    "id": "arEnd",
+    "metadata": null,
+    "path": "src/assets/media/e3edf6737e9d169b83dd9ad369fa6c2ece87d164697285552d3c8cc2782eac79/arEnd.m2a",
+    "url": "assets/media/e3edf6737e9d169b83dd9ad369fa6c2ece87d164697285552d3c8cc2782eac79/arEnd.m2a"
+  },
+  {
+    "id": "arFoul",
+    "metadata": null,
+    "path": "src/assets/media/e153f73a35b5a3f6feada0ac47ee88e30957d16d3ecf2575fdcf7e21af4ff16b/arFoul.m2a",
+    "url": "assets/media/e153f73a35b5a3f6feada0ac47ee88e30957d16d3ecf2575fdcf7e21af4ff16b/arFoul.m2a"
+  },
+  {
+    "id": "arFourth",
+    "metadata": null,
+    "path": "src/assets/media/3eb7e09fef88622069851f4ddc7f83d12c058a8b87992decd9211140037fd38e/arFourth.m2a",
+    "url": "assets/media/3eb7e09fef88622069851f4ddc7f83d12c058a8b87992decd9211140037fd38e/arFourth.m2a"
+  },
+  {
+    "id": "arGoal",
+    "metadata": null,
+    "path": "src/assets/media/fbd110790b75441e04b40f47f80551b18623ed764bbd741e6ffc10fc3e3c2901/arGoal.m2a",
+    "url": "assets/media/fbd110790b75441e04b40f47f80551b18623ed764bbd741e6ffc10fc3e3c2901/arGoal.m2a"
+  },
+  {
+    "id": "arHalf",
+    "metadata": null,
+    "path": "src/assets/media/8b30c8aab2f44f110beb165d4479eceac073bdd42fd545a9d48cce67b2f1429b/arHalf.m2a",
+    "url": "assets/media/8b30c8aab2f44f110beb165d4479eceac073bdd42fd545a9d48cce67b2f1429b/arHalf.m2a"
+  },
+  {
+    "id": "arLine",
+    "metadata": null,
+    "path": "src/assets/media/272128390bf6ce8e2ea0c08a98e7bc689d4aee2529b48ccf762ec2f47cad1ea0/arLine.m2a",
+    "url": "assets/media/272128390bf6ce8e2ea0c08a98e7bc689d4aee2529b48ccf762ec2f47cad1ea0/arLine.m2a"
+  },
+  {
+    "id": "arNoGoal",
+    "metadata": null,
+    "path": "src/assets/media/23f6589b848940b678d67062ce817a1392482196588b6459b1019e28d435775e/arNoGoal.m2a",
+    "url": "assets/media/23f6589b848940b678d67062ce817a1392482196588b6459b1019e28d435775e/arNoGoal.m2a"
+  },
+  {
+    "id": "arOff",
+    "metadata": null,
+    "path": "src/assets/media/ff59bff3b35f428394d6955f3e07fd01f19947f49d1e13f3cc62efe8bad931d8/arOff.m2a",
+    "url": "assets/media/ff59bff3b35f428394d6955f3e07fd01f19947f49d1e13f3cc62efe8bad931d8/arOff.m2a"
+  },
+  {
+    "id": "arPenalty",
+    "metadata": null,
+    "path": "src/assets/media/aeb02908a81ec6e81767a3d556445f5392d69797cb26af6e7a520672299dffb6/arPenalty.m2a",
+    "url": "assets/media/aeb02908a81ec6e81767a3d556445f5392d69797cb26af6e7a520672299dffb6/arPenalty.m2a"
+  },
+  {
+    "id": "arRed",
+    "metadata": null,
+    "path": "src/assets/media/22fa685951e6851436c9c60237f2a6b46d4fb52da0e83ce382c0bf2e9882da66/arRed.m2a",
+    "url": "assets/media/22fa685951e6851436c9c60237f2a6b46d4fb52da0e83ce382c0bf2e9882da66/arRed.m2a"
+  },
+  {
+    "id": "arRefMonitor",
+    "metadata": null,
+    "path": "src/assets/media/6935e99d8ef6435de6ab4271e1694b4e1426c1317180d5dde3af902721b3670e/arRefMonitor.m2a",
+    "url": "assets/media/6935e99d8ef6435de6ab4271e1694b4e1426c1317180d5dde3af902721b3670e/arRefMonitor.m2a"
+  },
+  {
+    "id": "arRestart",
+    "metadata": null,
+    "path": "src/assets/media/1a93a87cfb08759943f880cb07e6db1cdc547723ade83e15045a3a649278bb9a/arRestart.m2a",
+    "url": "assets/media/1a93a87cfb08759943f880cb07e6db1cdc547723ade83e15045a3a649278bb9a/arRestart.m2a"
+  },
+  {
+    "id": "arReviewOff",
+    "metadata": null,
+    "path": "src/assets/media/fd2155a9944d5a763a6335dd8c64b9d12016dd6186f7a12f8f27fe0f23887676/arReviewOff.m2a",
+    "url": "assets/media/fd2155a9944d5a763a6335dd8c64b9d12016dd6186f7a12f8f27fe0f23887676/arReviewOff.m2a"
+  },
+  {
+    "id": "arSecond",
+    "metadata": null,
+    "path": "src/assets/media/7b036c3d1168de2f128f79f090cf0ee2a34cbf18ca486dcfce6608d9abe471a3/arSecond.m2a",
+    "url": "assets/media/7b036c3d1168de2f128f79f090cf0ee2a34cbf18ca486dcfce6608d9abe471a3/arSecond.m2a"
+  },
+  {
+    "id": "arStart",
+    "metadata": null,
+    "path": "src/assets/media/77a29a5d99379ae4eed3ef08764897e9663624cc29b1412d679d299ca27d6634/arStart.m2a",
+    "url": "assets/media/77a29a5d99379ae4eed3ef08764897e9663624cc29b1412d679d299ca27d6634/arStart.m2a"
+  },
+  {
+    "id": "arTeams",
+    "metadata": null,
+    "path": "src/assets/media/8ecfb4a11b7f8dad2cc465cd3651b03219092106fbb820473c26cc918305eec9/arTeams.m2a",
+    "url": "assets/media/8ecfb4a11b7f8dad2cc465cd3651b03219092106fbb820473c26cc918305eec9/arTeams.m2a"
+  },
+  {
+    "id": "arVar",
+    "metadata": null,
+    "path": "src/assets/media/ca0716d8232b3fda9d6a2efae047f807d379831e1fef4e1b41a101be3f843518/arVar.m2a",
+    "url": "assets/media/ca0716d8232b3fda9d6a2efae047f807d379831e1fef4e1b41a101be3f843518/arVar.m2a"
+  },
+  {
+    "id": "arWall",
+    "metadata": null,
+    "path": "src/assets/media/46dae01f1750c7d231212db219884e569bbf48f4bc1d054d2d698e1b465115a2/arWall.m2a",
+    "url": "assets/media/46dae01f1750c7d231212db219884e569bbf48f4bc1d054d2d698e1b465115a2/arWall.m2a"
+  },
+  {
+    "id": "boos",
+    "metadata": null,
+    "path": "src/assets/media/6e6365290fd7219af59b87f17ccb0c10eebdc2255501f609797e043200e8c74f/boos.m2a",
+    "url": "assets/media/6e6365290fd7219af59b87f17ccb0c10eebdc2255501f609797e043200e8c74f/boos.m2a"
+  },
+  {
+    "id": "chant",
+    "metadata": null,
+    "path": "src/assets/media/2e245ba8273df8d3071566f12df8067db8195a0e4ce4f7dfb9cf31a0fc4d38e2/chant.m2a",
+    "url": "assets/media/2e245ba8273df8d3071566f12df8067db8195a0e4ce4f7dfb9cf31a0fc4d38e2/chant.m2a"
+  },
+  {
+    "id": "crowd",
+    "metadata": null,
+    "path": "src/assets/media/f9a3043ddb2d8f9a8b24a8ce4bd5ffe82870ff5ab93c42697b88a12f55862dcd/crowd.m2a",
+    "url": "assets/media/f9a3043ddb2d8f9a8b24a8ce4bd5ffe82870ff5ab93c42697b88a12f55862dcd/crowd.m2a"
+  },
+  {
+    "id": "finalwhistle",
+    "metadata": null,
+    "path": "src/assets/media/0123d986eabaf02350145fdf095ce3f61ec6544297f86afb3ae05367029e4510/finalwhistle.m2a",
+    "url": "assets/media/0123d986eabaf02350145fdf095ce3f61ec6544297f86afb3ae05367029e4510/finalwhistle.m2a"
+  },
+  {
+    "id": "foulWhistle",
+    "metadata": null,
+    "path": "src/assets/media/8caa83c96da2caef75909a9b125da7ace65d6ec00fca9ecc1129806dd61955d0/foulWhistle.m2a",
+    "url": "assets/media/8caa83c96da2caef75909a9b125da7ace65d6ec00fca9ecc1129806dd61955d0/foulWhistle.m2a"
+  },
+  {
+    "id": "halfWhistle",
+    "metadata": null,
+    "path": "src/assets/media/1ad3555a4562905ce98c55ea4aee06565a04381c57d0dd5063b36b0062b0d450/halfWhistle.m2a",
+    "url": "assets/media/1ad3555a4562905ce98c55ea4aee06565a04381c57d0dd5063b36b0062b0d450/halfWhistle.m2a"
+  },
+  {
+    "id": "imported_0576b3ff048023f79e6c9c65500f89d86187fc744115601908f0322",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "penWhistle.mp3",
+      "revision": "32d590dc4aa31556473cf1eb3c5d16a319ad7a32b0670f40f88e1316107f5913",
+      "size": 23449,
+      "workspacePath": "src/assets/field/penWhistle.mp3"
+    },
+    "path": "src/assets/field/penWhistle.mp3",
+    "url": "assets/field/penWhistle.mp3"
+  },
+  {
+    "id": "imported_06c86e59db3eb0c56fe713ed8047b4ef6a8b538d48c7d496076a44f",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "list.svg",
+      "revision": "b9a90b55c143ace5861768db082ebfd0fd8e95c7da1283fbadeb5bdbf66a148e",
+      "size": 217,
+      "workspacePath": "src/assets/brand/list.svg"
+    },
+    "path": "src/assets/brand/list.svg",
+    "url": "assets/brand/list.svg"
+  },
+  {
+    "id": "imported_0f1fd36e704cf760189d65dab68ab92ae49b045189fcb87c34a47ba",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arChance.mp3",
+      "revision": "7d90e94fabb9af911c1b89e594afab84209f151eced73b7aa7e6ebfb2503b56d",
+      "size": 6144,
+      "workspacePath": "src/assets/field/arChance.mp3"
+    },
+    "path": "src/assets/field/arChance.mp3",
+    "url": "assets/field/arChance.mp3"
+  },
+  {
+    "id": "imported_114c6b3da30a23bdf0718348d264a651b199dae2d86535844283b80",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "globe.svg",
+      "revision": "6ee56e31bb62745c756077b3dabf517ed6b748d1f1beb497299c3e917e55291b",
+      "size": 258,
+      "workspacePath": "src/assets/brand/globe.svg"
+    },
+    "path": "src/assets/brand/globe.svg",
+    "url": "assets/brand/globe.svg"
+  },
+  {
+    "id": "imported_11911f6fccf788c3043a53cb44bf5a383a522645dffe39b1ce13971",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arPenalty.mp3",
+      "revision": "aeb02908a81ec6e81767a3d556445f5392d69797cb26af6e7a520672299dffb6",
+      "size": 7488,
+      "workspacePath": "src/assets/field/arPenalty.mp3"
+    },
+    "path": "src/assets/field/arPenalty.mp3",
+    "url": "assets/field/arPenalty.mp3"
+  },
+  {
+    "id": "imported_14328c55cf06aaf415006192e2d425f83402876efb2dffa28262ccc",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttArea.mp3",
+      "revision": "b2f5df465bb9f61fd3de0adbc6ee7dd390660e5f13bef3b024ba8ee783750630",
+      "size": 10368,
+      "workspacePath": "src/assets/radio/pttArea.mp3"
+    },
+    "path": "src/assets/radio/pttArea.mp3",
+    "url": "assets/radio/pttArea.mp3"
+  },
+  {
+    "id": "imported_16f361e24bc296c388fe9606d40780256e003345fa55b216ab4c742",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "academy.svg",
+      "revision": "f8bcc5c96c20db56ec2c420273ce1e97436aa88ee507ef5caa69525fd9c6eee7",
+      "size": 223,
+      "workspacePath": "src/assets/brand/academy.svg"
+    },
+    "path": "src/assets/brand/academy.svg",
+    "url": "assets/brand/academy.svg"
+  },
+  {
+    "id": "imported_187d1e80d5f42110b61a84ea33e413a49dfa3f442e82b8a4f843626",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttProtest.mp3",
+      "revision": "26334ca13ca2d453713f31c2e073265d0377ca584f0648956c0309f9e2a86020",
+      "size": 11328,
+      "workspacePath": "src/assets/radio/pttProtest.mp3"
+    },
+    "path": "src/assets/radio/pttProtest.mp3",
+    "url": "assets/radio/pttProtest.mp3"
+  },
+  {
+    "id": "imported_1a5eda934fb92a5bd9f7dc4142c139e32b04999038df5872e3b62b7",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arRefMonitor.mp3",
+      "revision": "6935e99d8ef6435de6ab4271e1694b4e1426c1317180d5dde3af902721b3670e",
+      "size": 11616,
+      "workspacePath": "src/assets/field/arRefMonitor.mp3"
+    },
+    "path": "src/assets/field/arRefMonitor.mp3",
+    "url": "assets/field/arRefMonitor.mp3"
+  },
+  {
+    "id": "imported_203a3678f9860612f2a621a4d9e311e43f2c8fbd691c7ae6bec41d1",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "profile.svg",
+      "revision": "422d892d5a3b22dbe22b6901d41a707488f13a5da810fc2a2bb34baeb9e57dbc",
+      "size": 225,
+      "workspacePath": "src/assets/brand/profile.svg"
+    },
+    "path": "src/assets/brand/profile.svg",
+    "url": "assets/brand/profile.svg"
+  },
+  {
+    "id": "imported_20a5e368a1da3fe919e2efa6c64a8e65edc0142f9d2c20b194c1b8a",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttBlind.mp3",
+      "revision": "90fdf20b07b588a275c571599d23ca59564343d9920005461e0f6da162703930",
+      "size": 8448,
+      "workspacePath": "src/assets/radio/pttBlind.mp3"
+    },
+    "path": "src/assets/radio/pttBlind.mp3",
+    "url": "assets/radio/pttBlind.mp3"
+  },
+  {
+    "id": "imported_21160e3e9e43924a76228f0824ea9d76adb03c5d894c99c45af19ae",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "rainfield.mp3",
+      "revision": "08c747129caae0e9cf5ee14b95379fa65106744f71a98a50f4e8bce442a784ce",
+      "size": 145075,
+      "workspacePath": "src/assets/field/rainfield.mp3"
+    },
+    "path": "src/assets/field/rainfield.mp3",
+    "url": "assets/field/rainfield.mp3"
+  },
+  {
+    "id": "imported_221721e6019bc5f17e824522a61d4b0595fa807237918e5c3e23360",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arRestart.mp3",
+      "revision": "1a93a87cfb08759943f880cb07e6db1cdc547723ade83e15045a3a649278bb9a",
+      "size": 7104,
+      "workspacePath": "src/assets/field/arRestart.mp3"
+    },
+    "path": "src/assets/field/arRestart.mp3",
+    "url": "assets/field/arRestart.mp3"
+  },
+  {
+    "id": "imported_227445684b1f5d858210bc40700e7665e5ef54aa35d8176e8b8dc25",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arGoal.mp3",
+      "revision": "fbd110790b75441e04b40f47f80551b18623ed764bbd741e6ffc10fc3e3c2901",
+      "size": 9984,
+      "workspacePath": "src/assets/field/arGoal.mp3"
+    },
+    "path": "src/assets/field/arGoal.mp3",
+    "url": "assets/field/arGoal.mp3"
+  },
+  {
+    "id": "imported_2a11f9808b2a00d216c4d07744630d02c453cde72329d6e4d672474",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "halfWhistle.mp3",
+      "revision": "1ad3555a4562905ce98c55ea4aee06565a04381c57d0dd5063b36b0062b0d450",
+      "size": 20942,
+      "workspacePath": "src/assets/field/halfWhistle.mp3"
+    },
+    "path": "src/assets/field/halfWhistle.mp3",
+    "url": "assets/field/halfWhistle.mp3"
+  },
+  {
+    "id": "imported_2a20bf2c7d48b1ae66f75356b4e9790c2ff7eec83e05509326dbc3b",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "chant.mp3",
+      "revision": "2e245ba8273df8d3071566f12df8067db8195a0e4ce4f7dfb9cf31a0fc4d38e2",
+      "size": 87397,
+      "workspacePath": "src/assets/field/chant.mp3"
+    },
+    "path": "src/assets/field/chant.mp3",
+    "url": "assets/field/chant.mp3"
+  },
+  {
+    "id": "imported_2bb6ab2172bb2f81660674f0a5ac7f440474b074865618d2352a154",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "stopwhistle.mp3",
+      "revision": "10b6b9ccf744294def319c399efd6ea086dd600024acf8f7e360891a87147408",
+      "size": 19688,
+      "workspacePath": "src/assets/field/stopwhistle.mp3"
+    },
+    "path": "src/assets/field/stopwhistle.mp3",
+    "url": "assets/field/stopwhistle.mp3"
+  },
+  {
+    "id": "imported_2c0af904ceeb833e260efa01ffcb3d1660f197d2d371b177cb6bb1e",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "icon.png",
+      "revision": "01b1378b23620da56361281f7c2a4d42780e4a1305f61ee0851223761fc1e6ad",
+      "size": 51172,
+      "workspacePath": "src/assets/brand/icon.png"
+    },
+    "path": "src/assets/brand/icon.png",
+    "url": "assets/brand/icon.png"
+  },
+  {
+    "id": "imported_2d520788d3ef4ae4f23568eb674d054863abc003b15c54c5e02bffb",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttWatching.mp3",
+      "revision": "51adf75fa3133a2fef67154a92c2b0ce0a890ba439f256468378ac14fd29eab5",
+      "size": 16704,
+      "workspacePath": "src/assets/radio/pttWatching.mp3"
+    },
+    "path": "src/assets/radio/pttWatching.mp3",
+    "url": "assets/radio/pttWatching.mp3"
+  },
+  {
+    "id": "imported_30674601801077896f20073527c9cf3eb6d51834d461036449edc32",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttVideo.mp3",
+      "revision": "54793142f5b4cde458116bd30e05f6ded7e4ab2fd2fb185914cb6d1dd9ff85de",
+      "size": 13248,
+      "workspacePath": "src/assets/radio/pttVideo.mp3"
+    },
+    "path": "src/assets/radio/pttVideo.mp3",
+    "url": "assets/radio/pttVideo.mp3"
+  },
+  {
+    "id": "imported_313a07742fd7e670d10c2420a93b68297b7e73cd767024def39c53f",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttReadyA.mp3",
+      "revision": "b3e9f6157c3b92a44cd9efb7c375703766730087e7d4a42f3e8b2864f6a96bfb",
+      "size": 11904,
+      "workspacePath": "src/assets/radio/pttReadyA.mp3"
+    },
+    "path": "src/assets/radio/pttReadyA.mp3",
+    "url": "assets/radio/pttReadyA.mp3"
+  },
+  {
+    "id": "imported_3177f8b11061849852d3333cbabf5761f4b4aa4683abf6fab9fcf23",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttOn.mp3",
+      "revision": "0c79471b5203f14807f18a7c8c7dc466b4238655a3d96dbd2c41d294e2791c26",
+      "size": 12576,
+      "workspacePath": "src/assets/radio/pttOn.mp3"
+    },
+    "path": "src/assets/radio/pttOn.mp3",
+    "url": "assets/radio/pttOn.mp3"
+  },
+  {
+    "id": "imported_3aa35d3c263dc6e04b162297cf3ae3b00a0e62f31963b7499fe3b50",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "camera.svg",
+      "revision": "76f32a03e73c73f27783e6bd70b8138499f9e2c6902d6070bf65dfa898071d40",
+      "size": 204,
+      "workspacePath": "src/assets/brand/camera.svg"
+    },
+    "path": "src/assets/brand/camera.svg",
+    "url": "assets/brand/camera.svg"
+  },
+  {
+    "id": "imported_3d17a3259913d5563bee03b658aae732f237d347bcfb6893d7d2271",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttLine.mp3",
+      "revision": "4677baa1a6e56ce92f8e6a48d2f9bf2bf3b9a2f554a4ba936285e73c7e614994",
+      "size": 9696,
+      "workspacePath": "src/assets/radio/pttLine.mp3"
+    },
+    "path": "src/assets/radio/pttLine.mp3",
+    "url": "assets/radio/pttLine.mp3"
+  },
+  {
+    "id": "imported_3f6b2f7ba880c22f040c3f5b962884f7394ded67d46eabe7f0832aa",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arAppeal.mp3",
+      "revision": "a0e22b23065e63f48bbe99d3c5a606c30e623824ac8ebe694cdad592e0f945f9",
+      "size": 6144,
+      "workspacePath": "src/assets/field/arAppeal.mp3"
+    },
+    "path": "src/assets/field/arAppeal.mp3",
+    "url": "assets/field/arAppeal.mp3"
+  },
+  {
+    "id": "imported_42b7764795e75c6b9c0ba9d2adbe1a42362be4ab774c6cb42a11afe",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "person.svg",
+      "revision": "5839aec3de90c62d298678df8c61e23fd413ea3effaa7376d5fe3c78ce2e31aa",
+      "size": 241,
+      "workspacePath": "src/assets/brand/person.svg"
+    },
+    "path": "src/assets/brand/person.svg",
+    "url": "assets/brand/person.svg"
+  },
+  {
+    "id": "imported_445d4a62cfe0170e9442cc8b8cdd0f78de25e32c600a2acda61c093",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttClick.mp3",
+      "revision": "ecfe5bdb467b39b79631840c81f4d1109c6663fc36a4bdab51247a6ee89b77ad",
+      "size": 7149,
+      "workspacePath": "src/assets/radio/pttClick.mp3"
+    },
+    "path": "src/assets/radio/pttClick.mp3",
+    "url": "assets/radio/pttClick.mp3"
+  },
+  {
+    "id": "imported_4a4ab56b3398c81c8da6b843b2ee304b6bae8a89b84b0e6437f2663",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "reviewCue.mp3",
+      "revision": "8dea9220e81530728470e566680a876ec7c0d758432192c6f5b6f44d9b4e1ee8",
+      "size": 10075,
+      "workspacePath": "src/assets/field/reviewCue.mp3"
+    },
+    "path": "src/assets/field/reviewCue.mp3",
+    "url": "assets/field/reviewCue.mp3"
+  },
+  {
+    "id": "imported_4c8518d74c2b06516bd1f7c42fcb3e41647bd7aa40c702aa2381e08",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arEnd.mp3",
+      "revision": "e3edf6737e9d169b83dd9ad369fa6c2ece87d164697285552d3c8cc2782eac79",
+      "size": 11904,
+      "workspacePath": "src/assets/field/arEnd.mp3"
+    },
+    "path": "src/assets/field/arEnd.mp3",
+    "url": "assets/field/arEnd.mp3"
+  },
+  {
+    "id": "imported_4f39319677bb3fedb08a00564cf31285f3e4db80146de2264a1975c",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "medal.svg",
+      "revision": "1a6c964964a580ef354fc352f0a545d518126f4a420f8dc2bf5c1bf666d566f1",
+      "size": 240,
+      "workspacePath": "src/assets/brand/medal.svg"
+    },
+    "path": "src/assets/brand/medal.svg",
+    "url": "assets/brand/medal.svg"
+  },
+  {
+    "id": "imported_54807da4051fccf9b81c11c5d372f69e86b630036e3fb02a8419dbb",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "applause.mp3",
+      "revision": "8049a532b39bdfa16b5066f0ff4e8e0fadb3259e9f00099fdca5cb52c57f5f6b",
+      "size": 55632,
+      "workspacePath": "src/assets/field/applause.mp3"
+    },
+    "path": "src/assets/field/applause.mp3",
+    "url": "assets/field/applause.mp3"
+  },
+  {
+    "id": "imported_56fdc9e2192650c70b62a2298176c81a92c65a74291b7832e6efb0e",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "video.svg",
+      "revision": "17035d3e18bcbe1fc47ec52a9ef1b79570ca80e21d0a94479f57b6a54f252d54",
+      "size": 210,
+      "workspacePath": "src/assets/brand/video.svg"
+    },
+    "path": "src/assets/brand/video.svg",
+    "url": "assets/brand/video.svg"
+  },
+  {
+    "id": "imported_587c7b63fc1e2ef41964a44aac3defc0042b85dbabae1ed60caa07d",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "kick.mp3",
+      "revision": "3dbe570d23951373ed2764a469b97653a01e8bdb03eb3a69f00603a6da823f35",
+      "size": 6731,
+      "workspacePath": "src/assets/kick.mp3"
+    },
+    "path": "src/assets/kick.mp3",
+    "url": "assets/kick.mp3"
+  },
+  {
+    "id": "imported_5befe732dc57bcee2c003453d910f17d5b3d31f710c5437a0c459ef",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttFight.mp3",
+      "revision": "071d99092345c70a2907608c4135bfe00ec3619fce2ec0d442de2d26ede09202",
+      "size": 15456,
+      "workspacePath": "src/assets/radio/pttFight.mp3"
+    },
+    "path": "src/assets/radio/pttFight.mp3",
+    "url": "assets/radio/pttFight.mp3"
+  },
+  {
+    "id": "imported_612c1d65a4838d8cdf36274e8660e7bec50947fc3441f8d1085e081",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "history.svg",
+      "revision": "99f7a78493d0452db44f350526cf1ae352e0efc27d1e282e157e25163cda9c22",
+      "size": 214,
+      "workspacePath": "src/assets/brand/history.svg"
+    },
+    "path": "src/assets/brand/history.svg",
+    "url": "assets/brand/history.svg"
+  },
+  {
+    "id": "imported_62be34a482ac49a3ad51b718530948b2c5d0edee32aa5bfc1a64b58",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "post.mp3",
+      "revision": "25be4089f7bdeef0aa643a5c5033fa8ff08d1ed2273ca6753a5c974a3b6d19b9",
+      "size": 13836,
+      "workspacePath": "src/assets/field/post.mp3"
+    },
+    "path": "src/assets/field/post.mp3",
+    "url": "assets/field/post.mp3"
+  },
+  {
+    "id": "imported_654f6932f43733a0a9492ebad75dabc564dded399753a9ea49d2024",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "crest.svg",
+      "revision": "f82ae262564ab04c3415e0c69da36f38556bf48d0ce8e7519d8ff3b58a529b6a",
+      "size": 2345,
+      "workspacePath": "src/assets/brand/crest.svg"
+    },
+    "path": "src/assets/brand/crest.svg",
+    "url": "assets/brand/crest.svg"
+  },
+  {
+    "id": "imported_6882e89fe8079703be9be6e9e9099f6c13f656c2714a57f33d30763",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "cup.svg",
+      "revision": "bb8431e19a5e69f695503838c0ad77d4f6c881882b70ca5b54b166b3dc71086f",
+      "size": 255,
+      "workspacePath": "src/assets/brand/cup.svg"
+    },
+    "path": "src/assets/brand/cup.svg",
+    "url": "assets/brand/cup.svg"
+  },
+  {
+    "id": "imported_6b974694ae98b6545b1853967980fecc8ea47a1bdd4e46889979029",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pitch.svg",
+      "revision": "39f5c21c2368623999a449bf31223af1a4c1cd5a7e13282006f00f7e311d150a",
+      "size": 255,
+      "workspacePath": "src/assets/brand/pitch.svg"
+    },
+    "path": "src/assets/brand/pitch.svg",
+    "url": "assets/brand/pitch.svg"
+  },
+  {
+    "id": "imported_6bc06304e8f32606c75e53d48e52c17ba1904df286d1530267b7b05",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arHalf.mp3",
+      "revision": "8b30c8aab2f44f110beb165d4479eceac073bdd42fd545a9d48cce67b2f1429b",
+      "size": 6816,
+      "workspacePath": "src/assets/field/arHalf.mp3"
+    },
+    "path": "src/assets/field/arHalf.mp3",
+    "url": "assets/field/arHalf.mp3"
+  },
+  {
+    "id": "imported_6bd35d4bb2b85b1d4712328245bc7d5eacb5b9466e1274552a6dd75",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "lineCue.mp3",
+      "revision": "b927c3f90a299c993427daf0c4c0169ae212fbb1ded4f327d95a385286cda18a",
+      "size": 7149,
+      "workspacePath": "src/assets/field/lineCue.mp3"
+    },
+    "path": "src/assets/field/lineCue.mp3",
+    "url": "assets/field/lineCue.mp3"
+  },
+  {
+    "id": "imported_708cb9710229fb1794425909c3840aff0222687f128dbef163ae213",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "finalwhistle.mp3",
+      "revision": "0123d986eabaf02350145fdf095ce3f61ec6544297f86afb3ae05367029e4510",
+      "size": 46019,
+      "workspacePath": "src/assets/field/finalwhistle.mp3"
+    },
+    "path": "src/assets/field/finalwhistle.mp3",
+    "url": "assets/field/finalwhistle.mp3"
+  },
+  {
+    "id": "imported_70e3b57ab3a95eaf0414558334eab7a85f4e9d398d97665cab356f6",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "windfield.mp3",
+      "revision": "d109b0f1b815eedc76ad71d25584a7397f891a6bc2cff6485e399d014d4ea90b",
+      "size": 145075,
+      "workspacePath": "src/assets/field/windfield.mp3"
+    },
+    "path": "src/assets/field/windfield.mp3",
+    "url": "assets/field/windfield.mp3"
+  },
+  {
+    "id": "imported_7316e016c457e003556d2dfa52603b70f6386804867c47eac77d890",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arCount.mp3",
+      "revision": "8f806b37dac356afccfb1c3b676d10ca1c6225a0a4595818fb8a8dbc258cab59",
+      "size": 8736,
+      "workspacePath": "src/assets/field/arCount.mp3"
+    },
+    "path": "src/assets/field/arCount.mp3",
+    "url": "assets/field/arCount.mp3"
+  },
+  {
+    "id": "imported_743ed44d14a1593ed060b01b46eac86c284d3016dd9c7c9977322ef",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arRed.mp3",
+      "revision": "22fa685951e6851436c9c60237f2a6b46d4fb52da0e83ce382c0bf2e9882da66",
+      "size": 7776,
+      "workspacePath": "src/assets/field/arRed.mp3"
+    },
+    "path": "src/assets/field/arRed.mp3",
+    "url": "assets/field/arRed.mp3"
+  },
+  {
+    "id": "imported_747ec5bfe324d07b71f73fc531affde0df62cfa0529f5c8426d8859",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttScreen.mp3",
+      "revision": "d0154e7492c6ae2bb72c7d411ac138e2f3d66cb8decc946dc7252a2a5b773d7c",
+      "size": 15744,
+      "workspacePath": "src/assets/radio/pttScreen.mp3"
+    },
+    "path": "src/assets/radio/pttScreen.mp3",
+    "url": "assets/radio/pttScreen.mp3"
+  },
+  {
+    "id": "imported_79fa2ed83201725fedbf99eaa01b00faeb797625bf5a6c4a03a5068",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttReadyB.mp3",
+      "revision": "c57b4c2f260f484fb7bf870fefff46f6572227465e22734d5224cb16a44781ab",
+      "size": 11616,
+      "workspacePath": "src/assets/radio/pttReadyB.mp3"
+    },
+    "path": "src/assets/radio/pttReadyB.mp3",
+    "url": "assets/radio/pttReadyB.mp3"
+  },
+  {
+    "id": "imported_7b17b548863b987fbc263b64c664ed97850a83506a54b85c863b7a0",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttBench.mp3",
+      "revision": "4bbf618165e189275b20a27e8220dbb465af42c3dc3a15eed741e710609dc73b",
+      "size": 7104,
+      "workspacePath": "src/assets/radio/pttBench.mp3"
+    },
+    "path": "src/assets/radio/pttBench.mp3",
+    "url": "assets/radio/pttBench.mp3"
+  },
+  {
+    "id": "imported_7b7fb47cb1a062854dcad8a75e27fe05ccee3774f70e4231a8fed89",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttAngles.mp3",
+      "revision": "0df5127d876419f79ce306fca9e459eb295afab320bc8a71dcfdb4279aef18ba",
+      "size": 14496,
+      "workspacePath": "src/assets/radio/pttAngles.mp3"
+    },
+    "path": "src/assets/radio/pttAngles.mp3",
+    "url": "assets/radio/pttAngles.mp3"
+  },
+  {
+    "id": "imported_7dbd22102c72c08bb2b6926f5ddea562dea229149a2d7fd5e86faa5",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arWall.mp3",
+      "revision": "46dae01f1750c7d231212db219884e569bbf48f4bc1d054d2d698e1b465115a2",
+      "size": 5184,
+      "workspacePath": "src/assets/field/arWall.mp3"
+    },
+    "path": "src/assets/field/arWall.mp3",
+    "url": "assets/field/arWall.mp3"
+  },
+  {
+    "id": "imported_8516f5d002579ff4eae55688f2bc06b8bd86b8b00b160f5cde06e8a",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttOut.mp3",
+      "revision": "22ddd245dfb109cbbe92ea3e24b3f3c130202e13ef30854e4ecc8f6a59584d84",
+      "size": 12576,
+      "workspacePath": "src/assets/radio/pttOut.mp3"
+    },
+    "path": "src/assets/radio/pttOut.mp3",
+    "url": "assets/radio/pttOut.mp3"
+  },
+  {
+    "id": "imported_852bf7951d36a08de870b7b8bf748967b88858c73b6dda8a7719d72",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arDanger.mp3",
+      "revision": "03649620000c3e9be39542472b2428c1d91b420961b7c4fb1e8f9115cecddf5b",
+      "size": 10368,
+      "workspacePath": "src/assets/field/arDanger.mp3"
+    },
+    "path": "src/assets/field/arDanger.mp3",
+    "url": "assets/field/arDanger.mp3"
+  },
+  {
+    "id": "imported_85c6d9f5e135bf1d07e137be00f834117639c935e14c3847f85fced",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "tackle.mp3",
+      "revision": "c882939bd8441191fd997378a5d9cc84e105e618543ff2de38e010fbd8ff9050",
+      "size": 16762,
+      "workspacePath": "src/assets/field/tackle.mp3"
+    },
+    "path": "src/assets/field/tackle.mp3",
+    "url": "assets/field/tackle.mp3"
+  },
+  {
+    "id": "imported_8b38a476dc838085877f66db8ab1fb0a300763a1257451c73584ea4",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttOutside.mp3",
+      "revision": "65baf4d350135391b83c2906385541eed26354a43fec309535e196f94cf88801",
+      "size": 7488,
+      "workspacePath": "src/assets/radio/pttOutside.mp3"
+    },
+    "path": "src/assets/radio/pttOutside.mp3",
+    "url": "assets/radio/pttOutside.mp3"
+  },
+  {
+    "id": "imported_8cd7a17e5e9a05f8f7c862555869034adca03874c282ce66c40764a",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arReviewOff.mp3",
+      "revision": "fd2155a9944d5a763a6335dd8c64b9d12016dd6186f7a12f8f27fe0f23887676",
+      "size": 9024,
+      "workspacePath": "src/assets/field/arReviewOff.mp3"
+    },
+    "path": "src/assets/field/arReviewOff.mp3",
+    "url": "assets/field/arReviewOff.mp3"
+  },
+  {
+    "id": "imported_8d6c570b95e0ab8e904b27f9153f9246f70d8d35c8438c652ef147c",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttBehind.mp3",
+      "revision": "cb2939f0e5763754dabd163fa3b6fb580ad76b381771f64351fb9d1a11d210cd",
+      "size": 12576,
+      "workspacePath": "src/assets/radio/pttBehind.mp3"
+    },
+    "path": "src/assets/radio/pttBehind.mp3",
+    "url": "assets/radio/pttBehind.mp3"
+  },
+  {
+    "id": "imported_8fe560d4b7d570e0f6d94e98f92db343893f33a0d5cdf0fed23d316",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arCoach.mp3",
+      "revision": "0d9a675ad58b0fdd5ba3c9a387b4f67d69f74752d12fe986f5f8d2ba952da404",
+      "size": 7488,
+      "workspacePath": "src/assets/field/arCoach.mp3"
+    },
+    "path": "src/assets/field/arCoach.mp3",
+    "url": "assets/field/arCoach.mp3"
+  },
+  {
+    "id": "imported_906f6af3d80d4ff0c7f848d26ef4abdf4dfdc1c0d78635381f0d8e9",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttGoal.mp3",
+      "revision": "c374d10ad6547778f43f5e211dddca394c34aa7d61ff721d3566c76fe5c0e172",
+      "size": 11328,
+      "workspacePath": "src/assets/radio/pttGoal.mp3"
+    },
+    "path": "src/assets/radio/pttGoal.mp3",
+    "url": "assets/radio/pttGoal.mp3"
+  },
+  {
+    "id": "imported_9441e9814fb88d2ced988c8dc1d801b985a49f9ecd9be5cf3c0a509",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "protest.mp3",
+      "revision": "01aac6a6487cd84884cf25c0bc609d2d2f9cf56a65680bc275b73fb237226972",
+      "size": 28465,
+      "workspacePath": "src/assets/field/protest.mp3"
+    },
+    "path": "src/assets/field/protest.mp3",
+    "url": "assets/field/protest.mp3"
+  },
+  {
+    "id": "imported_965609bb66faa1afd53bf0619a6e18a410297fc74dc482703c48ab7",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttHand.mp3",
+      "revision": "914e5bafebe4896e632aee1d6b8243acd404c09df946b0a30a08d6025b380e91",
+      "size": 5856,
+      "workspacePath": "src/assets/radio/pttHand.mp3"
+    },
+    "path": "src/assets/radio/pttHand.mp3",
+    "url": "assets/radio/pttHand.mp3"
+  },
+  {
+    "id": "imported_96c96fe4b44a81014fb5cdfd8efe96063c7abd4760988f0a84d2b53",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttFoul.mp3",
+      "revision": "8511d0278cb24d344c6643f017ca543443fa334d8e6c8385b27089ec07cb1ab6",
+      "size": 6816,
+      "workspacePath": "src/assets/radio/pttFoul.mp3"
+    },
+    "path": "src/assets/radio/pttFoul.mp3",
+    "url": "assets/radio/pttFoul.mp3"
+  },
+  {
+    "id": "imported_97b8774c276cd92af6181ab2b11877894272977316b63de0e1342e0",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arFourth.mp3",
+      "revision": "3eb7e09fef88622069851f4ddc7f83d12c058a8b87992decd9211140037fd38e",
+      "size": 8736,
+      "workspacePath": "src/assets/field/arFourth.mp3"
+    },
+    "path": "src/assets/field/arFourth.mp3",
+    "url": "assets/field/arFourth.mp3"
+  },
+  {
+    "id": "imported_9a33000d948a7399e1eea58b03327dec61726d886dcbd276507d03d",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "wallet.svg",
+      "revision": "b37221d365f26223ee4b48b84c92a9a0111d8edbdcba30b718c1239400b1e105",
+      "size": 242,
+      "workspacePath": "src/assets/brand/wallet.svg"
+    },
+    "path": "src/assets/brand/wallet.svg",
+    "url": "assets/brand/wallet.svg"
+  },
+  {
+    "id": "imported_9dccb91e281728a83d7962397f4c590d97dec3d2ca04a36bff60e5e",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttAngle.mp3",
+      "revision": "41c5e3aabdd41efe75d7e7db9b404d0328c9fa19fb961493b217d217c7b32413",
+      "size": 11328,
+      "workspacePath": "src/assets/radio/pttAngle.mp3"
+    },
+    "path": "src/assets/radio/pttAngle.mp3",
+    "url": "assets/radio/pttAngle.mp3"
+  },
+  {
+    "id": "imported_9f398e06ca3a764a8f6ebd832903387fe1f8db0c7a6275fbba2f8e6",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arTeams.mp3",
+      "revision": "8ecfb4a11b7f8dad2cc465cd3651b03219092106fbb820473c26cc918305eec9",
+      "size": 10368,
+      "workspacePath": "src/assets/field/arTeams.mp3"
+    },
+    "path": "src/assets/field/arTeams.mp3",
+    "url": "assets/field/arTeams.mp3"
+  },
+  {
+    "id": "imported_a492f2fae5a83d7ea17e51b0b657f773bda7f33e78864fc8b5d499a",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "entrance.webp",
+      "revision": "e65f6717ad1f63595d90375156ec7a8dc1288b89a848aa6c8c477bc75096879d",
+      "size": 91496,
+      "workspacePath": "src/assets/brand/entrance.webp"
+    },
+    "path": "src/assets/brand/entrance.webp",
+    "url": "assets/brand/entrance.webp"
+  },
+  {
+    "id": "imported_aa1d5a29fd394a17025731dffea9b600035756699fa826a9afb3c1e",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arLine.mp3",
+      "revision": "272128390bf6ce8e2ea0c08a98e7bc689d4aee2529b48ccf762ec2f47cad1ea0",
+      "size": 5856,
+      "workspacePath": "src/assets/field/arLine.mp3"
+    },
+    "path": "src/assets/field/arLine.mp3",
+    "url": "assets/field/arLine.mp3"
+  },
+  {
+    "id": "imported_b16708c5e36d177a5b025dc3d09e2c1fcd0ce3dd8f94c34ee039cb1",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arAdded.mp3",
+      "revision": "b5c08534e905f295d2ec2b689e695c51c2e42cd246f136fb12cb08b65c32ea98",
+      "size": 9024,
+      "workspacePath": "src/assets/field/arAdded.mp3"
+    },
+    "path": "src/assets/field/arAdded.mp3",
+    "url": "assets/field/arAdded.mp3"
+  },
+  {
+    "id": "imported_b289511db707ecde6bd81b3fb889d27273fd102cfef176b30e78c4f",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttMedical.mp3",
+      "revision": "db7ca9946a2e70ac327f0e6880ad3d02bb24049df32596246a6085a1ad71b1aa",
+      "size": 12576,
+      "workspacePath": "src/assets/radio/pttMedical.mp3"
+    },
+    "path": "src/assets/radio/pttMedical.mp3",
+    "url": "assets/radio/pttMedical.mp3"
+  },
+  {
+    "id": "imported_b34949f4d28d979773357086bb4404c390a6cc7167d0b3bd0b01518",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arOff.mp3",
+      "revision": "ff59bff3b35f428394d6955f3e07fd01f19947f49d1e13f3cc62efe8bad931d8",
+      "size": 13536,
+      "workspacePath": "src/assets/field/arOff.mp3"
+    },
+    "path": "src/assets/field/arOff.mp3",
+    "url": "assets/field/arOff.mp3"
+  },
+  {
+    "id": "imported_b640579a1d7640bc1a4b4dc088d8a9f1742f81cb69f4341427ee54c",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttReview.mp3",
+      "revision": "d4764a1f2a0d897d77877bda0258c314c7283036ee0d0abb2ae574efdc839b3f",
+      "size": 9984,
+      "workspacePath": "src/assets/radio/pttReview.mp3"
+    },
+    "path": "src/assets/radio/pttReview.mp3",
+    "url": "assets/radio/pttReview.mp3"
+  },
+  {
+    "id": "imported_b88ddaa93b27cae5271592a3fb2fb619a3d21333e408f2ec98dcbd2",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttStandby.mp3",
+      "revision": "0e3d334c7bf4e7fe633867c84b46762a04d0661d258c6cbd01d59b24092fdc13",
+      "size": 11904,
+      "workspacePath": "src/assets/radio/pttStandby.mp3"
+    },
+    "path": "src/assets/radio/pttStandby.mp3",
+    "url": "assets/radio/pttStandby.mp3"
+  },
+  {
+    "id": "imported_bd549e1541d77af89a3cc25763bd7a7941400ab33bc758cd7c897d4",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "whistle.mp3",
+      "revision": "cff830b97892d66ef6b596bd0c3236e90da8fb6be07dc9502813ba25b5a61b6f",
+      "size": 16344,
+      "workspacePath": "src/assets/whistle.mp3"
+    },
+    "path": "src/assets/whistle.mp3",
+    "url": "assets/whistle.mp3"
+  },
+  {
+    "id": "imported_c1b147e27853762aa39f0fb5db60e726d3d6a61dca1e9083a939ace",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arNoGoal.mp3",
+      "revision": "23f6589b848940b678d67062ce817a1392482196588b6459b1019e28d435775e",
+      "size": 7488,
+      "workspacePath": "src/assets/field/arNoGoal.mp3"
+    },
+    "path": "src/assets/field/arNoGoal.mp3",
+    "url": "assets/field/arNoGoal.mp3"
+  },
+  {
+    "id": "imported_c1df7516aea074483d98b7b867fd2bee07a330914cf6bfa76b58b12",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arVar.mp3",
+      "revision": "ca0716d8232b3fda9d6a2efae047f807d379831e1fef4e1b41a101be3f843518",
+      "size": 11616,
+      "workspacePath": "src/assets/field/arVar.mp3"
+    },
+    "path": "src/assets/field/arVar.mp3",
+    "url": "assets/field/arVar.mp3"
+  },
+  {
+    "id": "imported_c5bc7f55e91e572c1779c64d453c1159b715f7142e94c58c7f654b3",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttFair.mp3",
+      "revision": "d27f81ee6e63638b9a72a5cd4e29a234dc04f6a7b74207841fccbf16ace367d6",
+      "size": 12576,
+      "workspacePath": "src/assets/radio/pttFair.mp3"
+    },
+    "path": "src/assets/radio/pttFair.mp3",
+    "url": "assets/radio/pttFair.mp3"
+  },
+  {
+    "id": "imported_c6d3a2e55d9447ad9813d7eff29fc66982db1110ff61f23b352d97f",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arStart.mp3",
+      "revision": "77a29a5d99379ae4eed3ef08764897e9663624cc29b1412d679d299ca27d6634",
+      "size": 11904,
+      "workspacePath": "src/assets/field/arStart.mp3"
+    },
+    "path": "src/assets/field/arStart.mp3",
+    "url": "assets/field/arStart.mp3"
+  },
+  {
+    "id": "imported_cb3401f490140245636f23a67539f28114dad1f85887184c7efcec5",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "back.svg",
+      "revision": "7816d2ffd4a630a0df6631391cd14e4ce7bed71bee9198f47758c651dcb1bc87",
+      "size": 195,
+      "workspacePath": "src/assets/brand/back.svg"
+    },
+    "path": "src/assets/brand/back.svg",
+    "url": "assets/brand/back.svg"
+  },
+  {
+    "id": "imported_cb554e3dddf4a89ec857a081fa1b4609a41027a4c3c8943ace39dad",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "strike.mp3",
+      "revision": "56da52a85c62ca8f60b5c02b1c526b5754a44f281e0ca98c5565d00cebb0bd1f",
+      "size": 9239,
+      "workspacePath": "src/assets/field/strike.mp3"
+    },
+    "path": "src/assets/field/strike.mp3",
+    "url": "assets/field/strike.mp3"
+  },
+  {
+    "id": "imported_d292f4b8bf871acf2b5a8baecda1a6f2aff1d60c89e0aef56f8e383",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttQuiet.mp3",
+      "revision": "339cf6968ec762fdd96ca989a44ad016a7ad64a1d8a9f4a6604e7521b3cc71da",
+      "size": 12864,
+      "workspacePath": "src/assets/radio/pttQuiet.mp3"
+    },
+    "path": "src/assets/radio/pttQuiet.mp3",
+    "url": "assets/radio/pttQuiet.mp3"
+  },
+  {
+    "id": "imported_d2f5f504155234e7e65ced629899f21deaaf6d1dff9466147fba413",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arFoul.mp3",
+      "revision": "e153f73a35b5a3f6feada0ac47ee88e30957d16d3ecf2575fdcf7e21af4ff16b",
+      "size": 13536,
+      "workspacePath": "src/assets/field/arFoul.mp3"
+    },
+    "path": "src/assets/field/arFoul.mp3",
+    "url": "assets/field/arFoul.mp3"
+  },
+  {
+    "id": "imported_d92f3c56b1d41e7a2b20d6b6646abdbf2eeb5b12fb489e638b2c334",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "plane.svg",
+      "revision": "14201a01fa6cad6938a0529bde9220e46ee860d99d6405d45ff9936b5da79087",
+      "size": 275,
+      "workspacePath": "src/assets/brand/plane.svg"
+    },
+    "path": "src/assets/brand/plane.svg",
+    "url": "assets/brand/plane.svg"
+  },
+  {
+    "id": "imported_df9608ca7daeb8512ad212cca0afc8355ab4c0e2e19050c1e0de521",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arContact.mp3",
+      "revision": "fd24b42428a02b6881d5b554ed99d09fcbd911173b6f5a21a8fbae6a801952a7",
+      "size": 12288,
+      "workspacePath": "src/assets/field/arContact.mp3"
+    },
+    "path": "src/assets/field/arContact.mp3",
+    "url": "assets/field/arContact.mp3"
+  },
+  {
+    "id": "imported_e103c5a597a838ad6b5917f56ea8150b33061510fb9529de8eef680",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttCheck.mp3",
+      "revision": "bdc57374161b1e13033e2403471cdb14c28a27bb08e984044d1cc73d83cc6bb5",
+      "size": 6528,
+      "workspacePath": "src/assets/radio/pttCheck.mp3"
+    },
+    "path": "src/assets/radio/pttCheck.mp3",
+    "url": "assets/radio/pttCheck.mp3"
+  },
+  {
+    "id": "imported_e88556612dca755cd08062ed119c76355b6b94d53ccaa8a2547a9f5",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "foulWhistle.mp3",
+      "revision": "8caa83c96da2caef75909a9b125da7ace65d6ec00fca9ecc1129806dd61955d0",
+      "size": 12164,
+      "workspacePath": "src/assets/field/foulWhistle.mp3"
+    },
+    "path": "src/assets/field/foulWhistle.mp3",
+    "url": "assets/field/foulWhistle.mp3"
+  },
+  {
+    "id": "imported_ec83af88da2fc6b5f127ce34ef0abeb92322f266223168833d7dddf",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttCopy.mp3",
+      "revision": "5836498e5c372180fd924281b03ae5b79a9e1f30dc10cd2fab580bd401c4aede",
+      "size": 13248,
+      "workspacePath": "src/assets/radio/pttCopy.mp3"
+    },
+    "path": "src/assets/radio/pttCopy.mp3",
+    "url": "assets/radio/pttCopy.mp3"
+  },
+  {
+    "id": "imported_ed9856363131f6390547c23545f44098bd0672cc38088465b8e1d8e",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arSecond.mp3",
+      "revision": "7b036c3d1168de2f128f79f090cf0ee2a34cbf18ca486dcfce6608d9abe471a3",
+      "size": 6528,
+      "workspacePath": "src/assets/field/arSecond.mp3"
+    },
+    "path": "src/assets/field/arSecond.mp3",
+    "url": "assets/field/arSecond.mp3"
+  },
+  {
+    "id": "imported_ef4e09e2c3a5ac3fb49cc5c3acc6ae62a800ee95a4c3f32a077abce",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttFlag.mp3",
+      "revision": "c373608d82db325f2d59485c89a7b3053f2b7596536b2c8f02a634fb7bf5accf",
+      "size": 13248,
+      "workspacePath": "src/assets/radio/pttFlag.mp3"
+    },
+    "path": "src/assets/radio/pttFlag.mp3",
+    "url": "assets/radio/pttFlag.mp3"
+  },
+  {
+    "id": "imported_efa33219c314653f587eead8120f76195a8d3cfba0fc1349e5c1242",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttInside.mp3",
+      "revision": "6d965de0464f2ed26fa02b79818282496f8f1a4810ee63437190e9ac9eeef822",
+      "size": 7488,
+      "workspacePath": "src/assets/radio/pttInside.mp3"
+    },
+    "path": "src/assets/radio/pttInside.mp3",
+    "url": "assets/radio/pttInside.mp3"
+  },
+  {
+    "id": "imported_f364c4d1b110f8d415992180fb51a35f6bda2a331318706e436d4ca",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "flag.svg",
+      "revision": "cf58be00419ac3550952928f7342106991e96eaf0bccf10bde5ca1d28c271965",
+      "size": 188,
+      "workspacePath": "src/assets/brand/flag.svg"
+    },
+    "path": "src/assets/brand/flag.svg",
+    "url": "assets/brand/flag.svg"
+  },
+  {
+    "id": "imported_f395d63e97c8c0dbacc78a99098d0d5b616a7ae7dade8d9b33a755c",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "boos.mp3",
+      "revision": "6e6365290fd7219af59b87f17ccb0c10eebdc2255501f609797e043200e8c74f",
+      "size": 41839,
+      "workspacePath": "src/assets/field/boos.mp3"
+    },
+    "path": "src/assets/field/boos.mp3",
+    "url": "assets/field/boos.mp3"
+  },
+  {
+    "id": "imported_f6269174486685afe332d76c85378c9e37f4a1a18705c88fc3904ca",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "whistle.svg",
+      "revision": "503e35e6b4d5391f4c83401ff54e6a5d5768ab9a92496b869cba7b458e0f7845",
+      "size": 251,
+      "workspacePath": "src/assets/brand/whistle.svg"
+    },
+    "path": "src/assets/brand/whistle.svg",
+    "url": "assets/brand/whistle.svg"
+  },
+  {
+    "id": "imported_f724182c07298e5328bb58553b85e9924257007505b2ae176b9ddcb",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttTrip.mp3",
+      "revision": "51bb7e619bb0eaf485e61c2907b00b8f17ea2a649e8ddcbc18aacbeceaf84621",
+      "size": 9024,
+      "workspacePath": "src/assets/radio/pttTrip.mp3"
+    },
+    "path": "src/assets/radio/pttTrip.mp3",
+    "url": "assets/radio/pttTrip.mp3"
+  },
+  {
+    "id": "imported_f85198cc1923b4471109fd14c1007450ec3bcd2dde971549aa4cf4b",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "pttOff.mp3",
+      "revision": "6a8ec9cd6c51ef0562d6990f9558c539ae50537d2e28118d0db9dfbde41dac6c",
+      "size": 10944,
+      "workspacePath": "src/assets/radio/pttOff.mp3"
+    },
+    "path": "src/assets/radio/pttOff.mp3",
+    "url": "assets/radio/pttOff.mp3"
+  },
+  {
+    "id": "imported_f889ff4850ec876551fe11475bae6de7b4daeb92121024165a013fc",
+    "metadata": {
+      "discoveredFrom": "desktopAssets",
+      "name": "arCard.mp3",
+      "revision": "bb1940cd3df3d36868cb07a331d9c2c15615f8b82de76e5244a8d8d7fbf5d732",
+      "size": 8736,
+      "workspacePath": "src/assets/field/arCard.mp3"
+    },
+    "path": "src/assets/field/arCard.mp3",
+    "url": "assets/field/arCard.mp3"
+  },
+  {
+    "id": "kick",
+    "metadata": null,
+    "path": "src/assets/media/3dbe570d23951373ed2764a469b97653a01e8bdb03eb3a69f00603a6da823f35/kick.m2a",
+    "url": "assets/media/3dbe570d23951373ed2764a469b97653a01e8bdb03eb3a69f00603a6da823f35/kick.m2a"
+  },
+  {
+    "id": "kickoff68",
+    "metadata": {
+      "display": "source",
+      "file": "work/cover68.webp",
+      "height": 900,
+      "registeredBy": "register_image",
+      "sha256": "94c329e4609f765b75c04e1200cd49ba587990173446e426e7d2f8cb54f09cc0",
+      "source": "registeredImage",
+      "width": 1600
+    },
+    "path": "src/assets/media/94c329e4609f765b75c04e1200cd49ba587990173446e426e7d2f8cb54f09cc0/asset.webp",
+    "url": "assets/media/94c329e4609f765b75c04e1200cd49ba587990173446e426e7d2f8cb54f09cc0/asset.webp"
+  },
+  {
+    "id": "lineCue",
+    "metadata": null,
+    "path": "src/assets/media/b927c3f90a299c993427daf0c4c0169ae212fbb1ded4f327d95a385286cda18a/lineCue.m2a",
+    "url": "assets/media/b927c3f90a299c993427daf0c4c0169ae212fbb1ded4f327d95a385286cda18a/lineCue.m2a"
+  },
+  {
+    "id": "match",
+    "metadata": null,
+    "path": "src/assets/media/0daad482aec9a7dd3174c23bfa701e571cfd408835e5813ae8ca3d596ae56320/match.m2a",
+    "url": "assets/media/0daad482aec9a7dd3174c23bfa701e571cfd408835e5813ae8ca3d596ae56320/match.m2a"
+  },
+  {
+    "id": "penWhistle",
+    "metadata": null,
+    "path": "src/assets/media/32d590dc4aa31556473cf1eb3c5d16a319ad7a32b0670f40f88e1316107f5913/penWhistle.m2a",
+    "url": "assets/media/32d590dc4aa31556473cf1eb3c5d16a319ad7a32b0670f40f88e1316107f5913/penWhistle.m2a"
+  },
+  {
+    "id": "post",
+    "metadata": null,
+    "path": "src/assets/media/25be4089f7bdeef0aa643a5c5033fa8ff08d1ed2273ca6753a5c974a3b6d19b9/post.m2a",
+    "url": "assets/media/25be4089f7bdeef0aa643a5c5033fa8ff08d1ed2273ca6753a5c974a3b6d19b9/post.m2a"
+  },
+  {
+    "id": "protest",
+    "metadata": null,
+    "path": "src/assets/media/01aac6a6487cd84884cf25c0bc609d2d2f9cf56a65680bc275b73fb237226972/protest.m2a",
+    "url": "assets/media/01aac6a6487cd84884cf25c0bc609d2d2f9cf56a65680bc275b73fb237226972/protest.m2a"
+  },
+  {
+    "id": "pttAngle",
+    "metadata": null,
+    "path": "src/assets/media/41c5e3aabdd41efe75d7e7db9b404d0328c9fa19fb961493b217d217c7b32413/pttAngle.m2a",
+    "url": "assets/media/41c5e3aabdd41efe75d7e7db9b404d0328c9fa19fb961493b217d217c7b32413/pttAngle.m2a"
+  },
+  {
+    "id": "pttAngles",
+    "metadata": null,
+    "path": "src/assets/media/0df5127d876419f79ce306fca9e459eb295afab320bc8a71dcfdb4279aef18ba/pttAngles.m2a",
+    "url": "assets/media/0df5127d876419f79ce306fca9e459eb295afab320bc8a71dcfdb4279aef18ba/pttAngles.m2a"
+  },
+  {
+    "id": "pttArea",
+    "metadata": null,
+    "path": "src/assets/media/b2f5df465bb9f61fd3de0adbc6ee7dd390660e5f13bef3b024ba8ee783750630/pttArea.m2a",
+    "url": "assets/media/b2f5df465bb9f61fd3de0adbc6ee7dd390660e5f13bef3b024ba8ee783750630/pttArea.m2a"
+  },
+  {
+    "id": "pttBehind",
+    "metadata": null,
+    "path": "src/assets/media/cb2939f0e5763754dabd163fa3b6fb580ad76b381771f64351fb9d1a11d210cd/pttBehind.m2a",
+    "url": "assets/media/cb2939f0e5763754dabd163fa3b6fb580ad76b381771f64351fb9d1a11d210cd/pttBehind.m2a"
+  },
+  {
+    "id": "pttBench",
+    "metadata": null,
+    "path": "src/assets/media/4bbf618165e189275b20a27e8220dbb465af42c3dc3a15eed741e710609dc73b/pttBench.m2a",
+    "url": "assets/media/4bbf618165e189275b20a27e8220dbb465af42c3dc3a15eed741e710609dc73b/pttBench.m2a"
+  },
+  {
+    "id": "pttBlind",
+    "metadata": null,
+    "path": "src/assets/media/90fdf20b07b588a275c571599d23ca59564343d9920005461e0f6da162703930/pttBlind.m2a",
+    "url": "assets/media/90fdf20b07b588a275c571599d23ca59564343d9920005461e0f6da162703930/pttBlind.m2a"
+  },
+  {
+    "id": "pttCheck",
+    "metadata": null,
+    "path": "src/assets/media/bdc57374161b1e13033e2403471cdb14c28a27bb08e984044d1cc73d83cc6bb5/pttCheck.m2a",
+    "url": "assets/media/bdc57374161b1e13033e2403471cdb14c28a27bb08e984044d1cc73d83cc6bb5/pttCheck.m2a"
+  },
+  {
+    "id": "pttClick",
+    "metadata": null,
+    "path": "src/assets/media/ecfe5bdb467b39b79631840c81f4d1109c6663fc36a4bdab51247a6ee89b77ad/pttClick.m2a",
+    "url": "assets/media/ecfe5bdb467b39b79631840c81f4d1109c6663fc36a4bdab51247a6ee89b77ad/pttClick.m2a"
+  },
+  {
+    "id": "pttCopy",
+    "metadata": null,
+    "path": "src/assets/media/5836498e5c372180fd924281b03ae5b79a9e1f30dc10cd2fab580bd401c4aede/pttCopy.m2a",
+    "url": "assets/media/5836498e5c372180fd924281b03ae5b79a9e1f30dc10cd2fab580bd401c4aede/pttCopy.m2a"
+  },
+  {
+    "id": "pttFair",
+    "metadata": null,
+    "path": "src/assets/media/d27f81ee6e63638b9a72a5cd4e29a234dc04f6a7b74207841fccbf16ace367d6/pttFair.m2a",
+    "url": "assets/media/d27f81ee6e63638b9a72a5cd4e29a234dc04f6a7b74207841fccbf16ace367d6/pttFair.m2a"
+  },
+  {
+    "id": "pttFight",
+    "metadata": null,
+    "path": "src/assets/media/071d99092345c70a2907608c4135bfe00ec3619fce2ec0d442de2d26ede09202/pttFight.m2a",
+    "url": "assets/media/071d99092345c70a2907608c4135bfe00ec3619fce2ec0d442de2d26ede09202/pttFight.m2a"
+  },
+  {
+    "id": "pttFlag",
+    "metadata": null,
+    "path": "src/assets/media/c373608d82db325f2d59485c89a7b3053f2b7596536b2c8f02a634fb7bf5accf/pttFlag.m2a",
+    "url": "assets/media/c373608d82db325f2d59485c89a7b3053f2b7596536b2c8f02a634fb7bf5accf/pttFlag.m2a"
+  },
+  {
+    "id": "pttFoul",
+    "metadata": null,
+    "path": "src/assets/media/8511d0278cb24d344c6643f017ca543443fa334d8e6c8385b27089ec07cb1ab6/pttFoul.m2a",
+    "url": "assets/media/8511d0278cb24d344c6643f017ca543443fa334d8e6c8385b27089ec07cb1ab6/pttFoul.m2a"
+  },
+  {
+    "id": "pttGoal",
+    "metadata": null,
+    "path": "src/assets/media/c374d10ad6547778f43f5e211dddca394c34aa7d61ff721d3566c76fe5c0e172/pttGoal.m2a",
+    "url": "assets/media/c374d10ad6547778f43f5e211dddca394c34aa7d61ff721d3566c76fe5c0e172/pttGoal.m2a"
+  },
+  {
+    "id": "pttHand",
+    "metadata": null,
+    "path": "src/assets/media/914e5bafebe4896e632aee1d6b8243acd404c09df946b0a30a08d6025b380e91/pttHand.m2a",
+    "url": "assets/media/914e5bafebe4896e632aee1d6b8243acd404c09df946b0a30a08d6025b380e91/pttHand.m2a"
+  },
+  {
+    "id": "pttInside",
+    "metadata": null,
+    "path": "src/assets/media/6d965de0464f2ed26fa02b79818282496f8f1a4810ee63437190e9ac9eeef822/pttInside.m2a",
+    "url": "assets/media/6d965de0464f2ed26fa02b79818282496f8f1a4810ee63437190e9ac9eeef822/pttInside.m2a"
+  },
+  {
+    "id": "pttLine",
+    "metadata": null,
+    "path": "src/assets/media/4677baa1a6e56ce92f8e6a48d2f9bf2bf3b9a2f554a4ba936285e73c7e614994/pttLine.m2a",
+    "url": "assets/media/4677baa1a6e56ce92f8e6a48d2f9bf2bf3b9a2f554a4ba936285e73c7e614994/pttLine.m2a"
+  },
+  {
+    "id": "pttMedical",
+    "metadata": null,
+    "path": "src/assets/media/db7ca9946a2e70ac327f0e6880ad3d02bb24049df32596246a6085a1ad71b1aa/pttMedical.m2a",
+    "url": "assets/media/db7ca9946a2e70ac327f0e6880ad3d02bb24049df32596246a6085a1ad71b1aa/pttMedical.m2a"
+  },
+  {
+    "id": "pttOff",
+    "metadata": null,
+    "path": "src/assets/media/6a8ec9cd6c51ef0562d6990f9558c539ae50537d2e28118d0db9dfbde41dac6c/pttOff.m2a",
+    "url": "assets/media/6a8ec9cd6c51ef0562d6990f9558c539ae50537d2e28118d0db9dfbde41dac6c/pttOff.m2a"
+  },
+  {
+    "id": "pttOn",
+    "metadata": null,
+    "path": "src/assets/media/0c79471b5203f14807f18a7c8c7dc466b4238655a3d96dbd2c41d294e2791c26/pttOn.m2a",
+    "url": "assets/media/0c79471b5203f14807f18a7c8c7dc466b4238655a3d96dbd2c41d294e2791c26/pttOn.m2a"
+  },
+  {
+    "id": "pttOut",
+    "metadata": null,
+    "path": "src/assets/media/22ddd245dfb109cbbe92ea3e24b3f3c130202e13ef30854e4ecc8f6a59584d84/pttOut.m2a",
+    "url": "assets/media/22ddd245dfb109cbbe92ea3e24b3f3c130202e13ef30854e4ecc8f6a59584d84/pttOut.m2a"
+  },
+  {
+    "id": "pttOutside",
+    "metadata": null,
+    "path": "src/assets/media/65baf4d350135391b83c2906385541eed26354a43fec309535e196f94cf88801/pttOutside.m2a",
+    "url": "assets/media/65baf4d350135391b83c2906385541eed26354a43fec309535e196f94cf88801/pttOutside.m2a"
+  },
+  {
+    "id": "pttProtest",
+    "metadata": null,
+    "path": "src/assets/media/26334ca13ca2d453713f31c2e073265d0377ca584f0648956c0309f9e2a86020/pttProtest.m2a",
+    "url": "assets/media/26334ca13ca2d453713f31c2e073265d0377ca584f0648956c0309f9e2a86020/pttProtest.m2a"
+  },
+  {
+    "id": "pttQuiet",
+    "metadata": null,
+    "path": "src/assets/media/339cf6968ec762fdd96ca989a44ad016a7ad64a1d8a9f4a6604e7521b3cc71da/pttQuiet.m2a",
+    "url": "assets/media/339cf6968ec762fdd96ca989a44ad016a7ad64a1d8a9f4a6604e7521b3cc71da/pttQuiet.m2a"
+  },
+  {
+    "id": "pttReadyA",
+    "metadata": null,
+    "path": "src/assets/media/b3e9f6157c3b92a44cd9efb7c375703766730087e7d4a42f3e8b2864f6a96bfb/pttReadyA.m2a",
+    "url": "assets/media/b3e9f6157c3b92a44cd9efb7c375703766730087e7d4a42f3e8b2864f6a96bfb/pttReadyA.m2a"
+  },
+  {
+    "id": "pttReadyB",
+    "metadata": null,
+    "path": "src/assets/media/c57b4c2f260f484fb7bf870fefff46f6572227465e22734d5224cb16a44781ab/pttReadyB.m2a",
+    "url": "assets/media/c57b4c2f260f484fb7bf870fefff46f6572227465e22734d5224cb16a44781ab/pttReadyB.m2a"
+  },
+  {
+    "id": "pttReview",
+    "metadata": null,
+    "path": "src/assets/media/d4764a1f2a0d897d77877bda0258c314c7283036ee0d0abb2ae574efdc839b3f/pttReview.m2a",
+    "url": "assets/media/d4764a1f2a0d897d77877bda0258c314c7283036ee0d0abb2ae574efdc839b3f/pttReview.m2a"
+  },
+  {
+    "id": "pttScreen",
+    "metadata": null,
+    "path": "src/assets/media/d0154e7492c6ae2bb72c7d411ac138e2f3d66cb8decc946dc7252a2a5b773d7c/pttScreen.m2a",
+    "url": "assets/media/d0154e7492c6ae2bb72c7d411ac138e2f3d66cb8decc946dc7252a2a5b773d7c/pttScreen.m2a"
+  },
+  {
+    "id": "pttStandby",
+    "metadata": null,
+    "path": "src/assets/media/0e3d334c7bf4e7fe633867c84b46762a04d0661d258c6cbd01d59b24092fdc13/pttStandby.m2a",
+    "url": "assets/media/0e3d334c7bf4e7fe633867c84b46762a04d0661d258c6cbd01d59b24092fdc13/pttStandby.m2a"
+  },
+  {
+    "id": "pttTrip",
+    "metadata": null,
+    "path": "src/assets/media/51bb7e619bb0eaf485e61c2907b00b8f17ea2a649e8ddcbc18aacbeceaf84621/pttTrip.m2a",
+    "url": "assets/media/51bb7e619bb0eaf485e61c2907b00b8f17ea2a649e8ddcbc18aacbeceaf84621/pttTrip.m2a"
+  },
+  {
+    "id": "pttVideo",
+    "metadata": null,
+    "path": "src/assets/media/54793142f5b4cde458116bd30e05f6ded7e4ab2fd2fb185914cb6d1dd9ff85de/pttVideo.m2a",
+    "url": "assets/media/54793142f5b4cde458116bd30e05f6ded7e4ab2fd2fb185914cb6d1dd9ff85de/pttVideo.m2a"
+  },
+  {
+    "id": "pttWatching",
+    "metadata": null,
+    "path": "src/assets/media/51adf75fa3133a2fef67154a92c2b0ce0a890ba439f256468378ac14fd29eab5/pttWatching.m2a",
+    "url": "assets/media/51adf75fa3133a2fef67154a92c2b0ce0a890ba439f256468378ac14fd29eab5/pttWatching.m2a"
+  },
+  {
+    "id": "rainfield",
+    "metadata": null,
+    "path": "src/assets/media/08c747129caae0e9cf5ee14b95379fa65106744f71a98a50f4e8bce442a784ce/rainfield.m2a",
+    "url": "assets/media/08c747129caae0e9cf5ee14b95379fa65106744f71a98a50f4e8bce442a784ce/rainfield.m2a"
+  },
+  {
+    "id": "refereeNightEntrance",
+    "metadata": {
+      "inspection": {
+        "jobId": "dad991f0-b618-4bd9-b69c-591c95a5a25c",
+        "sha256": "e65f6717ad1f63595d90375156ec7a8dc1288b89a848aa6c8c477bc75096879d"
+      }
+    },
+    "path": "src/assets/media/e65f6717ad1f63595d90375156ec7a8dc1288b89a848aa6c8c477bc75096879d/asset.webp",
+    "url": "assets/media/e65f6717ad1f63595d90375156ec7a8dc1288b89a848aa6c8c477bc75096879d/asset.webp"
+  },
+  {
+    "id": "reviewCue",
+    "metadata": null,
+    "path": "src/assets/media/8dea9220e81530728470e566680a876ec7c0d758432192c6f5b6f44d9b4e1ee8/reviewCue.m2a",
+    "url": "assets/media/8dea9220e81530728470e566680a876ec7c0d758432192c6f5b6f44d9b4e1ee8/reviewCue.m2a"
+  },
+  {
+    "id": "stopwhistle",
+    "metadata": null,
+    "path": "src/assets/media/10b6b9ccf744294def319c399efd6ea086dd600024acf8f7e360891a87147408/stopwhistle.m2a",
+    "url": "assets/media/10b6b9ccf744294def319c399efd6ea086dd600024acf8f7e360891a87147408/stopwhistle.m2a"
+  },
+  {
+    "id": "strike",
+    "metadata": null,
+    "path": "src/assets/media/56da52a85c62ca8f60b5c02b1c526b5754a44f281e0ca98c5565d00cebb0bd1f/strike.m2a",
+    "url": "assets/media/56da52a85c62ca8f60b5c02b1c526b5754a44f281e0ca98c5565d00cebb0bd1f/strike.m2a"
+  },
+  {
+    "id": "tackle",
+    "metadata": null,
+    "path": "src/assets/media/c882939bd8441191fd997378a5d9cc84e105e618543ff2de38e010fbd8ff9050/tackle.m2a",
+    "url": "assets/media/c882939bd8441191fd997378a5d9cc84e105e618543ff2de38e010fbd8ff9050/tackle.m2a"
+  },
+  {
+    "id": "whistle",
+    "metadata": null,
+    "path": "src/assets/media/cff830b97892d66ef6b596bd0c3236e90da8fb6be07dc9502813ba25b5a61b6f/whistle.m2a",
+    "url": "assets/media/cff830b97892d66ef6b596bd0c3236e90da8fb6be07dc9502813ba25b5a61b6f/whistle.m2a"
+  },
+  {
+    "id": "windfield",
+    "metadata": null,
+    "path": "src/assets/media/d109b0f1b815eedc76ad71d25584a7397f891a6bc2cff6485e399d014d4ea90b/windfield.m2a",
+    "url": "assets/media/d109b0f1b815eedc76ad71d25584a7397f891a6bc2cff6485e399d014d4ea90b/windfield.m2a"
+  }
+]
