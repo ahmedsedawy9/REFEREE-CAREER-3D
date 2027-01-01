@@ -23,6 +23,7 @@ public final class MainActivity extends Activity {
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
+        orient(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);
         try (BufferedReader reader = new BufferedReader(new InputStreamReader(
                 getAssets().open("shell.js"), "UTF-8"))) {
             StringBuilder script = new StringBuilder();
@@ -77,9 +78,9 @@ public final class MainActivity extends Activity {
                 switch(value){
                     case "show": immersive=false;applyBars();break;
                     case "hide": immersive=true;applyBars();break;
-                    case "portrait": orient(ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT);break;
-                    case "landscape": orient(ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);break;
-                    case "auto": orient(ActivityInfo.SCREEN_ORIENTATION_FULL_SENSOR);break;
+                    case "portrait": orient(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);break;
+                    case "landscape": orient(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);break;
+                    case "auto": orient(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE);break;
                     case "query": break;
                     default: result.cancel();return true;
                 }
