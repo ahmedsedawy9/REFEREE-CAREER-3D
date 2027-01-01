@@ -15,9 +15,13 @@ for name in ['game.html','main.js','screenBoot.js','vendor/three.module.min.js',
     require(name in files,name)
 for name,digest in files.items():
     require(hashlib.sha256((game/name).read_bytes()).hexdigest()==digest,name)
-require((game/'assets/brand/icon.png').read_bytes()==(main/'res/drawable-nodpi/game_icon.png').read_bytes(),'icon')
+icon = main/'res/drawable/game_icon.xml'
+require(icon.is_file(),'vector launcher icon')
+icon_xml = ET.parse(icon).getroot()
+require(icon_xml.tag.endswith('vector'),'valid vector launcher icon')
 ns='{http://schemas.android.com/apk/res/android}'
 xml=ET.parse(main/'AndroidManifest.xml')
+require(xml.find('application').get('{http://schemas.android.com/apk/res/android}icon')=='@drawable/game_icon','manifest icon reference')
 require(xml.find('application/activity').get(ns+'name')==pkg+'.MainActivity','launcher')
 require(xml.find('application').get(ns+'supportsRtl')=='true','rtl')
 require(not xml.findall('uses-permission'),'permissions')
